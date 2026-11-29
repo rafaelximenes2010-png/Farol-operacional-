@@ -1,5 +1,5 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "horas": [
   7,
   11,
@@ -8,9 +8,21 @@
  "dicas": [
   {
    "dica": "Carga dentro do limite e lona conferida antes de sair.",
-   "titulo": "PRF recupera veículo de carga roubado na BR 324 e identifica caminhão trator adulterado",
+   "titulo": "Perigo na estrada: PRF flagra motorista bêbado realizando transporte irregular de crianças em compartimento de…",
    "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYmFXUC1DOWc4aU1MYkYtQ1U3eVB6RWhxYW5tRnUtaWs1OGlQRDhqcHhCSTcwVUVMdHR4Q0dsVzR4bThjVUxZbGpUaTBaSnptM3NoS3F6NWpYMk5uYzFpaWdqTXNJSW5FLTh5YUdWcU9pLTBCeW5SMF9GalkzTEp5VnQ1OGhMTmRrak1heXJDMHBRdWRLS1pYWnBpdTd2VzdFY05vMjdMdko3MkRTeWJveUhPa2ZMYlFhVEFhMDBMS05ZaUtrMWlKY0dyaGpWby1KQ3hULWZBU0hFa01aRUpRVC1wR2RPNkxpRWQw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhjcEVuU2dEN1laeFBkdjJsR05NMXB1MmVtaWpyamk2dGpVLVlDREw4cXpzRWtyUEdNMzU3Q2htZUhFTDE0elljZmtxY3Nval9kbnI1SUw3aUM5S253UVBfV2JjRTc1TmJYUGZUOFI1ZVZnNFNDSEoyZFphUWZMWk9YMXdCbndWZ3FZeHQ3ZEs3QmV3UU9mNk5KTUppZERvWnY1bkV0c0t1eG9YeUlwSml0MkhxUWNaV05RZDRXZ0gzLUdoUUoyTVRWeHNvd2FfT0QtdHhTYlFpdFNCOUFwWG5xaUVScS1kSEtfUGdlYnJzSHdFQnRjMXotQ2JsUy1PSWstUDZFX0Fpc2s3ZG1ZejZGNV9QNUhwZE9EdHpFTmZHUEM2ZmpIUUVKZFg5czdubDVvUA?oc=5"
+  },
+  {
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "Anest celebra 42 anos de atuação pela Engenharia de Segurança do Trabalho",
+   "fonte": "Revista Proteção",
+   "url": "https://protecao.com.br/noticias/geral/anest-celebra-42-anos-de-atuacao-pela-engenharia-de-seguranca-do-trabalho/"
+  },
+  {
+   "dica": "Sentiu sono, pare. Pausa respeitada é vida preservada.",
+   "titulo": "Redução da jornada e IA entram no debate sobre saúde e segurança do trabalhador",
+   "fonte": "Revista Proteção",
+   "url": "https://protecao.com.br/noticias/geral/reducao-da-jornada-e-ia-entram-no-debate-sobre-saude-e-seguranca-do-trabalhador/"
   }
  ],
  "fontes": [
@@ -66,16 +78,19 @@
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWHEzLTd0T1VTX2tnTVRSUlJ2YTZIOThpanFKUm92TkRSaFBBbVZhcWl1ZFhMSUVDNmphT3NGX2s3TGFVVS1EbmIwZ0RzTVg3Nkg1dldZTGNuQlp6V3EzWUEzWFZtTGIwSzJac0FmdkdwcFFNTGJnNV9VZm1DYjZseTd5RTNtZWxYX01yUUl0NGs3RXdYXzdubkZhb1JBdGFZUHFxM256YUtFTkdsT1JBYjZsVUc1bGoyaURpVTl5TDYxT21KOWdFcUlaTkNoM2hnTV9BSnhpZW1qZlVvdUszLUdWdFFNbFltbGIxOFBGY1lrYnc?oc=5",
   "https://protecao.com.br/noticias/geral/premio-alvaro-zocchio-reconhece-destaques-da-seguranca-do-trabalho/",
   "https://www.onsv.org.br/comunicacao/materias/programa-p-a-r-t-y-brasil-ganha-pagina-dedicada-no-portal-do-observatorio",
-  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYmFXUC1DOWc4aU1MYkYtQ1U3eVB6RWhxYW5tRnUtaWs1OGlQRDhqcHhCSTcwVUVMdHR4Q0dsVzR4bThjVUxZbGpUaTBaSnptM3NoS3F6NWpYMk5uYzFpaWdqTXNJSW5FLTh5YUdWcU9pLTBCeW5SMF9GalkzTEp5VnQ1OGhMTmRrak1heXJDMHBRdWRLS1pYWnBpdTd2VzdFY05vMjdMdko3MkRTeWJveUhPa2ZMYlFhVEFhMDBMS05ZaUtrMWlKY0dyaGpWby1KQ3hULWZBU0hFa01aRUpRVC1wR2RPNkxpRWQw?oc=5"
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYmFXUC1DOWc4aU1MYkYtQ1U3eVB6RWhxYW5tRnUtaWs1OGlQRDhqcHhCSTcwVUVMdHR4Q0dsVzR4bThjVUxZbGpUaTBaSnptM3NoS3F6NWpYMk5uYzFpaWdqTXNJSW5FLTh5YUdWcU9pLTBCeW5SMF9GalkzTEp5VnQ1OGhMTmRrak1heXJDMHBRdWRLS1pYWnBpdTd2VzdFY05vMjdMdko3MkRTeWJveUhPa2ZMYlFhVEFhMDBMS05ZaUtrMWlKY0dyaGpWby1KQ3hULWZBU0hFa01aRUpRVC1wR2RPNkxpRWQw?oc=5",
+  "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhjcEVuU2dEN1laeFBkdjJsR05NMXB1MmVtaWpyamk2dGpVLVlDREw4cXpzRWtyUEdNMzU3Q2htZUhFTDE0elljZmtxY3Nval9kbnI1SUw3aUM5S253UVBfV2JjRTc1TmJYUGZUOFI1ZVZnNFNDSEoyZFphUWZMWk9YMXdCbndWZ3FZeHQ3ZEs3QmV3UU9mNk5KTUppZERvWnY1bkV0c0t1eG9YeUlwSml0MkhxUWNaV05RZDRXZ0gzLUdoUUoyTVRWeHNvd2FfT0QtdHhTYlFpdFNCOUFwWG5xaUVScS1kSEtfUGdlYnJzSHdFQnRjMXotQ2JsUy1PSWstUDZFX0Fpc2s3ZG1ZejZGNV9QNUhwZE9EdHpFTmZHUEM2ZmpIUUVKZFg5czdubDVvUA?oc=5",
+  "https://protecao.com.br/noticias/geral/anest-celebra-42-anos-de-atuacao-pela-engenharia-de-seguranca-do-trabalho/",
+  "https://protecao.com.br/noticias/geral/reducao-da-jornada-e-ia-entram-no-debate-sobre-saude-e-seguranca-do-trabalhador/"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
-  "Revista Proteção: erro 403",
+  "Revista Proteção: 10",
   "ANAMT: 10",
   "PRF: 25",
   "Fundacentro: 12",
   "Ministério do Trabalho: 25",
-  "Notícias: 5"
+  "Notícias: 3"
  ],
- "atualizado": "2026-11-28T10:34:08.783Z"
+ "atualizado": "2026-11-29T10:37:00.910Z"
 }
