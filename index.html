@@ -954,7 +954,9 @@ function rmLinha(r){const F=rmSoma(r.fat),Mt=rmSoma(r.meta),Fm=rmSoma(r.fat.filt
 const rmBi=v=>Math.abs(v)>=1e9?"R$ "+(v/1e9).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+" bi":mi(v);
 function rmAcum(r){let aF=0,aM=0,aFm=0;return RM.meses.map((m,i)=>{const f=r.fat[i]||0,mt=r.meta[i]||0;aF+=f;aM+=mt;if(mt>0)aFm+=f;return {m,f,mt,aF,aM,aFm,pc:aM?aFm/aM*100:null};});}
 /* acumulado do grupo pelo orçamento oficial (D.orc: meta orçada e realizado Power BI), nos mesmos meses da planilha das regionais */
-function rmAcumOrc(){let aF=0,aM=0;return RM.meses.map((m,i)=>{const o=(D.orc||[]).find(x=>x[0]===m),f=o&&o[3]!=null?o[3]:(RM.total.fat[i]||0),mt=o&&o[1]?o[1]:(RM.total.meta[i]||0);aF+=f;aM+=mt;return {m,f,mt,aF,aM,aFm:aF,pc:aM?aF/aM*100:null};});}
+/* meses fechados no orçamento (inclui o mês fechado mais novo que a regional, ex.: novembro); parcial e dezembro ficam de fora */
+function rmMesesG(){const ms=RM.meses.slice();(D.orc||[]).forEach(o=>{if(o&&o[3]!=null&&o[1]&&!o[5]&&o[0]!=="Dez"&&!ms.includes(o[0]))ms.push(o[0]);});return ms;}
+function rmAcumOrc(){let aF=0,aM=0;return rmMesesG().map((m,i)=>{const o=(D.orc||[]).find(x=>x[0]===m),f=o&&o[3]!=null?o[3]:(RM.total.fat[i]||0),mt=o&&o[1]?o[1]:(RM.total.meta[i]||0);aF+=f;aM+=mt;return {m,f,mt,aF,aM,aFm:aF,pc:aM?aF/aM*100:null};});}
 function rmHtml(){if(!RM)return"";const per=RM.meses[0]+"–"+RM.meses[RM.meses.length-1]+"/26",R=RM.regionais,sel=R.find(r=>r.nome===RMsel);
  const atuais=R.filter(r=>!r.anterior&&!/EM BRANCO|META NAO ALOCADA/.test(r.nome)),ant=R.filter(r=>r.anterior),sem=R.filter(r=>/EM BRANCO|META NAO ALOCADA/.test(r.nome));
  const OPS=[["","Geral (todas as regionais)"],...atuais.map(r=>[r.nome,rmNome(r.nome)])];const chips=`<div class="rmpick" id="rmPick"><button type="button" id="rmPrev" aria-label="Regional anterior">‹</button><label class="rmsel"><span>Regional</span><select id="rmSel" aria-label="Escolher regional">${OPS.map(([v,t])=>`<option value="${escH(v)}"${v===RMsel?" selected":""}>${escH(t)}</option>`).join("")}</select><i aria-hidden="true">▾</i></label><button type="button" id="rmNext" aria-label="Próxima regional">›</button></div>`;
@@ -964,7 +966,7 @@ function rmHtml(){if(!RM)return"";const per=RM.meses[0]+"–"+RM.meses[RM.meses.
   const lst=atuais.map(r=>{const a=rmAcum(r),u=a[a.length-1];return {r,a,u};}).filter(x=>x.u.aM>0).sort((x,y)=>y.u.pc-x.u.pc);
   const nOk=lst.filter(x=>x.u.pc>=100).length,mx=Math.max(...lst.map(x=>x.u.pc),110);
   return chips+`<div class="kpis">
-   <div class="card kpi hero"><div class="l">Faturado acumulado · ${per}</div><div class="v">${rmBi(g.aF)}</div><div class="s">meta orçada acumulada ${rmBi(g.aM)} · orçamento do grupo</div></div>
+   <div class="card kpi hero"><div class="l">Faturado acumulado · ${(()=>{const q=rmMesesG();return q[0]+"–"+q[q.length-1]+"/26";})()}</div><div class="v">${rmBi(g.aF)}</div><div class="s">meta orçada acumulada ${rmBi(g.aM)} · orçamento do grupo</div></div>
    <div class="card kpi"><div class="l">Atingimento acumulado</div><div class="v" style="color:${C[cor(gpc)]}">${pct(gpc,1)}</div><div class="s">${sg(g.aF-g.aM)} vs meta orçada</div></div>
    <div class="card kpi"><div class="l">Regionais na meta</div><div class="v">${nOk} de ${lst.length}</div><div class="s">no acumulado do ano</div></div>
    <div class="card kpi mpk"><div class="l">Melhor · pior <small>acumulado ${per}</small></div>${[[lst[0],"▲ Melhor"],[lst[lst.length-1],"▼ Pior"]].map(([x,t])=>`<div class="mpr" data-rm="${escH(x.r.nome)}" title="Abrir ${escH(rmNome(x.r.nome))}"><span class="mpt" style="color:${C[cor(x.u.pc)]}">${t}</span><b>${escH(rmNome(x.r.nome))}</b><em style="color:${C[cor(x.u.pc)]}">${pct(x.u.pc,1)}</em><i><u style="width:${Math.min(100,x.u.pc/mx*100)}%;background:${C[cor(x.u.pc)]}"></u><s style="left:${100/mx*100}%"></s></i></div>`).join("")}</div></div>
