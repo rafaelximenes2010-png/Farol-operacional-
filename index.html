@@ -472,6 +472,8 @@ header .logo,header .ht,.side-brand,nav.tabs .brand{cursor:pointer;-webkit-tap-h
 @media (max-width:480px){header .hrow{gap:7px}header .hbtn{width:34px;height:34px}header .ht b{font-size:16px}header .hrow:has(#bBack[style*="inline-block"]) .logo{display:none}}
 /* sem vazios: bloco do Farol do dia ocupa a largura toda no desktop (o bloco .mas abaixo já é largura total) */
 @media (min-width:1024px){main>.blk.f4{grid-column:1/-1!important}}
+/* sem vazios: calendário do mês, quando sobra sozinho na última linha, ocupa a largura toda no desktop */
+@media (min-width:1024px){main>.blk.xm:last-child{grid-column:1/-1!important}main>.blk.xm:last-child .xgr i{aspect-ratio:auto!important;max-height:none;height:84px}}
 </style>
 </head>
 <body>
