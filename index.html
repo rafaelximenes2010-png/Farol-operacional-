@@ -470,6 +470,8 @@ header .logo,header .ht,.side-brand,nav.tabs .brand{cursor:pointer;-webkit-tap-h
 .bqi mark{background:#ffd54a;color:#111;border-radius:3px;padding:0 1px}.bqchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.bqchips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 11px;font:inherit;font-size:12.5px;cursor:pointer}
 .achado{outline:3px solid #ffd54a;outline-offset:4px;border-radius:14px;transition:outline-color 1.2s}
 @media (max-width:480px){header .hrow{gap:7px}header .hbtn{width:34px;height:34px}header .ht b{font-size:16px}header .hrow:has(#bBack[style*="inline-block"]) .logo{display:none}}
+/* sem vazios: bloco do Farol do dia ocupa a largura toda no desktop (o bloco .mas abaixo já é largura total) */
+@media (min-width:1024px){main>.blk.f4{grid-column:1/-1!important}}
 </style>
 </head>
 <body>
