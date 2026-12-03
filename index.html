@@ -517,6 +517,7 @@ const cor=p=>p>=100?"g":p>=90?"y":"r";
 const st=p=>p>=100?"Acima da meta":p>=90?"Próximo da meta":"Em atenção";
 let M,d1,atD1,atAcO,atAcB,falta,necDU;
 function normRegs(X){if(!X)return;const n=x=>{x=String(x||"").trim().toUpperCase().replace(/\s+/g," ");return x==="NORDESTE"?"NORDESTE 1":x;};(X.reg||[]).forEach(r=>r[0]=n(r[0]));(X.farol||[]).forEach(f=>f[0]=n(f[0]));}
+function nomeGerente(n){const p=new Set(["de","da","do","das","dos","e"]);return String(n||"").toLowerCase().split(/\s+/).filter(Boolean).map((w,i)=>(i>0&&p.has(w))?w:w.charAt(0).toUpperCase()+w.slice(1)).join(" ").replace(/\(pa\)/i,"(PA)");}
 function mergeFarol(Dx,R){if(!R||!R.farol||!R.farol.length)return;normRegs(Dx);normRegs(R);R.farol.forEach(([n,p])=>{const f=Dx.farol.find(x=>x[0]===n);if(f){f[1]=p;f.length=2;}else Dx.farol.push([n,p]);});}
 /* editorial herdado de outra edição (dia carregado só com os PDFs do BI): refaz com os números do dia */
 /* banco de DDS e frases: usado quando a edição do dia não traz textos novos (só PDFs do BI) */
@@ -853,7 +854,7 @@ function vReg(){const r=[...D.reg].sort((a,b)=>b[3]-a[3]);const mx=Math.max(...r
  ${D.reg.map(x=>`<tr data-reg="${x[0]}" style="cursor:pointer"><td><b>${x[0]}</b></td><td>${x[1].toLocaleString("pt-BR")}</td><td>${x[2].toLocaleString("pt-BR")}</td><td>${pct(x[1]/x[2]*100)}</td><td><span class="pill ${cor(x[3])}">${pct(x[3])}</span></td><td>${pct(x[4],2)}</td><td>${pct(x[5],2)}</td></tr>`).join("")}${semFech().map(n=>`<tr data-reg="${n}" style="cursor:pointer;color:var(--ink2)"><td><b>${n}</b></td><td colspan="6">sem dado no fechamento por regional desta edição</td></tr>`).join("")}
  </tbody></table></div>
  ${(()=>{const sf=D.farol.filter(f=>!regByName(f[0])).map(f=>f[0]);const dif=M.acum-D.reg.reduce((s,x)=>s+x[1],0);return sf.length?`<div class="warn">⚠ ${sf.join(" e ")} aparecem no farol do dia, mas não no fechamento do mês. As linhas exibidas somam ${brl(dif)} a menos que o acumulado do grupo.</div>`:""})()}</div>
- ${D.ger&&D.ger.length?`<h2>Fechamento por gerente <small>atingimento parcial</small></h2><div class="card fx2">${[...D.ger].sort((a,b)=>b[3]-a[3]).map(g=>`<div class="r ${g[3]>=100?"ok":""}"><b>${g[0].replace(/\b(\w)(\w*)/g,(m,a,b)=>a+b.toLowerCase()).replace(/\(pa\)/i,"(PA)")}</b><span class="v" style="color:${C[cor(g[3])]}">${pct(g[3])}</span><small>${mi(g[1])} de ${mi(g[2])} · margem terc. ${pct(g[4],2)}</small><small style="text-align:right">${g[3]<100?"faltam "+mi(g[2]-g[1]):"✓ no ritmo"}</small></div>`).join("")}</div>`:""}
+ ${D.ger&&D.ger.length?`<h2>Fechamento por gerente <small>atingimento parcial</small></h2><div class="card fx2">${[...D.ger].sort((a,b)=>b[3]-a[3]).map(g=>`<div class="r ${g[3]>=100?"ok":""}"><b>${nomeGerente(g[0])}</b><span class="v" style="color:${C[cor(g[3])]}">${pct(g[3])}</span><small>${mi(g[1])} de ${mi(g[2])} · margem terc. ${pct(g[4],2)}</small><small style="text-align:right">${g[3]<100?"faltam "+mi(g[2]-g[1]):"✓ no ritmo"}</small></div>`).join("")}</div>`:""}
  <p class="note">Toque numa regional para ver os detalhes.</p>`;}
 function vProj(){const n=30,real=[],metaL=[],projL=[];let a=0;D.dias.forEach(x=>{a+=x[2];real.push(a);});
  for(let i=0;i<n;i++){metaL.push(M.metaOrc*(i+1)/n);projL.push(i<9?null:M.acum+(M.proj-M.acum)*(i-9)/(n-10));}
