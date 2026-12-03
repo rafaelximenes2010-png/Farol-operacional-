@@ -854,7 +854,7 @@ function vReg(){const r=[...D.reg].sort((a,b)=>b[3]-a[3]);const mx=Math.max(...r
  ${D.reg.map(x=>`<tr data-reg="${x[0]}" style="cursor:pointer"><td><b>${x[0]}</b></td><td>${x[1].toLocaleString("pt-BR")}</td><td>${x[2].toLocaleString("pt-BR")}</td><td>${pct(x[1]/x[2]*100)}</td><td><span class="pill ${cor(x[3])}">${pct(x[3])}</span></td><td>${pct(x[4],2)}</td><td>${pct(x[5],2)}</td></tr>`).join("")}${semFech().map(n=>`<tr data-reg="${n}" style="cursor:pointer;color:var(--ink2)"><td><b>${n}</b></td><td colspan="6">sem dado no fechamento por regional desta edição</td></tr>`).join("")}
  </tbody></table></div>
  ${(()=>{const sf=D.farol.filter(f=>!regByName(f[0])).map(f=>f[0]);const dif=M.acum-D.reg.reduce((s,x)=>s+x[1],0);return sf.length?`<div class="warn">⚠ ${sf.join(" e ")} aparecem no farol do dia, mas não no fechamento do mês. As linhas exibidas somam ${brl(dif)} a menos que o acumulado do grupo.</div>`:""})()}</div>
- ${D.ger&&D.ger.length?`<h2>Fechamento por gerente <small>atingimento parcial</small></h2><div class="card fx2">${[...D.ger].sort((a,b)=>b[3]-a[3]).map((g,i)=>`<div class="r ${g[3]>=100?"ok":""}"><b>#${i+1}</b><span class="v" style="color:${C[cor(g[3])]}">${pct(g[3])}</span><small>${mi(g[1])} de ${mi(g[2])} · margem terc. ${pct(g[4],2)}</small><small style="text-align:right">${g[3]<100?"faltam "+mi(g[2]-g[1]):"✓ no ritmo"}</small></div>`).join("")}</div>`:""}
+ 
  <p class="note">Toque numa regional para ver os detalhes.</p>`;}
 function vProj(){const n=30,real=[],metaL=[],projL=[];let a=0;D.dias.forEach(x=>{a+=x[2];real.push(a);});
  for(let i=0;i<n;i++){metaL.push(M.metaOrc*(i+1)/n);projL.push(i<9?null:M.acum+(M.proj-M.acum)*(i-9)/(n-10));}
