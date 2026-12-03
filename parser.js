@@ -110,7 +110,7 @@ function nReg(n){n=String(n||"").trim().toUpperCase().replace(/\s+/g," ");return
     for (const l of L.slice(1)) {
       if (/^Regional\b/i.test(l)) continue;
       const m = l.match(/^(Total|[A-ZÀ-Ú][A-ZÀ-Ú0-9 /.-]*?)?\s*((?:[\d.]+\s+)?(?:\d+%\s+){0,2}(?:[\d.,]+%\s+){0,2})([\d.]+)\s+([\d.]+)$/);
-      if (!m) { if (/^Total\b/i.test(l) || regs.length) break; continue; }
+      if (!m) { if (/^Total\b/i.test(l)) break; continue; }  // linhas de regionais zeradas (CER, MATRIZ, PETROLOS) não encerram a tabela
       const nome = (m[1] || "").trim(), mid = m[2].trim().split(/\s+/).filter(Boolean);
       const meta = mid.length && /^[\d.]+$/.test(mid[0]) ? n(mid.shift()) : null;
       const pcs = mid.filter(x => /^\d+%$/.test(x)).map(x => n(x)), mgs = mid.filter(x => /,\d+%$/.test(x)).map(x => n(x));
