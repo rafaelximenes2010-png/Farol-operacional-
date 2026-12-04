@@ -1,5 +1,5 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "horas": [
   7,
   11,
@@ -7,22 +7,10 @@
  ],
  "dicas": [
   {
-   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "Quem transporta o Brasil: os desafios dos caminhoneiros nas rodovias",
-   "fonte": "Diário da Manhã Pelotas",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlBMX2NZQmlyZEM4UWlNMEFSMWJGZndGaS1LWDY4XzRjU2FlQlBpeklrNXg4ZnBEQUYzOV9jWXR0MTlYVXBLRG8yUng2RDFIQlRWVFdpSFVGTF9CTmVsaVlqTU4xTmsxcjZINGxyenNYVWc2bzVmWmVpdnp0U21NN0hmTVM3ZWVETmV0UUVSaVAwLXZZc0h1S1RpTmVCbWNpQVVyQ2VR?oc=5"
-  },
-  {
-   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "9º Congresso Brasileiro de Saúde e Segurança do Trabalho inicia hoje",
+   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
+   "titulo": "Elas na Proteção — com Maria de Fátima Antunes Rodrigues",
    "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/eventos/noticias-eventos/9o-congresso-brasileiro-de-saude-e-seguranca-do-trabalho-inicia-hoje/"
-  },
-  {
-   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "CONEST e COIEST 2026: inovação e conhecimento marcam encontro nacional e internacional na BA",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/destaque/conest-e-coiest-2026-inovacao-conhecimento-e-cooperacao-marcam-encontro-nacional-e-internacional-na-ba/"
+   "url": "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/"
   }
  ],
  "fontes": [
@@ -93,16 +81,17 @@
   "https://www.onsv.org.br/comunicacao/materias/observador-certificado-discorre-o-aumento-de-sinistros-em-rodovias-e-estradas-no-interior-de-sao-paulo",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlBMX2NZQmlyZEM4UWlNMEFSMWJGZndGaS1LWDY4XzRjU2FlQlBpeklrNXg4ZnBEQUYzOV9jWXR0MTlYVXBLRG8yUng2RDFIQlRWVFdpSFVGTF9CTmVsaVlqTU4xTmsxcjZINGxyenNYVWc2bzVmWmVpdnp0U21NN0hmTVM3ZWVETmV0UUVSaVAwLXZZc0h1S1RpTmVCbWNpQVVyQ2VR?oc=5",
   "https://protecao.com.br/noticias/eventos/noticias-eventos/9o-congresso-brasileiro-de-saude-e-seguranca-do-trabalho-inicia-hoje/",
-  "https://protecao.com.br/destaque/conest-e-coiest-2026-inovacao-conhecimento-e-cooperacao-marcam-encontro-nacional-e-internacional-na-ba/"
+  "https://protecao.com.br/destaque/conest-e-coiest-2026-inovacao-conhecimento-e-cooperacao-marcam-encontro-nacional-e-internacional-na-ba/",
+  "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
   "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 12",
+  "Fundacentro: 13",
   "Ministério do Trabalho: 25",
   "Notícias: 7"
  ],
- "atualizado": "2026-12-03T11:59:26.466Z"
+ "atualizado": "2026-12-04T10:38:14.719Z"
 }
