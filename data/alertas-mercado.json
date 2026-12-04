@@ -1,6 +1,14 @@
 {
  "alertas": [
   {
+   "id": "ptax-04/12/2026",
+   "nivel": "importante",
+   "titulo": "Dólar sobe 1,55%",
+   "texto": "PTAX de 04/12/2026: R$ 5,6934 (Banco Central). Impacta diesel, peças e contratos atrelados ao câmbio.",
+   "data": "04/12/2026",
+   "em": "2026-12-04T16:38:32.128Z"
+  },
+  {
    "id": "ptax-27/11/2026",
    "nivel": "importante",
    "titulo": "Dólar cai 3,51%",
@@ -65,5 +73,5 @@
    "em": "2026-11-12T19:00:00Z"
   }
  ],
- "atualizado": "2026-12-04T11:07:48.102Z"
+ "atualizado": "2026-12-04T16:38:34.277Z"
 }
