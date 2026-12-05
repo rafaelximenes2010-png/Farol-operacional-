@@ -1,5 +1,5 @@
 {
- "data": "2026-12-04",
+ "data": "2026-12-05",
  "horas": [
   7,
   11,
@@ -7,10 +7,16 @@
  ],
  "dicas": [
   {
-   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
-   "titulo": "Elas na Proteção — com Maria de Fátima Antunes Rodrigues",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/"
+   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
+   "titulo": "Como planejar viagens seguras nas festas de fim de ano",
+   "fonte": "Observatório Nacional de Segurança Viária",
+   "url": "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano"
+  },
+  {
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "PRF autua 400 caminhões por trânsito irregular na faixa da esquerda no Paraná",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5"
   }
  ],
  "fontes": [
@@ -82,16 +88,18 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlBMX2NZQmlyZEM4UWlNMEFSMWJGZndGaS1LWDY4XzRjU2FlQlBpeklrNXg4ZnBEQUYzOV9jWXR0MTlYVXBLRG8yUng2RDFIQlRWVFdpSFVGTF9CTmVsaVlqTU4xTmsxcjZINGxyenNYVWc2bzVmWmVpdnp0U21NN0hmTVM3ZWVETmV0UUVSaVAwLXZZc0h1S1RpTmVCbWNpQVVyQ2VR?oc=5",
   "https://protecao.com.br/noticias/eventos/noticias-eventos/9o-congresso-brasileiro-de-saude-e-seguranca-do-trabalho-inicia-hoje/",
   "https://protecao.com.br/destaque/conest-e-coiest-2026-inovacao-conhecimento-e-cooperacao-marcam-encontro-nacional-e-internacional-na-ba/",
-  "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/"
+  "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/",
+  "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: 10",
+  "ANAMT: erro fetch failed",
   "PRF: 25",
-  "Fundacentro: 13",
+  "Fundacentro: 14",
   "Ministério do Trabalho: 25",
-  "Notícias: 7"
+  "Notícias: 6"
  ],
- "atualizado": "2026-12-04T10:38:14.719Z"
+ "atualizado": "2026-12-05T10:37:11.689Z"
 }
