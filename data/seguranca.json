@@ -1,5 +1,5 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "horas": [
   7,
   11,
@@ -8,15 +8,9 @@
  "dicas": [
   {
    "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "Como planejar viagens seguras nas festas de fim de ano",
-   "fonte": "Observatório Nacional de Segurança Viária",
-   "url": "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano"
-  },
-  {
-   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "PRF autua 400 caminhões por trânsito irregular na faixa da esquerda no Paraná",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5"
+   "titulo": "VÍDEO DO EXATO MOMENTO: Caminhão rodopia em rodovia, mas profissionalismo de motorista de ônibus da Nordeste…",
+   "fonte": "Diário do Transporte",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNzEyRWJEbDU2cFhZV3g0U3N6VFRXMFZsSTNvWUJnbzJ1T1g3RXk3cEczNUhSOFh6OGhqTjduaEtYXzFZcnJxbWNKS0hGMkdHcmdvWEpGZ0RWeE95OVRSOEt4V0x1czVYaXEtZDZManFneURxRmlQVDdDRUxUWWtHbFpyQ1owQV9mTUtCS2pYRUFMd19UWk1hNGNJSUFLWEdib1RuSDctTGY4ejBjcWNlX0c3N0xUQkZXRUNHR0VqeTBHak15YjBlc294UWxsV3dwMU1KMDRFN1M1RTBGMXdrc2p6Y0JQZEdLdUtDMUdabHB5cWpmYzBJOWJpWm00VS1jOFU0NnROLWtpQlQ2VXhFdVFOVzhxQ2lKbV9QRExPbXRUUXlwUXZMOWtpNm56VkHSAbQCQVVfeXFMTWJ6dWlJeVdBWWo2NUljaFV6V0RFTnVWRVBybnNjUzZ5Wm9ZMmNrM0lXWXI1THMxRzFaajdmTWc2OHpYemd6ZGlLaTBDTDlwd1ZxTlBMZFBvWE54UDdNVFY1WC0wbFloS1NyZDVheDM4a1hMUHJueFNnczRzV2dGcFc2ZmRkdFVEZkFQdjZicUNJWERvZnlhMmZOOURLZnI5Q1BvRU1zczN3VnA4WC1yVVVOX0Z6NWwxOVUyNnRBNFNOQVBBWnpSeGlyMkVTUEdKNnRfenc4ZEhDdldzdW5HcnlKb2VuTGpiZlNpTmxqTWJFRnNkMXNETUhKU25lS0l2cmdxaEFEX2g2WlBmTU5MZ2hKR0NPcDlkVTJxRWlKS2JPWGZodjlNUVBxT3NGMHhET0xtZ2w?oc=5"
   }
  ],
  "fontes": [
@@ -90,7 +84,8 @@
   "https://protecao.com.br/destaque/conest-e-coiest-2026-inovacao-conhecimento-e-cooperacao-marcam-encontro-nacional-e-internacional-na-ba/",
   "https://protecao.com.br/multimidia/protecao-tv/elas-na-protecao-com-maria-de-fatima-antunes-rodrigues/",
   "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5"
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5",
+  "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNzEyRWJEbDU2cFhZV3g0U3N6VFRXMFZsSTNvWUJnbzJ1T1g3RXk3cEczNUhSOFh6OGhqTjduaEtYXzFZcnJxbWNKS0hGMkdHcmdvWEpGZ0RWeE95OVRSOEt4V0x1czVYaXEtZDZManFneURxRmlQVDdDRUxUWWtHbFpyQ1owQV9mTUtCS2pYRUFMd19UWk1hNGNJSUFLWEdib1RuSDctTGY4ejBjcWNlX0c3N0xUQkZXRUNHR0VqeTBHak15YjBlc294UWxsV3dwMU1KMDRFN1M1RTBGMXdrc2p6Y0JQZEdLdUtDMUdabHB5cWpmYzBJOWJpWm00VS1jOFU0NnROLWtpQlQ2VXhFdVFOVzhxQ2lKbV9QRExPbXRUUXlwUXZMOWtpNm56VkHSAbQCQVVfeXFMTWJ6dWlJeVdBWWo2NUljaFV6V0RFTnVWRVBybnNjUzZ5Wm9ZMmNrM0lXWXI1THMxRzFaajdmTWc2OHpYemd6ZGlLaTBDTDlwd1ZxTlBMZFBvWE54UDdNVFY1WC0wbFloS1NyZDVheDM4a1hMUHJueFNnczRzV2dGcFc2ZmRkdFVEZkFQdjZicUNJWERvZnlhMmZOOURLZnI5Q1BvRU1zczN3VnA4WC1yVVVOX0Z6NWwxOVUyNnRBNFNOQVBBWnpSeGlyMkVTUEdKNnRfenc4ZEhDdldzdW5HcnlKb2VuTGpiZlNpTmxqTWJFRnNkMXNETUhKU25lS0l2cmdxaEFEX2g2WlBmTU5MZ2hKR0NPcDlkVTJxRWlKS2JPWGZodjlNUVBxT3NGMHhET0xtZ2w?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
@@ -101,5 +96,5 @@
   "Ministério do Trabalho: 25",
   "Notícias: 6"
  ],
- "atualizado": "2026-12-05T10:37:11.689Z"
+ "atualizado": "2026-12-06T10:35:51.286Z"
 }
