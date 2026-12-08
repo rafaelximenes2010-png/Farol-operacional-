@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-08",
  "horas": [
   7,
   11,
@@ -7,10 +7,22 @@
  ],
  "dicas": [
   {
+   "dica": "Álcool e direção: tolerância zero. Nem um gole antes de dirigir.",
+   "titulo": "PRF prende motorista de caminhão por embriaguez ao volante após acompanhamento tático na Grande Natal",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPallWZjRwRm1OdkJYR0xrdWFMbF9kRE1OZkYzd1FLbXJ1eDRMd0RYUERqRGY0OHUwWk5ma1JBMXBNZWoybFVENWxBNWZLV1EtUjJtS29GMEEwWFlLdG9pWXlELXBSdXRsODh3ZzBNQTNuQ1FVSkNFNjZ1RC1acDV1UDlLZjRrVnRLZGxEN0hpLV9FWmUycHY3c0lmSEdIOFBhR3p2NVFjeFo5RmRDQ2dXaVdjdUFQY0E1LWl1WUM0cU5vVmlVZ1lHUUtvNURVUmExSG81WXBUelNhdnBlT2tIdTA5R0Jnd3hqQUJFUFBxNWl3Skw3c003YTN1TG4tdE9FVEZLUnJUeHRLM19lMWM4Zw?oc=5"
+  },
+  {
    "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "Por que a PRF se tornou motivo de medo para muitos caminhoneiros nas estradas?",
-   "fonte": "Brasil do Trecho",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbWs3eS1hLVVFYUswblRKSVNULU96cC0xcHNQTmhyN2J3d2xFS29kaThBd0FpZGRuV0Z5MGRjenAxNVlRd2pGMUxNekZzR1VRMnMzM1F1VV8zXzR6T1ZnbzludUdoRkg2T1dzc19uXzZLSnFFRTk0dXhvVHJEUm8?oc=5"
+   "titulo": "Quem transporta o Brasil: os desafios dos caminhoneiros nas rodovias",
+   "fonte": "Foco Cidade",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEVPNEpuaWZicFZMSFhQcWQ2QXVyMVduMVRYendpOHhFQVJmNjdtVGhIaGIxT1EzeklmMnVPYzFZS001dmVtNnZXbWJDQ2lTLXAtUDRzYXZXd0l1TDVJQ05JUXVUdVpSd1NBN0ExUVZLbWQ1TndPQ0JvQU5RZ1ZEX21NWkhBdkZmcE55cUdZSVRvVjd5WXl0azJoSFRWX1dNX1pqQXFyYVJvOXM?oc=5"
+  },
+  {
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "PRF prende motorista por embriaguez ao volante após sequência de sinistros na BR-316, em Teresina",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWGtnN1FxaDNFY3ZaVDZ3cmxxUnB6ai1tbjdOR1diUVNDY2s0VHF0NDlvZjZ6RzJXUjVNZFJqdm0wWmlRVXRfdVBzeDF4VWFEeDhVNnJLanVfNnh6VzhrMWtOYkhPWTdRRlphSkctS2RMUktTUGVEc1JnX1ZSQkw5TFdQRzhWcTRiOFVBdC1ETlU2WHNsUUhKUHFMVkpsZXdaLXZxM09Pa0x0cXlfS2dUdVVmNjliREtfSlBCSVhWZHRBOXQwamJHUEZaMVplakktZHZ2SlBPaXdNSVRpNVhTcWppUjJlZnFSWmtnU3ZPcWZYNHltRzlj?oc=5"
   }
  ],
  "fontes": [
@@ -86,16 +98,19 @@
   "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1NvTlNQamxHZ0QwemVEVWJucEgwQm1JVDFMazhRZUtzTlJPR0JjcHlpNWNJVDVBLVFKOHVCT3JiMEFkMkdVNTJ0dVNZWVFZaldQamM1U0tTeXhNbGIzZGNzMVduTXktaEloQmlXN0JvZUlQVFB0TjVuMVl1NGZsZQ?oc=5",
   "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNzEyRWJEbDU2cFhZV3g0U3N6VFRXMFZsSTNvWUJnbzJ1T1g3RXk3cEczNUhSOFh6OGhqTjduaEtYXzFZcnJxbWNKS0hGMkdHcmdvWEpGZ0RWeE95OVRSOEt4V0x1czVYaXEtZDZManFneURxRmlQVDdDRUxUWWtHbFpyQ1owQV9mTUtCS2pYRUFMd19UWk1hNGNJSUFLWEdib1RuSDctTGY4ejBjcWNlX0c3N0xUQkZXRUNHR0VqeTBHak15YjBlc294UWxsV3dwMU1KMDRFN1M1RTBGMXdrc2p6Y0JQZEdLdUtDMUdabHB5cWpmYzBJOWJpWm00VS1jOFU0NnROLWtpQlQ2VXhFdVFOVzhxQ2lKbV9QRExPbXRUUXlwUXZMOWtpNm56VkHSAbQCQVVfeXFMTWJ6dWlJeVdBWWo2NUljaFV6V0RFTnVWRVBybnNjUzZ5Wm9ZMmNrM0lXWXI1THMxRzFaajdmTWc2OHpYemd6ZGlLaTBDTDlwd1ZxTlBMZFBvWE54UDdNVFY1WC0wbFloS1NyZDVheDM4a1hMUHJueFNnczRzV2dGcFc2ZmRkdFVEZkFQdjZicUNJWERvZnlhMmZOOURLZnI5Q1BvRU1zczN3VnA4WC1yVVVOX0Z6NWwxOVUyNnRBNFNOQVBBWnpSeGlyMkVTUEdKNnRfenc4ZEhDdldzdW5HcnlKb2VuTGpiZlNpTmxqTWJFRnNkMXNETUhKU25lS0l2cmdxaEFEX2g2WlBmTU5MZ2hKR0NPcDlkVTJxRWlKS2JPWGZodjlNUVBxT3NGMHhET0xtZ2w?oc=5",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbWs3eS1hLVVFYUswblRKSVNULU96cC0xcHNQTmhyN2J3d2xFS29kaThBd0FpZGRuV0Z5MGRjenAxNVlRd2pGMUxNekZzR1VRMnMzM1F1VV8zXzR6T1ZnbzludUdoRkg2T1dzc19uXzZLSnFFRTk0dXhvVHJEUm8?oc=5"
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbWs3eS1hLVVFYUswblRKSVNULU96cC0xcHNQTmhyN2J3d2xFS29kaThBd0FpZGRuV0Z5MGRjenAxNVlRd2pGMUxNekZzR1VRMnMzM1F1VV8zXzR6T1ZnbzludUdoRkg2T1dzc19uXzZLSnFFRTk0dXhvVHJEUm8?oc=5",
+  "https://news.google.com/rss/articles/CBMikAJBVV95cUxPallWZjRwRm1OdkJYR0xrdWFMbF9kRE1OZkYzd1FLbXJ1eDRMd0RYUERqRGY0OHUwWk5ma1JBMXBNZWoybFVENWxBNWZLV1EtUjJtS29GMEEwWFlLdG9pWXlELXBSdXRsODh3ZzBNQTNuQ1FVSkNFNjZ1RC1acDV1UDlLZjRrVnRLZGxEN0hpLV9FWmUycHY3c0lmSEdIOFBhR3p2NVFjeFo5RmRDQ2dXaVdjdUFQY0E1LWl1WUM0cU5vVmlVZ1lHUUtvNURVUmExSG81WXBUelNhdnBlT2tIdTA5R0Jnd3hqQUJFUFBxNWl3Skw3c003YTN1TG4tdE9FVEZLUnJUeHRLM19lMWM4Zw?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEVPNEpuaWZicFZMSFhQcWQ2QXVyMVduMVRYendpOHhFQVJmNjdtVGhIaGIxT1EzeklmMnVPYzFZS001dmVtNnZXbWJDQ2lTLXAtUDRzYXZXd0l1TDVJQ05JUXVUdVpSd1NBN0ExUVZLbWQ1TndPQ0JvQU5RZ1ZEX21NWkhBdkZmcE55cUdZSVRvVjd5WXl0azJoSFRWX1dNX1pqQXFyYVJvOXM?oc=5",
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWGtnN1FxaDNFY3ZaVDZ3cmxxUnB6ai1tbjdOR1diUVNDY2s0VHF0NDlvZjZ6RzJXUjVNZFJqdm0wWmlRVXRfdVBzeDF4VWFEeDhVNnJLanVfNnh6VzhrMWtOYkhPWTdRRlphSkctS2RMUktTUGVEc1JnX1ZSQkw5TFdQRzhWcTRiOFVBdC1ETlU2WHNsUUhKUHFMVkpsZXdaLXZxM09Pa0x0cXlfS2dUdVVmNjliREtfSlBCSVhWZHRBOXQwamJHUEZaMVplakktZHZ2SlBPaXdNSVRpNVhTcWppUjJlZnFSWmtnU3ZPcWZYNHltRzlj?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: 10",
+  "ANAMT: erro fetch failed",
   "PRF: 25",
-  "Fundacentro: 15",
+  "Fundacentro: 16",
   "Ministério do Trabalho: 25",
-  "Notícias: 6"
+  "Notícias: 7"
  ],
- "atualizado": "2026-12-07T10:53:07.467Z"
+ "atualizado": "2026-12-08T10:39:20.663Z"
 }
