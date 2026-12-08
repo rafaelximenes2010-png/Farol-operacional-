@@ -4,10 +4,10 @@
   {
    "id": "usd",
    "nome": "Dólar · PTAX venda",
-   "valor": "R$ 5,6706",
-   "var": "−0,40%",
-   "dir": -1,
-   "ref": "07/12 · Banco Central",
+   "valor": "R$ 5,7726",
+   "var": "+1,80%",
+   "dir": 1,
+   "ref": "08/12 · Banco Central",
    "fonte": "Banco Central do Brasil (PTAX)",
    "nota": "Taxa oficial de câmbio calculada pelo Banco Central a partir das cotações do mercado à vista. O app busca a PTAX mais recente direto do Banco Central sempre que abre.",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
@@ -232,7 +232,7 @@
    "of": false
   }
  ],
- "buscaAuto": "2026-12-08T11:07:18.821Z",
+ "buscaAuto": "2026-12-08T16:42:50.788Z",
  "snicDet": [
   {
    "t": "Outubro: −6,1% sobre out/25",
