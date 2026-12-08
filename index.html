@@ -1008,11 +1008,20 @@ function pjHtml(){const P=pjAtual();if(!P)return pjEstimativa();
  <tr class="tot" data-m="pjtot" style="cursor:pointer"><td>Total</td><td>${f0(T.proj)}</td><td>${f0(T.meta)}</td><td>${pct(tpm,1)}</td><td class="${T.proj-T.meta>=0?"up":"dn"}">${T.meta?sg(T.proj-T.meta):"—"}</td><td>${pct(T.atParc)}</td><td>${pct(T.atTot)}</td><td>${f0(T.vol)}</td></tr></tbody></table></div>
  <p class="note">Fonte: Power BI indicadores_flash · Fechamento por regional (${escH(P.rotulo)}), exportado em ${escH(P.exportado)}. Meta, atingimentos, projeção e volume exatamente como no BI; “Proj. ÷ meta” e “Desvio projetado” = projeção do BI comparada à meta do mês. Projeção é estimativa, não é resultado realizado.</p></div>`;}
 /* ===== Meta por regional: mês a mês e acumulado (data/regmes.enc, cifrado com a senha da equipe) ===== */
-let RM=null,RMsel="";
-async function rmCarregar(){if(RM)return RM;try{const t=await (await fetch("data/regmes.enc?t="+Date.now(),{cache:"no-store"})).text();RM=await decifrar(t,LS.get("farolSenha",""));}catch(e){RM=null;}
+let RM=null,RM0=null,RMsel="";
+async function rmCarregar(){if(RM)return RM;try{const t=await (await fetch("data/regmes.enc?t="+Date.now(),{cache:"no-store"})).text();RM=await decifrar(t,LS.get("farolSenha",""));RM0=JSON.stringify(RM);rmDezParc();}catch(e){RM=null;}
  const b=$("#rmBox");if(b){b.innerHTML=RM?rmHtml():'<div class="card"><small class="note">Não consegui abrir os dados das regionais. Confira a senha da equipe.</small></div>';rmBind();}return RM;}
 const rmNome=n=>String(n).replace(/\s*\(estrutura anterior\)/i,"").toLowerCase().replace(/(^|[\s\/-])\S/g,c=>c.toUpperCase()).replace(/\bLos X\b/,"LOS X").replace(/\bAgro\b/,"AGRO").replace(/\bCer\b/,"CER").replace(/\bEmp\b/,"EMP").replace("Nao Alocada","não alocada").replace("Em Branco","Sem regional (em branco)");
 const rmSoma=a=>a.reduce((s,v)=>s+(v||0),0);
+/* Dezembro parcial por regional: faturado e meta proporcional até o D-1 vindos do Fechamento por regional do Power BI (D.reg),
+   enquanto a planilha mensal das regionais não traz o mês. Meta proporcional = faturado − desvio do BI. */
+const RM_MAP={"NORDESTE 1":"NORDESTE","CENTRO-OESTE":"AGRO / CENTRO-OESTE","LOSX":"LOS X"};
+function rmDezParc(){if(!RM||!D||!D.reg||!D.reg.length||RM.meses.includes("Dez"))return;const o=(D.orc||[]).find(x=>x&&x[0]==="Dez"&&x[5]);if(!o)return;
+ const by={};D.reg.forEach(r=>{by[RM_MAP[r[0]]||r[0]]=r;});let sF=0,sM=0;RM.meses.push("Dez");RM.parc="Dez";
+ RM.regionais.forEach(g=>{const r=by[g.nome],f=r?r[1]||0:0,m=r&&r[6]!=null?Math.max(0,(r[1]||0)-r[6]):0;g.fat.push(f);g.meta.push(m);sF+=f;sM+=m;});
+ const tot=o[3]!=null?o[3]:sF,eb=RM.regionais.find(g=>g.nome==="EM BRANCO");if(eb&&tot>sF)eb.fat[eb.fat.length-1]+=tot-sF;
+ RM.total.fat.push(tot);RM.total.meta.push(sM);RM.parcD=D.d1&&D.d1.data;}
+const rmM=m=>m+(RM&&RM.parc===m?"*":"");
 function rmLinha(r){const F=rmSoma(r.fat),Mt=rmSoma(r.meta),Fm=rmSoma(r.fat.filter((v,i)=>r.meta[i]>0)),comMeta=r.meta.filter(v=>v>0).length,bateu=r.meta.filter((v,i)=>v>0&&r.fat[i]>=v).length;
  return `<tr data-rm="${escH(r.nome)}" style="cursor:pointer"><td><b>${escH(rmNome(r.nome))}</b></td><td>${F.toLocaleString("pt-BR",{maximumFractionDigits:0})}</td><td>${Mt?Mt.toLocaleString("pt-BR",{maximumFractionDigits:0}):"—"}</td><td>${Mt?`<span class="pill ${cor(Fm/Mt*100)}">${pct(Fm/Mt*100,1)}</span>`:"—"}</td><td class="${Fm-Mt>=0?"up":"dn"}">${Mt?sg(Fm-Mt):"—"}</td><td>${comMeta?bateu+" de "+comMeta:"—"}</td></tr>`;}
 const rmBi=v=>Math.abs(v)>=1e9?"R$ "+(v/1e9).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+" bi":mi(v);
@@ -1023,12 +1032,12 @@ function rmMesesG(){const ms=RM.meses.slice();(D.orc||[]).forEach(o=>{if(o&&o[3]
 /* mês em andamento: realizado até o D-1 contra a meta proporcional até o D-1 (soma das metas diárias do Power BI) */
 const rmMetaParc=()=>(D.dias||[]).reduce((s,x)=>s+(x[3]||0),0);
 function rmAcumOrc(){let aF=0,aM=0;return rmMesesG().map((m,i)=>{const o=(D.orc||[]).find(x=>x[0]===m),pa=!!(o&&o[5]),f=o&&o[3]!=null?o[3]:(RM.total.fat[i]||0),mt=pa?rmMetaParc():o&&o[1]?o[1]:(RM.total.meta[i]||0);aF+=f;aM+=mt;return {m,f,mt,aF,aM,aFm:aF,pc:aM?aF/aM*100:null,pa};});}
-function rmHtml(){if(!RM)return"";const per=RM.meses[0]+"–"+RM.meses[RM.meses.length-1]+"/26",R=RM.regionais,sel=R.find(r=>r.nome===RMsel);
+function rmHtml(){if(!RM)return"";if(RM0&&D&&RM.parcD!==(D.d1&&D.d1.data)){RM=JSON.parse(RM0);rmDezParc();}const per=RM.meses[0]+"–"+rmM(RM.meses[RM.meses.length-1])+"/26",R=RM.regionais,sel=R.find(r=>r.nome===RMsel);
  const atuais=R.filter(r=>!r.anterior&&!/EM BRANCO|META NAO ALOCADA/.test(r.nome)),ant=R.filter(r=>r.anterior),sem=R.filter(r=>/EM BRANCO|META NAO ALOCADA/.test(r.nome));
  const OPS=[["","Geral (todas as regionais)"],...atuais.map(r=>[r.nome,rmNome(r.nome)])];const chips=`<div class="rmpick" id="rmPick"><button type="button" id="rmPrev" aria-label="Regional anterior">‹</button><label class="rmsel"><span>Regional</span><select id="rmSel" aria-label="Escolher regional">${OPS.map(([v,t])=>`<option value="${escH(v)}"${v===RMsel?" selected":""}>${escH(t)}</option>`).join("")}</select><i aria-hidden="true">▾</i></label><button type="button" id="rmNext" aria-label="Próxima regional">›</button></div>`;
  const fmt=v=>v.toLocaleString("pt-BR",{maximumFractionDigits:0});
  if(!sel){const P=rmAcum(RM.total),pT=P[P.length-1],G=rmAcumOrc(),g=G[G.length-1],gpc=g.aF/g.aM*100,pgc=pT.aF/pT.aM*100;
-  const dif=RM.meses.map((m,i)=>{const o=(D.orc||[]).find(x=>x[0]===m);if(!o)return"";const dm=(RM.total.meta[i]||0)-(o[1]||0),df=(RM.total.fat[i]||0)-(o[3]||0),t=[];if(Math.abs(dm)>=5e5)t.push(`meta ${dm>0?"+":"−"}${mi(Math.abs(dm))}`);if(Math.abs(df)>=5e5)t.push(`faturado ${df>0?"+":"−"}${mi(Math.abs(df))}`);return t.length?`${m.toLowerCase()} (${t.join(", ")})`:"";}).filter(Boolean);
+  const dif=RM.meses.map((m,i)=>{const o=(D.orc||[]).find(x=>x[0]===m);if(!o||RM.parc===m)return"";const dm=(RM.total.meta[i]||0)-(o[1]||0),df=(RM.total.fat[i]||0)-(o[3]||0),t=[];if(Math.abs(dm)>=5e5)t.push(`meta ${dm>0?"+":"−"}${mi(Math.abs(dm))}`);if(Math.abs(df)>=5e5)t.push(`faturado ${df>0?"+":"−"}${mi(Math.abs(df))}`);return t.length?`${m.toLowerCase()} (${t.join(", ")})`:"";}).filter(Boolean);
   const lst=atuais.map(r=>{const a=rmAcum(r),u=a[a.length-1];return {r,a,u};}).filter(x=>x.u.aM>0).sort((x,y)=>y.u.pc-x.u.pc);
   const nOk=lst.filter(x=>x.u.pc>=100).length,mx=Math.max(...lst.map(x=>x.u.pc),110);
   return chips+`<div class="kpis">
@@ -1043,7 +1052,7 @@ function rmHtml(){if(!RM)return"";const per=RM.meses[0]+"–"+RM.meses[RM.meses.
   <div class="sec">Atingimento acumulado · mês a mês</div>
   <div class="card"><div class="rmfix"><table class="rmhm rmnm"><thead><tr><th>Regional</th></tr></thead><tbody>
   ${lst.map(x=>`<tr data-rm="${escH(x.r.nome)}" style="cursor:pointer"><td><b>${escH(rmNome(x.r.nome))}</b></td></tr>`).join("")}<tr class="tot"><td>Geral (orçamento)</td></tr></tbody></table>
-  <div class="rmsc"><table class="rmhm"><thead><tr>${RM.meses.map(m=>`<th>${m}</th>`).join("")}</tr></thead><tbody>
+  <div class="rmsc"><table class="rmhm"><thead><tr>${RM.meses.map(m=>`<th>${rmM(m)}</th>`).join("")}</tr></thead><tbody>
   ${lst.map(x=>`<tr data-rm="${escH(x.r.nome)}" style="cursor:pointer">${x.a.map(c=>c.pc==null?`<td class="hm0">—</td>`:`<td class="hm ${cor(c.pc)}">${Math.round(c.pc)}%</td>`).join("")}</tr>`).join("")}
   <tr class="tot">${G.slice(0,RM.meses.length).map(c=>`<td class="hm ${cor(c.pc)}">${Math.round(c.pc)}%</td>`).join("")}</tr></tbody></table></div></div>
   <p class="note">Cada célula = faturado acumulado ÷ meta acumulada até aquele mês (só meses com meta). Verde ≥ 100% · amarelo 90–99% · vermelho &lt; 90%. Toque numa regional para o detalhe.</p></div>
@@ -1058,7 +1067,7 @@ function rmHtml(){if(!RM)return"";const per=RM.meses[0]+"–"+RM.meses[RM.meses.
   <div class="card kpi hero"><div class="l">${escH(rmNome(sel.nome))} · faturado acumulado</div><div class="v">${mi(ult.aF)}</div><div class="s">meta acumulada ${ult.aM?mi(ult.aM):"—"} · ${per}</div></div>
   <div class="card kpi"><div class="l">Atingimento acumulado</div><div class="v" style="color:${ult.aM?C[cor(ult.pc)]:"inherit"}">${ult.aM?pct(ult.pc,1):"—"}</div><div class="s">${ult.aM?sg(ult.aFm-ult.aM)+" vs meta":"sem meta no período"}</div></div></div>
   <div class="sec">Acumulado mês a mês</div>
-  <div class="card">${barsChart(rows.map((x,i)=>{const p=x.aM?x.aFm/x.aM*100:0;return {m:x.aM||null,v:x.aF,c:!x.aM?"#3b82f6":p>=100?"#22c55e":p>=90?"#f5b400":"#ef4444",t:x.aM?Math.round(p)+"%":"",l:x.m,k:i};}),360,210)}<p class="note" style="margin:6px 0 0">Barras = faturado acumulado (cor = atingimento) · traço = meta acumulada · % = faturado ÷ meta. <b>Toque num mês</b> para o detalhe.</p></div>
+  <div class="card">${barsChart(rows.map((x,i)=>{const p=x.aM?x.aFm/x.aM*100:0;return {m:x.aM||null,v:x.aF,c:!x.aM?"#3b82f6":p>=100?"#22c55e":p>=90?"#f5b400":"#ef4444",t:x.aM?Math.round(p)+"%":"",l:rmM(x.m),k:i};}),360,210)}<p class="note" style="margin:6px 0 0">Barras = faturado acumulado (cor = atingimento) · traço = meta acumulada · % = faturado ÷ meta. <b>Toque num mês</b> para o detalhe.</p></div>
   <div class="card"><div class="tw"><table><thead><tr><th>Mês</th><th>Faturado</th><th>Meta</th><th>Ating. mês</th><th>Fat. acum.</th><th>Meta acum.</th><th>Ating. acum.</th><th>Gap acum.</th></tr></thead><tbody>
   ${rows.map(x=>`<tr><td><b>${x.m}/26</b></td><td>${fmt(x.f)}</td><td>${x.mt?fmt(x.mt):"—"}</td><td>${x.mt?`<span class="pill ${cor(x.f/x.mt*100)}">${pct(x.f/x.mt*100,1)}</span>`:"sem meta"}</td><td>${fmt(x.aF)}</td><td>${x.aM?fmt(x.aM):"—"}</td><td>${x.aM?`<span class="pill ${cor(x.pc)}">${pct(x.pc,1)}</span>`:"—"}</td><td class="${x.aFm-x.aM>=0?"up":"dn"}">${x.aM?sg(x.aFm-x.aM):"—"}</td></tr>`).join("")}
   </tbody></table></div><p class="note">Fonte: ${escH(RM.fonte)}. Meses “sem meta” não entram no atingimento nem no gap acumulados (mesma regra da planilha).</p></div>`;}
@@ -1090,7 +1099,7 @@ function rmPop(sl){if(!matchMedia("(pointer:fine)").matches)return;const box=sl.
   if(e.key==="Escape"){e.preventDefault();fecha();sl.focus();}else if(/Arrow(Down|Right)/.test(e.key)){e.preventDefault();it[(i+1)%it.length].focus();}else if(/Arrow(Up|Left)/.test(e.key)){e.preventDefault();it[(i-1+it.length)%it.length].focus();}};
  const abre=()=>{if(document.querySelector(".rmpop")){fecha();return;}const pop=document.createElement("div");pop.className="rmpop";pop.setAttribute("role","listbox");
   pop.innerHTML=[...sl.options].map(o=>{const u=info(o.value),pc=u&&u.pc!=null?u.pc:null,c=pc==null?"var(--ink2)":C[cor(pc)];
-   return `<button type="button" role="option" data-v="${escH(o.value)}" class="${o.value===RMsel?"on":""}"${o.value===RMsel?' aria-selected="true"':""}><b>${escH(o.textContent)}</b><span><em style="color:${c}">${pc==null?"sem meta":pct(pc,1)}</em><small>${u?mi(u.aF):""}</small></span><i style="width:${pc==null?0:Math.min(100,pc/1.6)}%;background:${c}"></i></button>`;}).join("")+`<p>Atingimento acumulado ${RM.meses[0]}–${RM.meses[RM.meses.length-1]} · faturado acumulado · Esc fecha</p>`;
+   return `<button type="button" role="option" data-v="${escH(o.value)}" class="${o.value===RMsel?"on":""}"${o.value===RMsel?' aria-selected="true"':""}><b>${escH(o.textContent)}</b><span><em style="color:${c}">${pc==null?"sem meta":pct(pc,1)}</em><small>${u?mi(u.aF):""}</small></span><i style="width:${pc==null?0:Math.min(100,pc/1.6)}%;background:${c}"></i></button>`;}).join("")+`<p>Atingimento acumulado ${RM.meses[0]}–${rmM(RM.meses[RM.meses.length-1])} · faturado acumulado · Esc fecha</p>`;
   box.after(pop);box.classList.add("open");pop.querySelectorAll("button").forEach(b=>b.onclick=()=>{fecha();rmIr(b.dataset.v);});
   (pop.querySelector("button.on")||pop.querySelector("button")).focus({preventScroll:true});
   document.addEventListener("pointerdown",fora,true);document.addEventListener("keydown",tecla,true);};
