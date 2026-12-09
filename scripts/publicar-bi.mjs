@@ -34,7 +34,7 @@ const nav = await chromium.launch(); const pg = await nav.newPage();
 await pg.goto(url); await pg.waitForFunction(() => window.FarolPDF && FarolPDF.parseBI && typeof textoPDF === "function" && typeof mergeFarol === "function");
 const bytes = f => Array.from(fs.readFileSync(f));
 
-const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes }) => {
+const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX }) => {
   const toU = arr => Uint8Array.from(arr);
   const txtDe = async (arr, nome) => (await textoPDF(new File([toU(arr)], nome, { type: "application/pdf" }))).join("\n");
   const txtDia = await txtDe(dia.bytes, "dia.pdf"), txtReg = await txtDe(reg.bytes, "regionais.pdf");
@@ -50,17 +50,17 @@ const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes }) =>
   let R = null;
   if (rev) { const txtRev = await txtDe(rev.bytes, "revista.pdf"); const pages = await textoPDF(new File([toU(rev.bytes)], "revista.pdf", { type: "application/pdf" }));
     if (!/MORNING|OPERATIONAL NEWS|Performance por dia/i.test(txtRev)) throw new Error("O PDF da revista não é a Morning Operational News.");
-    R = FarolPDF.parse(pages); Dx.dds = R.dds || Dx.dds; Dx.editorial = R.editorial || Dx.editorial; Dx.frase = R.frase || Dx.frase;
+    R = FarolPDF.parse(pages); Dx.dds = R.dds || Dx.dds; Dx.editorial = R.editorial || Dx.editorial; Dx.frase = R.frase || Dx.frase; if (DDSX) Dx.dds = { titulo: "Pare, pense e aja", texto: DDSX, autor: "" }; if (Dx.frase && Dx.frase.autor) Dx.frase.autor = String(Dx.frase.autor).replace(/[.\s]+$/, "");
     if (R.d1 && R.d1.data === Dx.d1.data) { normRegs(Dx); normRegs(R); Dx.farol = R.farol.map(f => [f[0], f[1]]); } }
   Dx.meta = Object.assign(Dx.meta || {}, { modo: "pdf" });
-  const resumo = { chaves: Dx.reg && Dx.reg[0] ? Object.keys(Dx.reg[0]) : null, amostra: Dx.reg && Dx.reg[0], prevFarol: prev && prev.farol ? prev.farol.map(f => f[0]) : null, prevRegNomes: prev && prev.reg ? prev.reg.map(r => r[0]) : null, data: Dx.d1.data, fat: Dx.d1.fat, meta: Dx.d1.meta, acum: Dx.mes && Dx.mes.acum, regionais: (Dx.reg || []).map(r => [r.nome || r.regional || r[0], r.fat ?? r.faturamento ?? null, r.atingimento ?? null]), farol: Dx.farol, revista: !!R };
+  const resumo = { chaves: Dx.reg && Dx.reg[0] ? Object.keys(Dx.reg[0]) : null, amostra: Dx.reg && Dx.reg[0], prevFarol: prev && prev.farol ? prev.farol.map(f => f[0]) : null, prevRegNomes: prev && prev.reg ? prev.reg.map(r => r[0]) : null, data: Dx.d1.data, fat: Dx.d1.fat, meta: Dx.d1.meta, acum: Dx.mes && Dx.mes.acum, regionais: (Dx.reg || []).map(r => [r[0], r[1], r[3]]), dds: Dx.dds, frase: Dx.frase, farol: Dx.farol, revista: !!R };
   if (seco) return { resumo };
   if (!prev && !base0) throw new Error("Sem edição anterior para conferir a senha.");
   const ed = await cifrar(Dx, senha);
   const volta = await decifrar(ed, senha); if (volta.d1.data !== Dx.d1.data) throw new Error("Falha na conferência da criptografia.");
   const rv = rev ? await cifrarBytes(toU(rev.bytes), senha) : null;
   return { resumo, iso: isoOf(Dx.d1.data), ed, rv };
-}, { dia: { bytes: bytes(dia) }, reg: { bytes: bytes(reg) }, rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes });
+}, { dia: { bytes: bytes(dia) }, reg: { bytes: bytes(reg) }, rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes, DDSX: process.env.DDSX || "" });
 await nav.close(); srv.close();
 
 console.log(JSON.stringify(res.resumo, null, 1));
