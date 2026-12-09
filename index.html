@@ -850,7 +850,7 @@ function metaAnoFesta(){if(!document.documentElement.classList.contains("meta-an
  const w=document.createElement("div");w.className="confete";w.setAttribute("aria-hidden","true");const cs=["#c0c7cf","#e6eaee","#8e98a3","#ffffff","#22c55e","#3b82f6"];
  for(let i=0;i<70;i++){const s=document.createElement("i");s.style.left=Math.random()*100+"%";s.style.background=cs[i%cs.length];s.style.animationDelay=(Math.random()*1.2)+"s";s.style.animationDuration=(2.6+Math.random()*1.8)+"s";s.style.transform=`rotate(${Math.random()*360}deg)`;w.appendChild(s);}
  document.body.appendChild(w);setTimeout(()=>w.remove(),5200);}
-function vHoje(){const h=instCardHtml()+metaAnoHtml()+vHoje0();setTimeout(metaAnoFesta,400);return h;}
+function vHoje(){document.documentElement.classList.remove("meta-ano");return instCardHtml()+vHoje0();}
 function vHoje0(){const f=D.farol;const nG=f.filter(x=>x[1]>=100).length,nY=f.filter(x=>x[1]>=90&&x[1]<100).length,nR=f.length-nG-nY;
  const ag=D.reg.filter(r=>r[3]<100);
  return `${msgBar()}
