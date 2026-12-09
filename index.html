@@ -507,17 +507,17 @@ html.t-white .nbS,html.t-white .nbF{border-color:var(--line)}
 html.t-white .nbF span{background:#eef2f8;color:var(--ink)}
 
 /* meta orçada do ano batida */
-.manoW{grid-column:1/-1!important}@media (min-width:600px){.manoW .mano{margin:0}}.mano{display:flex;gap:16px;align-items:center;margin:0 0 14px;padding:16px 20px;border-radius:18px;background:linear-gradient(120deg,#7a4d00,#c98a00 45%,#f5c542 75%,#ffe38a);color:#2b1a00;box-shadow:0 6px 24px rgba(201,138,0,.35);position:relative;overflow:hidden}
+.manoW{grid-column:1/-1!important}@media (min-width:600px){.manoW .mano{margin:0}}.mano{display:flex;gap:16px;align-items:center;margin:0 0 14px;padding:16px 20px;border-radius:18px;background:linear-gradient(120deg,#5f6670,#9aa3ad 40%,#d9dee4 70%,#f4f6f8);color:#1d232b;box-shadow:0 6px 24px rgba(160,170,182,.35);position:relative;overflow:hidden}
 .mano:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-100%);animation:manoBrilho 3.5s ease-in-out 1s infinite}
 .manoI{font-size:40px;line-height:1;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
 .manoT{display:flex;flex-direction:column;gap:3px;position:relative;z-index:1}
-.manoT small{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#5a3600}
-.manoT>b{font-size:22px;font-weight:900;color:#1f1300}
-.manoT span{font-size:14px;color:#3a2400}.manoT em{font-style:normal;font-size:13px;font-weight:700;color:#5a3600}
+.manoT small{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#3b4450}
+.manoT>b{font-size:22px;font-weight:900;color:#11161d}
+.manoT span{font-size:14px;color:#2a313a}.manoT em{font-style:normal;font-size:13px;font-weight:700;color:#3b4450}
 @keyframes manoBrilho{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
-html.meta-ano header{box-shadow:inset 0 -3px 0 #f5b400}
-html.meta-ano .kpi.hero{background:linear-gradient(135deg,#6b4300,#b37a00 55%,#e0a915)!important;color:#fff}
-html.meta-ano nav.tabs button.on{box-shadow:inset 3px 0 0 #f5b400}
+html.meta-ano header{box-shadow:inset 0 -3px 0 #c0c7cf}
+html.meta-ano .kpi.hero{background:linear-gradient(135deg,#4b525b,#7f8892 55%,#aeb6bf)!important;color:#fff}
+html.meta-ano nav.tabs button.on{box-shadow:inset 3px 0 0 #c0c7cf}
 .confete{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
 .confete i{position:absolute;top:-14px;width:9px;height:14px;border-radius:2px;opacity:.95;animation-name:confCai;animation-timing-function:cubic-bezier(.25,.6,.45,1);animation-fill-mode:forwards}
 @keyframes confCai{to{top:105%;transform:translateX(40px) rotate(720deg)}}
@@ -847,7 +847,7 @@ const maBi=v=>"R$ "+(v/1e9).toLocaleString("pt-BR",{minimumFractionDigits:2,maxi
 function metaAnoHtml(){const M=metaAnoInfo();document.documentElement.classList.toggle("meta-ano",!!M);if(!M)return"";const ano=(D.d1&&D.d1.data||"").slice(-4)||"do ano";
  return `<section class="manoW"><div class="mano" role="status"><div class="manoI" aria-hidden="true">🏆</div><div class="manoT"><small>Conquista do Grupo LOS</small><b>Meta orçada de ${ano} batida!</b><span>${maBi(M.ytd)} faturados contra ${maBi(D.metaAno)} de meta do ano · <b>${pct(M.ytd/D.metaAno*100,1)}</b> · +${mi(M.ytd-D.metaAno)}${M.dia?` · superada em ${String(M.dia).replace(/[^0-9\/]/g,"")}`:""}</span>${M.prox?`<em>Próximo alvo: super meta +${M.prox[0]}% (${maBi(M.prox[1])}) · faltam ${mi(M.prox[1]-M.ytd)}</em>`:`<em>Todas as super metas batidas!</em>`}</div></div></section>`;}
 function metaAnoFesta(){if(!document.documentElement.classList.contains("meta-ano"))return;if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const k="farolFestaMetaAno",id=(D.d1&&D.d1.data)||"x";if(LS.get(k,"")===id)return;LS.set(k,id);
- const w=document.createElement("div");w.className="confete";w.setAttribute("aria-hidden","true");const cs=["#f5b400","#ffd84d","#22c55e","#3b82f6","#ef4444","#ffffff"];
+ const w=document.createElement("div");w.className="confete";w.setAttribute("aria-hidden","true");const cs=["#c0c7cf","#e6eaee","#8e98a3","#ffffff","#22c55e","#3b82f6"];
  for(let i=0;i<70;i++){const s=document.createElement("i");s.style.left=Math.random()*100+"%";s.style.background=cs[i%cs.length];s.style.animationDelay=(Math.random()*1.2)+"s";s.style.animationDuration=(2.6+Math.random()*1.8)+"s";s.style.transform=`rotate(${Math.random()*360}deg)`;w.appendChild(s);}
  document.body.appendChild(w);setTimeout(()=>w.remove(),5200);}
 function vHoje(){const h=instCardHtml()+metaAnoHtml()+vHoje0();setTimeout(metaAnoFesta,400);return h;}
