@@ -1,6 +1,14 @@
 {
  "versoes": [
   {
+   "v": "2026.12.12",
+   "data": "12/12/2026",
+   "itens": [
+    "Números em milhões mais fiéis ao Power BI: a casa decimal é cortada, nunca arredondada para cima (R$ 6.992.573 aparece como R$ 6,9 mi)",
+    "Edição do dia publicada automaticamente direto do Power BI, com aviso na tela bloqueada"
+   ]
+  },
+  {
    "v": "2026.11.30",
    "data": "30/11/2026",
    "itens": [

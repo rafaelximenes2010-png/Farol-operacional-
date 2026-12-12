@@ -558,7 +558,8 @@ let D=null;
 /* ===== utilidades ===== */
 const $=s=>document.querySelector(s);
 const brl=v=>v==null?"—":"R$ "+Math.round(v).toLocaleString("pt-BR");
-const mi=v=>v==null?"—":"R$ "+(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1})+" mi";
+const tr1=x=>Math.trunc(x*10+(x<0?-1e-9:1e-9))/10; // valores em milhões: corta a 2ª casa, nunca arredonda para cima (6.992.573 = 6,9 mi)
+const mi=v=>v==null?"—":"R$ "+tr1(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1})+" mi";
 const pct=(v,d=0)=>v==null?"—":v.toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d})+"%";
 const sg=v=>(v>=0?"+":"−")+brl(Math.abs(v)).replace("R$ ","R$ ");
 const cor=p=>p>=100?"g":p>=90?"y":"r";
@@ -652,7 +653,7 @@ const titReg=n=>n.toLowerCase().replace(/(^|[\s\/-])(\S)/g,(m,a,b)=>a+b.toUpperC
 function resumoHtml(){const f=D.farol,g=f.filter(x=>x[1]>=100),y=f.filter(x=>x[1]>=90&&x[1]<100),r=f.filter(x=>x[1]<90);
  const ag=D.reg.filter(x=>x[3]<100);const best=f.reduce((m,x)=>x[1]>m[1]?x:m);const L=(id,t)=>`<a data-m="${id}">${t}</a>`;
  const nm=x=>`<a data-reg="${x[0]}">${tit(x[0])}</a> (${pct(x[1])})`;const lista=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" e "+a[a.length-1];
- const pj=D.proj3.map(x=>x[1]),pmin=Math.min(...pj),pmax=Math.max(...pj);const f1=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
+ const pj=D.proj3.map(x=>x[1]),pmin=Math.min(...pj),pmax=Math.max(...pj);const f1=v=>tr1(v).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
  const dd=D.dias.map(x=>[x[0],x[2]/x[3]*100]);const bd=dd.reduce((m,x)=>x[1]>m[1]?x:m),wd=dd.reduce((m,x)=>x[1]<m[1]?x:m);
  const top2=[...D.reg].sort((a,b)=>b[1]-a[1]).slice(0,2),c2=top2.reduce((s,x)=>s+x[1],0)/D.reg.reduce((s,x)=>s+x[1],0)*100;
  const d2=D.dias.length>1?D.dias[D.dias.length-2][0]:"D-2";
@@ -774,7 +775,7 @@ const XTRA={
   const card=(l,v,sub,inf,col)=>`<div class="xk" data-info="${inf}"><small>${l}</small><b style="${col?"color:"+col:""}">${v}</b><span>${sub}</span></div>`;
   return {t:"Momentum e folga",s:"como o mês está andando",mob:1,h:`<div class="card xmom">${card("Sequência na meta",st+" dia"+(st===1?"":"s"),"recorde do mês: "+best,"Dias seguidos, até o D-1, com faturamento igual ou acima da meta do dia.",st?"#22c55e":"#ff5a5a")}
   ${card("Últimos 3 dias",pct(l3p),"vs "+pct(mp)+" no mês","Atingimento somado dos 3 últimos dias comparado ao do mês inteiro (régua Power BI). Acima = acelerando.",xCor(l3p))}
-  ${card("Folga acumulada",(folga>=0?"+":"")+folga.toLocaleString("pt-BR",{maximumFractionDigits:1})+" dias","de meta média restante","Quanto o acumulado está acima da meta orçada proporcional, convertido em dias de meta média dos dias úteis restantes.",folga>=0?"#22c55e":"#ff5a5a")}
+  ${card("Folga acumulada",(folga>=0?"+":"")+tr1(folga).toLocaleString("pt-BR",{maximumFractionDigits:1})+" dias","de meta média restante","Quanto o acumulado está acima da meta orçada proporcional, convertido em dias de meta média dos dias úteis restantes.",folga>=0?"#22c55e":"#ff5a5a")}
   ${card("Índice de esforço",pct(esf),"necessário ÷ realizado","Ritmo diário necessário para a meta orçada dividido pela média realizada por dia útil. Abaixo de 100% = a meta sai mantendo o ritmo atual.",esf<=100?"#22c55e":esf<=110?"#f5b400":"#ff5a5a")}</div>`};},
  conc(){const r=[...D.reg].sort((a,b)=>b[1]-a[1]),t=r.reduce((s,x)=>s+x[1],0);if(!t)return"";const pal=["#5b9bff","#22c55e","#b18cff","#f5b400","#ff7a7a","#2dd4bf","#f472b6","#a3e635","#94a3b8","#fb923c"];
   const t3=r.slice(0,3).reduce((s,x)=>s+x[1],0)/t*100,mx=r[0][1]/t*100;
@@ -927,12 +928,12 @@ function vProj(){const n=30,real=[],metaL=[],projL=[];let a=0;D.dias.forEach(x=>
   <div class="card kpi hero" data-m="falta"><div class="l">Falta p/ meta orçada</div><div class="v">${mi(falta)}</div><div class="s">meta ${mi(M.metaOrc)} · BI ${mi(M.metaBI)}</div></div>
   <div class="card kpi lit" data-m="du"><div class="l">Dias úteis restantes</div><div class="v">${M.duRest}</div><div class="s">seg–sex, sem feriados</div></div>
   <div class="card kpi" data-m="necDU"><div class="l">Necessário / dia útil</div><div class="v">${mi(necDU)}</div><div class="s">realizado: ${mi(M.mediaDU)}/dia útil</div></div>
-  <div class="card kpi" data-m="proj"><div class="l">Fechamento projetado</div>${(()=>{const v=D.proj3.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),f1=x=>x.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});return `<div class="v">R$ ${f1(mx)} mi</div><div class="s">faixa R$ ${f1(mn)} a ${f1(mx)} mi · ${mn*1e6>=M.metaOrc?"todas acima da meta":"atenção à meta"}</div>`;})()}</div></div>
+  <div class="card kpi" data-m="proj"><div class="l">Fechamento projetado</div>${(()=>{const v=D.proj3.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),f1=x=>tr1(x).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});return `<div class="v">R$ ${f1(mx)} mi</div><div class="s">faixa R$ ${f1(mn)} a ${f1(mx)} mi · ${mn*1e6>=M.metaOrc?"todas acima da meta":"atenção à meta"}</div>`;})()}</div></div>
  <h2>Trajetória do mês <small>toque para detalhar</small></h2>
  <div class="card drl" data-m="proj">${lineChart([{pts:metaL,c:"var(--lnG)",dash:1,w:2},{pts:projL,c:"var(--lnP)",dash:1,w:2.2,end:1},{pts:real,c:"var(--lnB)",fill:1,w:3}],360,210,{n:30,mark:9,labels:[[0,"01"],[4,"05"],[9,"10"],[14,"15"],[19,"20"],[24,"25"],[29,"30"]]})}
  <div class="legend"><span><i style="background:var(--lnB)"></i>Realizado</span><span><i style="background:var(--lnP)"></i>Projeção ${mi(M.proj)}</span><span><i style="background:var(--lnG)"></i>Meta orçada ${mi(M.metaOrc)}</span></div></div>
  <h2>Três projeções × meta <small>toque em cada linha</small></h2>
- <div class="card rank rk3">${(()=>{const mo=M.metaOrc/1e6,rows=[...D.proj3.map(p=>[p[0],p[1],"#8b5cf6",1]),["Meta orçada",mo,"#60a5fa",0],["Meta Power BI",M.metaBI/1e6,"#94a3b8",2]],f1=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1}),med=D.proj3.reduce((s,p)=>s+p[1],0)/(D.proj3.length||1);
+ <div class="card rank rk3">${(()=>{const mo=M.metaOrc/1e6,rows=[...D.proj3.map(p=>[p[0],p[1],"#8b5cf6",1]),["Meta orçada",mo,"#60a5fa",0],["Meta Power BI",M.metaBI/1e6,"#94a3b8",2]],f1=v=>tr1(v).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1}),med=D.proj3.reduce((s,p)=>s+p[1],0)/(D.proj3.length||1);
   return rows.map((p,i)=>{const d=p[1]-mo;return `<div class="rk" data-m="${i<D.proj3.length?"proj":"metas"}"><span>${p[0]} ›</span><div class="bar"><span style="width:${p[1]/mxp*100}%;background:${p[2]}"></span><em style="left:${mo/mxp*100}%"></em></div><span>${f1(p[1])} mi</span><i class="${p[3]===0?"":d>=0?"up":"dn"}">${p[3]===0?"referência":(d>=0?"+":"−")+f1(Math.abs(d))+" mi"}</i></div>`;}).join("")+(D.proj3.length?`<p class="note rk3n">Média das ${D.proj3.length} projeções: <b>${f1(med)} mi</b> · ${pct(med/mo*100,1)} da meta orçada. Traço vertical = meta orçada.</p>`:"");})()}</div>
  <h2>Ritmo por dia útil <small>toque para detalhar</small></h2>
  <div class="card drl" data-m="necDU">${barsChart([{v:M.mediaDU,c:"#3b82f6",t:mi(M.mediaDU),l:"Realizado"},{v:M.metaMediaRest,c:"#94a3b8",t:mi(M.metaMediaRest),l:"Meta média restante"},{v:necDU,c:"#8b5cf6",t:mi(necDU),l:"Necessário p/ meta"} ],360,250)}</div>
@@ -1228,7 +1229,7 @@ const faixaAting=pc=>pc>=110?3:pc>=107?2:pc>=105?1:pc>=100?0:-1;
 function bonusMax(cargo,f){const c=CARGOS.find(x=>x[0]===cargo)[1];return f<0?0:c.slice(0,f+1).reduce((a,b)=>a+b,0);}
 const pctEbitda=e=>e<80?0:Math.min(e,120);
 function ponteSVG(base,proj,acum,w=360,h=290){const pad={l:34,r:8,t:26,b:40};const lv=FAIXAS.map(f=>base*(1+f[1]/100));const top=Math.max(proj,lv[3])*1.06,bot=base*.86;
- const f1=v=>(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
+ const f1=v=>tr1(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
  const Y=v=>pad.t+(h-pad.t-pad.b)*(1-(v-bot)/(top-bot));const items=[["Meta",bot,base,"#3f6fd8",`<b>Meta orçada do mês: R$ ${f1(base)} mi</b><br>Valor do orçamento para o mês. Abaixo disso não há elegibilidade.`],
   ["+5%",lv[0],lv[1],"#3f6c99",`<b>Super meta +5%: R$ ${f1(lv[1])} mi</b><br>Degrau de R$ ${f1(lv[1]-lv[0])} mi acima da meta.`],["+7%",lv[1],lv[2],"#6f8fd0",`<b>Super meta +7%: R$ ${f1(lv[2])} mi</b><br>Mais R$ ${f1(lv[2]-lv[1])} mi sobre o +5%.`],
   ["+10%",lv[2],lv[3],"#b8862e",`<b>Super meta +10%: R$ ${f1(lv[3])} mi</b><br>Faixa máxima: mais R$ ${f1(lv[3]-lv[2])} mi sobre o +7%.`],
@@ -1237,7 +1238,7 @@ function ponteSVG(base,proj,acum,w=360,h=290){const pad={l:34,r:8,t:26,b:40};con
  const bw=(w-pad.l-pad.r)/items.length;let g="";
  [bot,base,lv[3],top].forEach(v=>{g+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${pad.l-4}" y="${Y(v)+4}" font-size="10" text-anchor="end" style="fill:var(--ink2)">${Math.round(v/1e6)}</text>`;});
  items.forEach((it,i)=>{const x=pad.l+i*bw+bw*.12,ww=bw*.76,y1=Y(it[2]),y0=Y(it[1]);g+=`<rect x="${x}" y="${Math.min(y1,y0)}" width="${ww}" height="${Math.max(3,Math.abs(y0-y1))}" rx="4" fill="${it[3]}" data-tip="${it[4].replace(/"/g,"&quot;")}" style="cursor:pointer"/>`;
-  const val=i===0||i===5?f1(it[2]):"+"+((it[2]-it[1])/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1});
+  const val=i===0||i===5?f1(it[2]):"+"+tr1((it[2]-it[1])/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1});
   g+=`<text x="${x+ww/2}" y="${Math.min(y1,y0)-6}" font-size="11.5" font-weight="900" text-anchor="middle" style="fill:${i===0||i===5?"var(--ink)":it[3]}">${val}</text><text x="${x+ww/2}" y="${h-pad.b+16}" font-size="10.5" font-weight="600" text-anchor="middle" style="fill:var(--ink2)">${it[0]}</text>`;
   if(i<4) g+=`<line x1="${x+ww}" x2="${x+bw}" y1="${y1}" y2="${y1}" stroke="#9aa3b5" stroke-dasharray="2 2"/>`;});
  if(acum!=null&&acum>bot){g+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${Y(acum)}" y2="${Y(acum)}" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="5 4"/><text x="${w-pad.r}" y="${Y(acum)-5}" font-size="10.5" font-weight="700" text-anchor="end" fill="#ef4444" data-tip="<b>Realizado até o D-1: R$ ${f1(acum)} mi</b><br>${pct(acum/base*100)} da meta orçada do mês.">realizado ${mi(acum)}</text>`;}
@@ -1255,7 +1256,7 @@ function anoProj(novVal){const mI=D.orc.findIndex(x=>x[5]);const fech=D.orc.filt
  const futuros=D.orc.slice(mI+1).reduce((a,x)=>a+(x[1]||0),0);return {real,nov:novVal,fut:futuros,tot:real+novVal+futuros,mI,nFech:fech.length};}
 function ponteAno(A,meta,w=360,h=320){const pad={l:12,r:84,t:30,b:40};const lv=FAIXAS.map(f=>meta*(1+f[1]/100));const top=Math.max(A.tot,lv[3])*1.03,bot=Math.min(A.real,meta)*.9;
  const Y=v=>pad.t+(h-pad.t-pad.b)*(1-(v-bot)/(top-bot));const mes=D.orc[A.mI]?D.orc[A.mI][0]:"Mês";const ult=(D.orc[A.mI-1]||["—"])[0];const prox=D.orc.slice(A.mI+1).map(x=>x[0]).join("–")||"—";
- const f1=v=>(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
+ const f1=v=>tr1(v/1e6).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
  const it=[["Real. até "+ult,bot,A.real,"#3f6fd8",`<b>Realizado jan–${ult.toLowerCase()}: R$ ${f1(A.real)} mi</b><br>Faturamento dos ${A.nFech} meses já fechados do ano. É a base firme da ponte.`],
   ["+"+mes+" (proj.)",A.real,A.real+A.nov,"#1e8e4e",`<b>${mes} projetado: +R$ ${f1(A.nov)} mi</b><br>Projeção do Power BI para o mês em andamento (realizado até o D-1 + projeção até o fim do mês).`],
   ["+"+prox+" (orç.)",A.real+A.nov,A.tot,"#6fbf8a",`<b>${prox} no orçado: +R$ ${f1(A.fut)} mi</b><br>Meses que ainda não começaram entram pelo valor do orçamento (meta orçada).`],
