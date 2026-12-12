@@ -1,0 +1,73 @@
+name: Publicar entrada do Power BI
+# A tarefa diária das 5h lê o indicadores_flash no Power BI (Chrome do Rafael), cifra os números com a chave
+# pública (data/entrada-chave.txt) e grava data/entrada/<data>.enc. Este robô, com o segredo FAROL_SENHA,
+# abre a entrada, publica a edição do dia (Hoje/Mês/Regionais/Farol) e a projeção por regional, grava o aviso
+# "Flash Atualizado!" (o Worker farol-push manda a notificação para todos os aparelhos) e apaga a entrada.
+# Na primeira execução (ou se a chave sumir) cria data/entrada-chave.txt a partir do segredo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/entrada/**"
+      - ".github/workflows/publicar-entrada.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar-entrada
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      FAROL_SENHA: ${{ secrets.FAROL_SENHA }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Conferir segredo
+        run: |
+          [ -n "$FAROL_SENHA" ] || { echo "::error::Segredo FAROL_SENHA não configurado (Settings › Secrets and variables › Actions)."; exit 1; }
+      - name: Chave pública da entrada
+        run: |
+          set -e
+          git config user.name "Farol Operacional (automático)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          CH=$(node scripts/entrada-bi.mjs chave)
+          if [ "$(cat data/entrada-chave.txt 2>/dev/null)" != "$CH" ]; then
+            echo "$CH" > data/entrada-chave.txt
+            git add data/entrada-chave.txt
+            git commit -q -m "Entrada: chave pública da entrada automática"
+            for t in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
+      - name: Há entrada para publicar?
+        id: ent
+        run: |
+          F=$(ls data/entrada/*.enc 2>/dev/null | sort | tail -1 || true)
+          echo "arquivo=$F" >> "$GITHUB_OUTPUT"
+          [ -n "$F" ] && echo "Entrada: $F" || echo "Nenhuma entrada pendente."
+      - name: Preparar navegador
+        if: steps.ent.outputs.arquivo != ''
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Publicar edição, projeção e aviso
+        if: steps.ent.outputs.arquivo != ''
+        run: |
+          set -e
+          F="${{ steps.ent.outputs.arquivo }}"
+          ISO=$(node scripts/entrada-bi.mjs abrir "$F" "$RUNNER_TEMP/bi")
+          node scripts/publicar-bi.mjs "$RUNNER_TEMP/bi/dia.txt" "$RUNNER_TEMP/bi/reg.txt"
+          node scripts/publicar-projecao.mjs "$RUNNER_TEMP/bi/proj.txt" || echo "::warning::Projeção por regional não publicada (veja o log acima)."
+          git rm -q data/entrada/*.enc
+          BR=$(date -d "$ISO" +%d/%m/%Y)
+          ATE=$(TZ=America/Sao_Paulo date -d "tomorrow 23:59" +%Y-%m-%dT%H:%M:00-03:00)
+          printf '{\n "id": "%s",\n "titulo": "Flash Atualizado!",\n "texto": "Os números de %s já estão no Farol. Abra o app para ver o resultado do dia.",\n "ate": "%s"\n}\n' "edicao-$ISO" "$BR" "$ATE" > data/aviso.json
+          git add data/edicoes data/ultimo.enc data/projreg.enc data/aviso.json
+          git commit -q -m "Edição de $BR publicada automaticamente (Power BI)"
+          for t in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

@@ -73,3 +73,13 @@ INTEGRIDADE E BACKUP (23/11/2026)
   Para apagar uma edição de propósito: desative o workflow antes, senão ela volta.
 - Teste local: node scripts/integridade.mjs            (só confere)
                node scripts/integridade.mjs <commit>   (confere e restaura a partir do commit indicado)
+
+PUBLICAÇÃO AUTOMÁTICA DIRETO DO POWER BI (12/12/2026)
+- Tarefa agendada das 4h40 (Chrome do Rafael): abre o indicadores_flash, lê o Painel de Resultados (Regional = Todos)
+  e o Fechamento com scripts/ler-powerbi.js, e grava data/entrada/<data>.enc com scripts/entrada-bi.mjs cifrar.
+  A entrada é cifrada com a chave PÚBLICA data/entrada-chave.txt: quem grava não precisa da senha da equipe.
+- Workflow "Publicar entrada do Power BI" (.github/workflows/publicar-entrada.yml), com o segredo FAROL_SENHA
+  (Settings › Secrets and variables › Actions): abre a entrada, publica a edição (publicar-bi.mjs) e a projeção
+  (publicar-projecao.mjs) com os textos no formato dos PDFs, grava data/aviso.json ("Flash Atualizado!") e apaga a entrada.
+  O Worker farol-push manda a notificação para todos os aparelhos em até 5 minutos.
+- Se trocar a senha da equipe, atualize o segredo FAROL_SENHA: a chave pública é recriada sozinha na próxima execução.

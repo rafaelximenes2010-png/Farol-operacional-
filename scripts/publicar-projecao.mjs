@@ -26,13 +26,12 @@ const arq = path.join(RAIZ, "data/projreg.enc");
 
 const nav = await chromium.launch(); const pg = await nav.newPage();
 await pg.goto(url); await pg.waitForFunction(() => window.FarolPDF && FarolPDF.parseProj && typeof textoPDF === "function");
-const b64 = fs.readFileSync(pdf).toString("base64");
+const b64 = pdf.endsWith(".txt") ? null : fs.readFileSync(pdf).toString("base64"), texto = pdf.endsWith(".txt") ? fs.readFileSync(pdf, "utf8") : null;  // .txt = texto já extraído (scripts/entrada-bi.mjs)
 const atual = fs.existsSync(arq) ? fs.readFileSync(arq, "utf8") : null;
 const ultimo = fs.existsSync(path.join(RAIZ, "data/ultimo.enc")) ? fs.readFileSync(path.join(RAIZ, "data/ultimo.enc"), "utf8") : null;
 
-const res = await pg.evaluate(async ({ b64, senha, seco, atual, ultimo }) => {
-  const u = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
-  const txt = (await textoPDF(new File([u], "projecao.pdf", { type: "application/pdf" }))).join("\n");
+const res = await pg.evaluate(async ({ b64, texto, senha, seco, atual, ultimo }) => {
+  const txt = texto != null ? texto : (await textoPDF(new File([Uint8Array.from(atob(b64), c => c.charCodeAt(0))], "projecao.pdf", { type: "application/pdf" }))).join("\n");
   if (FarolPDF.tipo(txt) !== "proj") throw new Error("Este PDF não é a Projeção de cada regional (Fechamento por regional com Projeção e Volume).");
   const P = FarolPDF.parseProj(txt);
   if (!P.mes) throw new Error("O PDF não mostra o período do mês.");
@@ -45,7 +44,7 @@ const res = await pg.evaluate(async ({ b64, senha, seco, atual, ultimo }) => {
   const enc = await cifrar(base, senha); const volta = await decifrar(enc, senha);
   if (volta.meses[P.mes].total.proj !== P.total.proj) throw new Error("Falha na conferência da criptografia.");
   return { P, enc };
-}, { b64, senha, seco, atual, ultimo });
+}, { b64, texto, senha, seco, atual, ultimo });
 await nav.close(); srv.close();
 
 const P = res.P;

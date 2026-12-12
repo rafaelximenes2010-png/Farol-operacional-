@@ -2,6 +2,7 @@
 // igual ao "Carregar PDF" do app, opcionalmente com a revista do dia (DDS, editorial, farol).
 // Grava data/edicoes/<iso>.enc, data/ultimo.enc e, se houver revista, data/revistas/<iso>.enc.
 // Uso: FAROL_SENHA=... node scripts/publicar-bi.mjs dia.pdf regionais.pdf [revista.pdf] [--seco]
+// dia e regionais também podem ser .txt já no formato do texto do PDF (gerados por scripts/entrada-bi.mjs).
 import { createRequire } from "module";
 import http from "http";
 import fs from "fs";
@@ -33,11 +34,12 @@ const edicoes = Object.fromEntries(fs.readdirSync(dirEd).filter(f => f.endsWith(
 const nav = await chromium.launch(); const pg = await nav.newPage();
 await pg.goto(url); await pg.waitForFunction(() => window.FarolPDF && FarolPDF.parseBI && typeof textoPDF === "function" && typeof mergeFarol === "function");
 const bytes = f => Array.from(fs.readFileSync(f));
+const entrada = f => f.endsWith(".txt") ? { texto: fs.readFileSync(f, "utf8") } : { bytes: bytes(f) };
 
 const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX }) => {
   const toU = arr => Uint8Array.from(arr);
   const txtDe = async (arr, nome) => (await textoPDF(new File([toU(arr)], nome, { type: "application/pdf" }))).join("\n");
-  const txtDia = await txtDe(dia.bytes, "dia.pdf"), txtReg = await txtDe(reg.bytes, "regionais.pdf");
+  const txtDia = dia.texto != null ? dia.texto : await txtDe(dia.bytes, "dia.pdf"), txtReg = reg.texto != null ? reg.texto : await txtDe(reg.bytes, "regionais.pdf");
   if (FarolPDF.tipo(txtDia) !== "dia") throw new Error("O primeiro arquivo não é o indicadores_flash diário (tabela por dia).");
   if (FarolPDF.tipo(txtReg) !== "reg") throw new Error("O segundo arquivo não é o D-1 REGIONAIS (fechamento por gerente/regional).");
   // dia anterior já publicado, para o acumulado (como o app faz)
@@ -60,7 +62,7 @@ const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX
   const volta = await decifrar(ed, senha); if (volta.d1.data !== Dx.d1.data) throw new Error("Falha na conferência da criptografia.");
   const rv = rev ? await cifrarBytes(toU(rev.bytes), senha) : null;
   return { resumo, iso: isoOf(Dx.d1.data), ed, rv };
-}, { dia: { bytes: bytes(dia) }, reg: { bytes: bytes(reg) }, rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes, DDSX: process.env.DDSX || "" });
+}, { dia: entrada(dia), reg: entrada(reg), rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes, DDSX: process.env.DDSX || "" });
 await nav.close(); srv.close();
 
 console.log(JSON.stringify(res.resumo, null, 1));
