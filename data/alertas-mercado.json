@@ -1,6 +1,14 @@
 {
  "alertas": [
   {
+   "id": "ipca-11/2026",
+   "nivel": "importante",
+   "titulo": "IPCA de 11/2026: 0,36%",
+   "texto": "Inflação oficial (IBGE): 0,36% no mês e 4,82% em 12 meses, acima do teto da meta (4,5%).",
+   "data": "12/12/2026",
+   "em": "2026-12-12T03:20:56.756Z"
+  },
+  {
    "id": "ptax-09/12/2026",
    "nivel": "importante",
    "titulo": "Dólar cai 1,51%",
@@ -89,5 +97,5 @@
    "em": "2026-11-12T19:00:00Z"
   }
  ],
- "atualizado": "2026-12-11T10:57:46.347Z"
+ "atualizado": "2026-12-12T03:20:57.617Z"
 }

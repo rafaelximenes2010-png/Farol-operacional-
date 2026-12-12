@@ -1,13 +1,13 @@
 {
- "atualizado": "11/12/2026",
+ "atualizado": "12/12/2026",
  "itens": [
   {
    "id": "usd",
    "nome": "Dólar · PTAX venda",
-   "valor": "R$ 5,7344",
-   "var": "+0,86%",
+   "valor": "R$ 5,7407",
+   "var": "+0,11%",
    "dir": 1,
-   "ref": "10/12 · Banco Central",
+   "ref": "11/12 · Banco Central",
    "fonte": "Banco Central do Brasil (PTAX)",
    "nota": "Taxa oficial de câmbio calculada pelo Banco Central a partir das cotações do mercado à vista. O app busca a PTAX mais recente direto do Banco Central sempre que abre.",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
@@ -82,10 +82,10 @@
   {
    "id": "ipca",
    "nome": "IPCA · inflação oficial",
-   "valor": "0,14%",
-   "var": "12 meses: 4,63%",
+   "valor": "0,36%",
+   "var": "12 meses: 4,82%",
    "dir": -1,
-   "ref": "10/2026 · IBGE/BCB",
+   "ref": "11/2026 · IBGE/BCB",
    "fonte": "IBGE (IPCA) · Banco Central (SGS 433 e 13522)",
    "nota": "Outubro: 0,14% (setembro 0,82%). No ano: 4,10%. Em 12 meses: 4,63%, acima do teto de 4,5% da meta. Alimentação e bebidas +1,04%; energia elétrica −1,92% (bandeira verde); transportes −0,59%.",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro",
@@ -232,7 +232,7 @@
    "of": false
   }
  ],
- "buscaAuto": "2026-12-11T10:57:46.347Z",
+ "buscaAuto": "2026-12-12T03:20:57.617Z",
  "snicDet": [
   {
    "t": "Outubro: −6,1% sobre out/25",
