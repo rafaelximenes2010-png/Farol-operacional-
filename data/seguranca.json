@@ -1,5 +1,5 @@
 {
- "data": "2026-12-11",
+ "data": "2026-12-12",
  "horas": [
   7,
   11,
@@ -7,22 +7,22 @@
  ],
  "dicas": [
   {
-   "dica": "Carreta graneleira tem centro de gravidade alto: reduza antes da curva.",
-   "titulo": "Calculadora de Limiar de Tombamento Estático: Veículos Pesados",
+   "dica": "Carga dentro do limite e lona conferida antes de sair.",
+   "titulo": "Simulado de acidente com carga perigosa mobiliza forças de segurança na Marechal Rondon",
+   "fonte": "Amazonas Em Dia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjlRcVJhY1A1QW9kTGhwUGJ0Q0VoM3lCQTFydFF5ZVNOT3ZGS0NWcGZuWnlyOHBtRmVCcFp4YTNfdWJJSDZ4ZWk5OGdTQnAzOFl3MmVteEtUeGpRREZhZnhZaXNvM2NsZWFZc2RlOTA2cXk2c3hEcHVfbEhDVVNyVF9wbmQwM19UNFJWcTJ4SHJ5bHRTRFVOaEtocmtEOVlnVURkYUREMmFpeGFVaE5EaW5QMEpZMnhLcnBMZ3hlaGlSMTVUbVc2UV9R?oc=5"
+  },
+  {
+   "dica": "Chuva ou neblina: farol baixo, menos velocidade e mais distância.",
+   "titulo": "Chuvas e ventos fortes nas rodovias: os cuidados que cegonheiros devem tomar para transportar veículos com…",
+   "fonte": "Estradas",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEc4WlFMbUV3SW9iUVQ0UG4wLXNSbWFpVEpGWUVaSHhVUjJUZUc5Q3phckgzejM2RkFlODBEazlQNEpPTG5nTThXRVBYVmJtWUFUOTMzWXlMeWEzRktZSERPSzRxV0RNMkpWZllfN093T1FtVmd4TjQ5aE9GSGVuRXFmcDJaTTFiczdPZ1JSVmlJamROTE9wSmNtMGpBX0tPTlpwSFhQOThxaXZYMmNvcXZwNWpkSTljbUJaNmNZa0MzSExFSko3NC16aEZTRjhnUDlJenRScw?oc=5"
+  },
+  {
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "Observatório avança nas tratativas com o CNJ para o fortalecimento da segurança viária",
    "fonte": "Observatório Nacional de Segurança Viária",
-   "url": "https://www.onsv.org.br/comunicacao/artigos/calculadora-de-limiar-de-tombamento-estatico-veiculos-pesados"
-  },
-  {
-   "dica": "Álcool e direção: tolerância zero. Nem um gole antes de dirigir.",
-   "titulo": "PRF prende motorista por embriaguez ao volante após colisão traseira na BR-101, em Natal/RN",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVENxTHM1cExqRXdLNGladV9OQjNmTzlST09RMmVwdWktYWdyWHladmprM013OHBmOGFVeTFWc1plRnREUkdkdWVQZktneUpMRTU1Y2ZRdmNwQ1I3cDNOejBhb2hyTC0wT2lwOXlvQ2VTcUdlZDZNSF9oakhPTUhfT3NOaHFwT3pyOUVTenZxdks5ZDdQeGdnY0diYXVwckFzcTdOa28yQnVvbXJ5X1BpSTJOSlEwbjhLb2FpdDdlbHlBRGtyRjhSOUUwMUZ2VkZDQ1FBVFZKRVgxbnliUjN3QVBlZnVxT1dvTG9UUi1SQmE5Tm9qZkpVbDRWMy1jUXhDcnc?oc=5"
-  },
-  {
-   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "FAP 2027 registra aumento de 12% na acidentalidade em empresas",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/geral/fap-2027-registra-aumento-de-12-na-acidentalidade-em-empresas/"
+   "url": "https://www.onsv.org.br/comunicacao/materias/observatorio-avanca-nas-tratativas-com-o-cnj-para-o-fortalecimento-da-seguranca-viaria"
   }
  ],
  "fontes": [
@@ -110,16 +110,19 @@
   "https://protecao.com.br/noticias/geral/prova-de-titulo-em-medicina-do-trabalho-registra-recorde-de-inscritos-em-2026/",
   "https://www.onsv.org.br/comunicacao/artigos/calculadora-de-limiar-de-tombamento-estatico-veiculos-pesados",
   "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVENxTHM1cExqRXdLNGladV9OQjNmTzlST09RMmVwdWktYWdyWHladmprM013OHBmOGFVeTFWc1plRnREUkdkdWVQZktneUpMRTU1Y2ZRdmNwQ1I3cDNOejBhb2hyTC0wT2lwOXlvQ2VTcUdlZDZNSF9oakhPTUhfT3NOaHFwT3pyOUVTenZxdks5ZDdQeGdnY0diYXVwckFzcTdOa28yQnVvbXJ5X1BpSTJOSlEwbjhLb2FpdDdlbHlBRGtyRjhSOUUwMUZ2VkZDQ1FBVFZKRVgxbnliUjN3QVBlZnVxT1dvTG9UUi1SQmE5Tm9qZkpVbDRWMy1jUXhDcnc?oc=5",
-  "https://protecao.com.br/noticias/geral/fap-2027-registra-aumento-de-12-na-acidentalidade-em-empresas/"
+  "https://protecao.com.br/noticias/geral/fap-2027-registra-aumento-de-12-na-acidentalidade-em-empresas/",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjlRcVJhY1A1QW9kTGhwUGJ0Q0VoM3lCQTFydFF5ZVNOT3ZGS0NWcGZuWnlyOHBtRmVCcFp4YTNfdWJJSDZ4ZWk5OGdTQnAzOFl3MmVteEtUeGpRREZhZnhZaXNvM2NsZWFZc2RlOTA2cXk2c3hEcHVfbEhDVVNyVF9wbmQwM19UNFJWcTJ4SHJ5bHRTRFVOaEtocmtEOVlnVURkYUREMmFpeGFVaE5EaW5QMEpZMnhLcnBMZ3hlaGlSMTVUbVc2UV9R?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEc4WlFMbUV3SW9iUVQ0UG4wLXNSbWFpVEpGWUVaSHhVUjJUZUc5Q3phckgzejM2RkFlODBEazlQNEpPTG5nTThXRVBYVmJtWUFUOTMzWXlMeWEzRktZSERPSzRxV0RNMkpWZllfN093T1FtVmd4TjQ5aE9GSGVuRXFmcDJaTTFiczdPZ1JSVmlJamROTE9wSmNtMGpBX0tPTlpwSFhQOThxaXZYMmNvcXZwNWpkSTljbUJaNmNZa0MzSExFSko3NC16aEZTRjhnUDlJenRScw?oc=5",
+  "https://www.onsv.org.br/comunicacao/materias/observatorio-avanca-nas-tratativas-com-o-cnj-para-o-fortalecimento-da-seguranca-viaria"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: erro fetch failed",
+  "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 12",
+  "Fundacentro: 15",
   "Ministério do Trabalho: 25",
-  "Notícias: 6"
+  "Notícias: 7"
  ],
- "atualizado": "2026-12-12T02:51:28.033Z"
+ "atualizado": "2026-12-13T01:34:53.433Z"
 }
