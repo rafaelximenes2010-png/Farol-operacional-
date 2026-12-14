@@ -58,6 +58,7 @@ jobs:
           set -e
           F="${{ steps.ent.outputs.arquivo }}"
           ISO=$(node scripts/entrada-bi.mjs abrir "$F" "$RUNNER_TEMP/bi")
+          if [ -f "$RUNNER_TEMP/bi/farol.json" ]; then export FAROLX="$(cat "$RUNNER_TEMP/bi/farol.json")"; echo "Farol D-1 lançado à mão: $FAROLX"; fi
           node scripts/publicar-bi.mjs "$RUNNER_TEMP/bi/dia.txt" "$RUNNER_TEMP/bi/reg.txt"
           node scripts/publicar-projecao.mjs "$RUNNER_TEMP/bi/proj.txt" || echo "::warning::Projeção por regional não publicada (veja o log acima)."
           git rm -q data/entrada/*.enc

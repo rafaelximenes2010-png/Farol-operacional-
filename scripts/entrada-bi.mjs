@@ -7,7 +7,8 @@
 //
 // Uso:
 //   node scripts/entrada-bi.mjs chave                          (Actions, com FAROL_SENHA) imprime a chave pública
-//   node scripts/entrada-bi.mjs cifrar painel.json fechamento.json   (tarefa diária) grava data/entrada/<iso>.enc
+//   node scripts/entrada-bi.mjs cifrar painel.json fechamento.json [farol.json]   (tarefa diária) grava data/entrada/<iso>.enc
+//     farol.json (opcional): farol D-1 lançado à mão, [["CEARA/NORTE",78], ...]; substitui o % calculado dessas regionais
 //   node scripts/entrada-bi.mjs abrir data/entrada/<iso>.enc pasta    (Actions, com FAROL_SENHA) grava dia.txt, reg.txt, proj.txt
 //   node scripts/entrada-bi.mjs textos painel.json fechamento.json pasta  (teste local, sem cifrar)
 import crypto from "crypto";
@@ -93,11 +94,14 @@ else if (cmd === "cifrar" || cmd === "textos") {
   const P = lerJson(a), F = lerJson(b), t = textos(P, F);   // confere antes de gravar
   if (cmd === "textos") { fs.mkdirSync(d || ".", { recursive: true }); for (const k of ["dia", "reg", "proj"]) fs.writeFileSync(path.join(d || ".", k + ".txt"), t[k]); console.log("Textos gravados para", t.iso); }
   else { const dir = path.join(RAIZ, "data/entrada"); fs.mkdirSync(dir, { recursive: true }); const f = path.join(dir, t.iso + ".enc");
-    fs.writeFileSync(f, cifrar({ painel: P, fechamento: F, lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f)); }
+    const farol = d ? lerJson(d) : null;   // opcional: farol D-1 por regional lançado à mão [[regional, %], ...]
+    if (farol && !(Array.isArray(farol) && farol.every(x => Array.isArray(x) && typeof x[0] === "string" && Number.isFinite(+x[1])))) throw new Error("farol.json precisa ser [[regional, %], ...]");
+    fs.writeFileSync(f, cifrar({ painel: P, fechamento: F, farol, lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f)); }
 }
 else if (cmd === "abrir") {
   const o = abrir(fs.readFileSync(a, "utf8"), process.env.FAROL_SENHA), t = textos(o.painel, o.fechamento);
   fs.mkdirSync(b, { recursive: true }); for (const k of ["dia", "reg", "proj"]) fs.writeFileSync(path.join(b, k + ".txt"), t[k]);
+  if (o.farol && o.farol.length) fs.writeFileSync(path.join(b, "farol.json"), JSON.stringify(o.farol));
   console.log(t.iso);
 }
 else { console.error("Uso: chave | cifrar painel.json fechamento.json | abrir arquivo.enc pasta | textos painel.json fechamento.json pasta"); process.exit(1); }
