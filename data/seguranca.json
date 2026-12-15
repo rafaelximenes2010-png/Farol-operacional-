@@ -1,5 +1,5 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-15",
  "horas": [
   7,
   11,
@@ -7,22 +7,22 @@
  ],
  "dicas": [
   {
-   "dica": "Chuva ou neblina: farol baixo, menos velocidade e mais distância.",
-   "titulo": "Observador Certificado alerta os riscos da sinalização improvisada em estradas interditadas após chuvas",
+   "dica": "Carga dentro do limite e lona conferida antes de sair.",
+   "titulo": "Observatório participa do 12º Prêmio de Sustentabilidade do SETCESP",
    "fonte": "Observatório Nacional de Segurança Viária",
-   "url": "https://www.onsv.org.br/comunicacao/materias/observador-certificado-alerta-os-riscos-da-sinalizacao-improvisada-em-estradas-interditadas-apos-chuvas"
+   "url": "https://www.onsv.org.br/comunicacao/materias/observatorio-participa-do-12o-premio-de-sustentabilidade-do-setcesp"
   },
   {
    "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "CTPP aprova alterações nas NRs 18 e 38 e define agenda regulatória para 2027/28",
+   "titulo": "Prêmio Álvaro Zocchio 2026",
    "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/geral/ctpp-aprova-alteracoes-nas-nrs-18-e-38-e-define-agenda-regulatoria-para-2027-28/"
+   "url": "https://protecao.com.br/uncategorized/premio-alvaro-zocchio-2026/"
   },
   {
-   "dica": "Participe do DDS: 5 minutos de conversa evitam o acidente do dia.",
-   "titulo": "Aprendizagem e protagonismo dos trabalhadores são caminhos de transformação da segurança e saúde no trabalho",
-   "fonte": "Fundacentro",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdkFWR080LVlWVkNrLXh1dXZtV1NBSzZJcEFacnVXVGwtNmhpNkxZTTBtdlVZSklxdkhlVE5lN3B3T1dwU1I4bFRhZ1dFeWxIemwzYWFicGJyakhrTUdzdzNBSXp6VG81ME8wLVJlVEFUUnB6VllKSFR5Q2h3R0VUV09ENGNUSGpYMzVUamhJZXZwOTFmUjhwdWRETGt0M1AwOWdzNUlQZi1jd1RVRmxjMVRaQ2NhbkJhblFlMVpwTGpFMWxWWS1Td3UybHlDMDdIVHAxMWhuVjQ2TjJIeWRkNDdZTUFtSFMzLUw0MUpkTFB0ekVtSkd5S29vY2Rvd0JoMVAwSzNreHgzMmZZYm9kQnNvNElLX2o5?oc=5"
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "PRF encontra mais de R$ 26 mil sem comprovação de origem em caminhão abordado em Sobral (CE)",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnUzY0xyMUdNSldPXzZqS3ZjcVVBUXZUYUZwdFNSYURXTFI0RWNIS0l0NTVrQlBoYV9nQ3RCdnhhZXZranNteEpkWnFIZ2JkUGxvTC03THF0aF9xeEVoOU42N2NTZTVjRGZ2LU45WWE2WERlREltWlA3cjl3ZDBrSjBIdnhFenNJRmFkSEtnbEFNYV9kUGpUeUFESEJ2cHo4VWRaZkhfMWhsNFRWOFRUQjFESk1GM3B2XzVPbWx0YmdYTW5ncmlUNlZsMXhYYkpaRW9Cc2VpZlBTbkU?oc=5"
   }
  ],
  "fontes": [
@@ -116,16 +116,19 @@
   "https://www.onsv.org.br/comunicacao/materias/observatorio-avanca-nas-tratativas-com-o-cnj-para-o-fortalecimento-da-seguranca-viaria",
   "https://www.onsv.org.br/comunicacao/materias/observador-certificado-alerta-os-riscos-da-sinalizacao-improvisada-em-estradas-interditadas-apos-chuvas",
   "https://protecao.com.br/noticias/geral/ctpp-aprova-alteracoes-nas-nrs-18-e-38-e-define-agenda-regulatoria-para-2027-28/",
-  "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdkFWR080LVlWVkNrLXh1dXZtV1NBSzZJcEFacnVXVGwtNmhpNkxZTTBtdlVZSklxdkhlVE5lN3B3T1dwU1I4bFRhZ1dFeWxIemwzYWFicGJyakhrTUdzdzNBSXp6VG81ME8wLVJlVEFUUnB6VllKSFR5Q2h3R0VUV09ENGNUSGpYMzVUamhJZXZwOTFmUjhwdWRETGt0M1AwOWdzNUlQZi1jd1RVRmxjMVRaQ2NhbkJhblFlMVpwTGpFMWxWWS1Td3UybHlDMDdIVHAxMWhuVjQ2TjJIeWRkNDdZTUFtSFMzLUw0MUpkTFB0ekVtSkd5S29vY2Rvd0JoMVAwSzNreHgzMmZZYm9kQnNvNElLX2o5?oc=5"
+  "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdkFWR080LVlWVkNrLXh1dXZtV1NBSzZJcEFacnVXVGwtNmhpNkxZTTBtdlVZSklxdkhlVE5lN3B3T1dwU1I4bFRhZ1dFeWxIemwzYWFicGJyakhrTUdzdzNBSXp6VG81ME8wLVJlVEFUUnB6VllKSFR5Q2h3R0VUV09ENGNUSGpYMzVUamhJZXZwOTFmUjhwdWRETGt0M1AwOWdzNUlQZi1jd1RVRmxjMVRaQ2NhbkJhblFlMVpwTGpFMWxWWS1Td3UybHlDMDdIVHAxMWhuVjQ2TjJIeWRkNDdZTUFtSFMzLUw0MUpkTFB0ekVtSkd5S29vY2Rvd0JoMVAwSzNreHgzMmZZYm9kQnNvNElLX2o5?oc=5",
+  "https://www.onsv.org.br/comunicacao/materias/observatorio-participa-do-12o-premio-de-sustentabilidade-do-setcesp",
+  "https://protecao.com.br/uncategorized/premio-alvaro-zocchio-2026/",
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnUzY0xyMUdNSldPXzZqS3ZjcVVBUXZUYUZwdFNSYURXTFI0RWNIS0l0NTVrQlBoYV9nQ3RCdnhhZXZranNteEpkWnFIZ2JkUGxvTC03THF0aF9xeEVoOU42N2NTZTVjRGZ2LU45WWE2WERlREltWlA3cjl3ZDBrSjBIdnhFenNJRmFkSEtnbEFNYV9kUGpUeUFESEJ2cHo4VWRaZkhfMWhsNFRWOFRUQjFESk1GM3B2XzVPbWx0YmdYTW5ncmlUNlZsMXhYYkpaRW9Cc2VpZlBTbkU?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: 10",
+  "ANAMT: erro fetch failed",
   "PRF: 25",
-  "Fundacentro: 16",
+  "Fundacentro: 14",
   "Ministério do Trabalho: 25",
-  "Notícias: 8"
+  "Notícias: 6"
  ],
- "atualizado": "2026-12-14T01:21:29.564Z"
+ "atualizado": "2026-12-15T07:04:06.038Z"
 }
