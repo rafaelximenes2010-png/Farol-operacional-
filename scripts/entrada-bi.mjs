@@ -9,6 +9,7 @@
 //   node scripts/entrada-bi.mjs chave                          (Actions, com FAROL_SENHA) imprime a chave pública
 //   node scripts/entrada-bi.mjs cifrar painel.json fechamento.json [farol.json]   (tarefa diária) grava data/entrada/<iso>.enc
 //     farol.json (opcional): farol D-1 lançado à mão, [["CEARA/NORTE",78], ...]; substitui o % calculado dessas regionais
+//   node scripts/entrada-bi.mjs cifrar-revista revista.pdf AAAA-MM-DD   revista do dia em PDF (publicada com publicar-revista.mjs)
 //   node scripts/entrada-bi.mjs abrir data/entrada/<iso>.enc pasta    (Actions, com FAROL_SENHA) grava dia.txt, reg.txt, proj.txt
 //   node scripts/entrada-bi.mjs textos painel.json fechamento.json pasta  (teste local, sem cifrar)
 import crypto from "crypto";
@@ -98,8 +99,17 @@ else if (cmd === "cifrar" || cmd === "textos") {
     if (farol && !(Array.isArray(farol) && farol.every(x => Array.isArray(x) && typeof x[0] === "string" && Number.isFinite(+x[1])))) throw new Error("farol.json precisa ser [[regional, %], ...]");
     fs.writeFileSync(f, cifrar({ painel: P, fechamento: F, farol, lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f)); }
 }
+else if (cmd === "cifrar-revista") {
+  // revista do dia (Morning Operational News) em PDF: data/entrada/<iso>.enc; o Actions publica com publicar-revista.mjs
+  if (!a || !fs.existsSync(a) || !/^\d{4}-\d{2}-\d{2}$/.test(b || "")) throw new Error("Uso: cifrar-revista revista.pdf AAAA-MM-DD (data do D-1)");
+  const pdf = fs.readFileSync(a); if (pdf.subarray(0, 5).toString() !== "%PDF-") throw new Error("O arquivo não é PDF.");
+  const dir = path.join(RAIZ, "data/entrada"); fs.mkdirSync(dir, { recursive: true }); const f = path.join(dir, b + ".enc");
+  fs.writeFileSync(f, cifrar({ tipo: "revista", iso: b, pdf: b64(pdf), lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f));
+}
 else if (cmd === "abrir") {
-  const o = abrir(fs.readFileSync(a, "utf8"), process.env.FAROL_SENHA), t = textos(o.painel, o.fechamento);
+  const o = abrir(fs.readFileSync(a, "utf8"), process.env.FAROL_SENHA);
+  if (o.tipo === "revista") { fs.mkdirSync(b, { recursive: true }); fs.writeFileSync(path.join(b, "revista.pdf"), Buffer.from(o.pdf, "base64")); console.log(o.iso); process.exit(0); }
+  const t = textos(o.painel, o.fechamento);
   fs.mkdirSync(b, { recursive: true }); for (const k of ["dia", "reg", "proj"]) fs.writeFileSync(path.join(b, k + ".txt"), t[k]);
   if (o.farol && o.farol.length) fs.writeFileSync(path.join(b, "farol.json"), JSON.stringify(o.farol));
   console.log(t.iso);
