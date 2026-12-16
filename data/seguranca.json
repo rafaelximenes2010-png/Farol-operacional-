@@ -8,21 +8,21 @@
  "dicas": [
   {
    "dica": "Carga dentro do limite e lona conferida antes de sair.",
-   "titulo": "Empresa de MT recebe prêmio nacional por segurança no transporte de cargas com apoio de IA - HiperNotícias",
-   "fonte": "Você bem informado",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDQta0VNaEtsb2Fad0ZBYS1pc0xPbElxWkt4ZjNTekxuazJfTU9XcF85Ymh1aERpQzFlUmIyZDNHV1hOSE1QRjllTnMzek90X01pdzhnbkpkbEwwTThWbXNCZGZDT1BxVTZPSVRKMmZoOHpETG9rSG5CZksyNV9pZGtlbTNaZUF5SU1tTFZBNENsM013MG1vZEpweGN6b0h6RlNtX0ZVSGJLZFVCRjFMeEd2WnhndVIwUG1STTl1a0hzZW9TUWV3?oc=5"
+   "titulo": "Janeiro Branco e NR-1 colocam a saúde mental no planejamento das empresas para 2027",
+   "fonte": "Revista Proteção",
+   "url": "https://protecao.com.br/mercado-produtos/janeiro-branco-e-nr-1-colocam-a-saude-mental-no-planejamento-das-empresas-para-2027/"
   },
   {
-   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
-   "titulo": "Prontuário ocupacional, LGPD e responsabilidade médica são temas do podcast da Anamt",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/geral/prontuario-ocupacional-lgpd-e-responsabilidade-medica-sao-temas-do-podcast-da-anamt/"
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "PRF encontra mais de mil ampolas de medicamentos emagrecedores escondidas em carga de erva-mate em SC",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkVfQlVpNzhBWkI4SHJPQUdzM2hyTHQwY181c21nT1MzOFU4aUVTOU9rdFcwbW15QzJmNV9EaUZKbHp0dXpBckZTbGE5NXpLVTNFclJTLWRseWZEaC0tVVNKUWZlbHV5UTB1MkU1a0NubTRmTXFoQzVrSTZFb3NaLVRyUkJMczNPRXQ2OWN6VEs4N2ZEM2pkWWk0ZWdYX1hGZUlLZlRKRU1mMTJOMURTQW5SbGRkLWhnS2JNUjBB?oc=5"
   },
   {
    "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "PRF PRENDE MOTORISTA QUE USOU INTELIGÊNCIA ARTIFICIAL PARA FALSIFICAR DOCUMENTO DE VEÍCULO",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdGRieEJURjZRVTU5UndlU3ZaRUVHNm5BR1ExQlRudkIwUFJHTFVmbXJ5Tlh3R0g1ckFqMHREN2JjVU4zSjlPbHJTcUF0ZmNZdmRPZm9wX1pfZFRvTG0tYldFdFJfTEVVUnRHTEhydzJNZFM5dFF3eEhwMVlkSUp1cFF0LXdvZG5JczFfdjJaQjFJUF9CdXMxbGFzQWZoQnVfWFZjc2tpbENVeFA2VVFHX25PWUpFZElIbGZ0TG1GdlNrTXRPaWRqVjNfRzh5VVo0UWRHSFp5am9tOFRXdWZ4TmZ3?oc=5"
+   "titulo": "Telhas metálicas se soltam de picape e quase arrancam cabeça de motorista em Manaus; veja vídeo",
+   "fonte": "Portal CM7",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDJIN0lieDRLS1o4WGkyMEFsYWRiLVQwalhYTVFqeDZYdHRRTGowdlEzX21GcHBrYmtOd01QZGRhZHJiWFhBUlBPcnNmUF90ZVNyOFVyYzUxemlLaTZGNkgwMTJBVTFsZW9hUmZ6WkNHOFQyZWtPSVZSdE5NanJ4VDdmV29FV3JiOVVvQkUxOXQ2XzdtRDE3a1BIN0R6SDBHOHhqSWNUMUxfdGVmcjkxRjlTZnlsT1p2TDFxQVdhdkJPdEhCOWs2TzB6SGZ0RnNUXzMw?oc=5"
   }
  ],
  "fontes": [
@@ -35,7 +35,6 @@
   "Notícias"
  ],
  "usados": [
-  "https://www.onsv.org.br/comunicacao/materias/estrela-adere-ao-dds-6-0-e-fortalece-a-formacao-continua-de-motoristas",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU2dFS1YyQTRhRUdJZ2hWRG5GR25JUkh1SzVwa1pleUZocU1Pc09hLXB6Y1l0QWZfLU5RS2E4MHJjRTlFRzgzaFY4LVo4dVpXUDJWc05INjYtZVltUkRsZk9ibndaMDZYQW1aZFdNUkNZR0FCa21CcElidnRLQU5zdURlTGNISU02V0NpNW9US2Q3Znl3SUhLeWVFNEdJQlVIeHd2THNUSkFhUnpiaC1RZ1M2YW9ZcGlsTGRoUEJYZ0x0dnhtOE5HbUcxMVZoVS1SbjVaSVFGSGh2YV9vWkJj0gHkAUFVX3lxTFBBSEd4U1B6SVFULWViRk52QXNnSkJFZHlkUHRuUUl5UGNpQUl6cXZUQVNLekNDcmhLbEJ5a1hiWDM3bWZqVkxndDVuMUpvd251OU9qLUhkZk9HNm8ySkFRTUxBblNQRU5keFltTmNfcXV2TldRTDFBbUZrYXowQ0VNdjJWOHRiM1FpRGM1eW9qT0lacHlablB2RlEzOFlMdFp5WG1mTVYyd09UM2ZWOTNpS0NuTEVJWnBsck9KSXdKSUVfTF9LVXhpZ0QtMVNiclRXclJrYUZINzFmWlFUNmJTeWc5QQ?oc=5",
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVkhhMFlaZnY2a2VPaUtpeFBSLTMxTUM1Z2V4U0dvbk1yV0ViRVY2SXM1ZWtiRklBdm1LR1J1M25ObGs5S2N4Q3NEdUlnT0sxT3h6d3pZaXR4SzBfOTFaX1JaYWFFVzN0dUpVWk54d1RLVVBPZS11b05xOGF6M3lRa1RTa1ZlX2VGa3Yxa0tyT1FTZnhKc3NSMHVlRDNYVGZIdDBvYVBVbUlWZGtVZzBtdktyNGtUcjc1alc3MXRwUWlDMjZnanZHRFE1V1dfRHJlQW9yYlZVd1pzTVNOQ2dyS2pSMTJVYVg5VUk0ODk4YWtyZGtvNUxqYUpvSkM?oc=5",
   "https://www.onsv.org.br/comunicacao/materias/relatorio-do-observatorio-reune-dados-e-evidencias-sobre-seguranca-de-motociclistas-no-brasil",
@@ -122,16 +121,19 @@
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnUzY0xyMUdNSldPXzZqS3ZjcVVBUXZUYUZwdFNSYURXTFI0RWNIS0l0NTVrQlBoYV9nQ3RCdnhhZXZranNteEpkWnFIZ2JkUGxvTC03THF0aF9xeEVoOU42N2NTZTVjRGZ2LU45WWE2WERlREltWlA3cjl3ZDBrSjBIdnhFenNJRmFkSEtnbEFNYV9kUGpUeUFESEJ2cHo4VWRaZkhfMWhsNFRWOFRUQjFESk1GM3B2XzVPbWx0YmdYTW5ncmlUNlZsMXhYYkpaRW9Cc2VpZlBTbkU?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDQta0VNaEtsb2Fad0ZBYS1pc0xPbElxWkt4ZjNTekxuazJfTU9XcF85Ymh1aERpQzFlUmIyZDNHV1hOSE1QRjllTnMzek90X01pdzhnbkpkbEwwTThWbXNCZGZDT1BxVTZPSVRKMmZoOHpETG9rSG5CZksyNV9pZGtlbTNaZUF5SU1tTFZBNENsM013MG1vZEpweGN6b0h6RlNtX0ZVSGJLZFVCRjFMeEd2WnhndVIwUG1STTl1a0hzZW9TUWV3?oc=5",
   "https://protecao.com.br/noticias/geral/prontuario-ocupacional-lgpd-e-responsabilidade-medica-sao-temas-do-podcast-da-anamt/",
-  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdGRieEJURjZRVTU5UndlU3ZaRUVHNm5BR1ExQlRudkIwUFJHTFVmbXJ5Tlh3R0g1ckFqMHREN2JjVU4zSjlPbHJTcUF0ZmNZdmRPZm9wX1pfZFRvTG0tYldFdFJfTEVVUnRHTEhydzJNZFM5dFF3eEhwMVlkSUp1cFF0LXdvZG5JczFfdjJaQjFJUF9CdXMxbGFzQWZoQnVfWFZjc2tpbENVeFA2VVFHX25PWUpFZElIbGZ0TG1GdlNrTXRPaWRqVjNfRzh5VVo0UWRHSFp5am9tOFRXdWZ4TmZ3?oc=5"
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdGRieEJURjZRVTU5UndlU3ZaRUVHNm5BR1ExQlRudkIwUFJHTFVmbXJ5Tlh3R0g1ckFqMHREN2JjVU4zSjlPbHJTcUF0ZmNZdmRPZm9wX1pfZFRvTG0tYldFdFJfTEVVUnRHTEhydzJNZFM5dFF3eEhwMVlkSUp1cFF0LXdvZG5JczFfdjJaQjFJUF9CdXMxbGFzQWZoQnVfWFZjc2tpbENVeFA2VVFHX25PWUpFZElIbGZ0TG1GdlNrTXRPaWRqVjNfRzh5VVo0UWRHSFp5am9tOFRXdWZ4TmZ3?oc=5",
+  "https://protecao.com.br/mercado-produtos/janeiro-branco-e-nr-1-colocam-a-saude-mental-no-planejamento-das-empresas-para-2027/",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkVfQlVpNzhBWkI4SHJPQUdzM2hyTHQwY181c21nT1MzOFU4aUVTOU9rdFcwbW15QzJmNV9EaUZKbHp0dXpBckZTbGE5NXpLVTNFclJTLWRseWZEaC0tVVNKUWZlbHV5UTB1MkU1a0NubTRmTXFoQzVrSTZFb3NaLVRyUkJMczNPRXQ2OWN6VEs4N2ZEM2pkWWk0ZWdYX1hGZUlLZlRKRU1mMTJOMURTQW5SbGRkLWhnS2JNUjBB?oc=5",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDJIN0lieDRLS1o4WGkyMEFsYWRiLVQwalhYTVFqeDZYdHRRTGowdlEzX21GcHBrYmtOd01QZGRhZHJiWFhBUlBPcnNmUF90ZVNyOFVyYzUxemlLaTZGNkgwMTJBVTFsZW9hUmZ6WkNHOFQyZWtPSVZSdE5NanJ4VDdmV29FV3JiOVVvQkUxOXQ2XzdtRDE3a1BIN0R6SDBHOHhqSWNUMUxfdGVmcjkxRjlTZnlsT1p2TDFxQVdhdkJPdEhCOWs2TzB6SGZ0RnNUXzMw?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
   "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 14",
+  "Fundacentro: 15",
   "Ministério do Trabalho: 25",
-  "Notícias: 5"
+  "Notícias: 6"
  ],
- "atualizado": "2026-12-16T04:32:26.039Z"
+ "atualizado": "2026-12-16T19:38:31.212Z"
 }
