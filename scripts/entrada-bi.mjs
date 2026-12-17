@@ -61,7 +61,8 @@ function conferir(P, F) {
   const soma = dias.reduce((s, r) => s + num(r[1]), 0); if (tot && Math.abs(soma - num(tot[1])) > dias.length) erros.push(`Painel: soma dos dias (${soma}) difere do Total (${tot[1]}).`);
   const gg = (F.grids || []).find(x => x[0] && x[0][0] === "Gerente"), gr = (F.grids || []).find(x => x[0] && x[0][0] === "Regional");
   if (!gr) erros.push("Fechamento: tabela por regional não encontrada.");
-  const tr = gr && gr.find(r => r[0] === "Total"); if (tr && tot && tr[1] !== tot[1]) erros.push(`Fechamento: total por regional (${tr[1]}) difere do acumulado do painel (${tot[1]}).`);
+  const tr = gr && gr.find(r => r[0] === "Total"), tol = Math.max(0, +P.toleranciaTotal || 0);   // toleranciaTotal: aceita à mão uma diferença pequena entre os dois relatórios
+  if (tr && tot && Math.abs(num(tr[1]) - num(tot[1])) > tol) erros.push(`Fechamento: total por regional (${tr[1]}) difere do acumulado do painel (${tot[1]}).`);
   const m = (P.atualizado || "").match(/(\d\d)\/(\d\d)\/(\d\d)/); if (!m) erros.push("Painel: data “Dados atualizados em” não encontrada.");
   return { erros, dias, tot, gg, gr, atualizado: m ? `${m[1]}/${m[2]}/20${m[3]}` : null };
 }
