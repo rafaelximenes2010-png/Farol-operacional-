@@ -1,5 +1,5 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "horas": [
   7,
   11,
@@ -7,22 +7,22 @@
  ],
  "dicas": [
   {
-   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "PRF prende motorista de caminhão por adulteração de placas na BR-040, em Sete Lagoas (MG)",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ2w2QjMzZTJDaEd1cW5NTE9fZmp1UnZ0RUxIQ1luakpEZTFNU2R5ZDg0TFBLVHlHcFBUOHA0VmU5R1JYR3o1ZW9RV3dYbmpaRkc2dGZGYVE5MnVmVEpXdmJyRHlJRFlSdUd2cUNHR3pYRlFnOVFUVGE1VDRPNVJZQmx3dnJzb3JTUlVzSFJybEo4MWJNVjNyTGFMcGREVGs4ZTJWV2lVMGZGSVdKeFF1RXFpVXhBZTZBNi05eVhMUzhWeDF4WGd6RWQtRXpNQ0RyeU14V2VLczY2MnpsQ3NXUUV0T3hSOC1nSVV6eHBmQjNyc2s?oc=5"
-  },
-  {
    "dica": "Carga dentro do limite e lona conferida antes de sair.",
-   "titulo": "Simulado de acidente com carga perigosa mobiliza forças de segurança na Marechal Rondon",
-   "fonte": "Jornal do Brás",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTM3UE9wU3hDRmlMNUY1ZE12MVFiOTJoeFdMOV9GMGg4aWMzUGxVWW1ucm14UlF0OTFnb0tKN1JtaFVwREZXM3JSd1EzbGJOU0paNWtubjRQZkFodDAwa2FxdW54eDYwbE9zcTB3b1F5M2d5THJPX19mVTJ4QVJpcjN1RzZtejZhZVp3ZGFwQktQR1hxSzA4WHNzcWxUa0hDdUx3cXd0THE3c1I2bk1YMlpfRHdBcWlkV3JrLWZ5aXFEd2k5cGpNNVlB?oc=5"
+   "titulo": "Audiência na Câmara debate condições de trabalho dos motoristas de cargas",
+   "fonte": "Revista Proteção",
+   "url": "https://protecao.com.br/noticias/geral/audiencia-na-camara-debate-condicoes-de-trabalho-dos-motoristas-de-cargas/"
   },
   {
    "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "PRF prende motorista com carro furtado e adulterado na Fernão Dias",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSU5DbWlsV000S2Q4T2stX2JwTjl5dk5TRUdyaF9iTG41bDdsQUtiSzBacG5tOVRya1hIeTFpTU9QeDRqZVB3YVVLcnhXVWJHNEVXY3RXcTAxWDFJU3RVQUQySVFtWUVSYVdaRkJpVnU1dWpqa1RyYktpY3FabzJPdmd3X0NRb1hkLUJoVm9TZnhKM3B1UHpvN2lkY0taUDA4eWdxa09COGQtV1pjWnJ5cF9oVjhLYWlId1VzbHZqbWNDUQ?oc=5"
+   "titulo": "PM intensifica fiscalização na MT-130 e aborda veículos de transporte de cargas",
+   "fonte": "Agora MT",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTctMmlEdDFwSHRXYmhqMjJiV2xvMmgydjhwQkhaTzN2UHBUa1lRVjBDOVJtZ1hrTE5zbFRXbzhmem5kV1VvM1pjUC13MG8yZllQVkRmX2RMN3l1eklMQXRCLVp4VVd0UDBMWmNjb0ExenJwNnpMaTE0QkFzQThLWmxFeXppN1N2MHA1V1ZYQnl6SzRTQUduVFgyOTJrNnJnczFyMHJQWklZbDEzVUxkazFRemw1dw?oc=5"
+  },
+  {
+   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
+   "titulo": "Proteção Tendências: Osny Ferreira de Camargo conta os bastidores do PPR",
+   "fonte": "Revista Proteção",
+   "url": "https://protecao.com.br/multimidia/protecao-tendencias-osny-ferreira-de-camargo-conta-os-bastidores-do-ppr/"
   }
  ],
  "fontes": [
@@ -35,9 +35,6 @@
   "Notícias"
  ],
  "usados": [
-  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ19Fbnk3Wk9LaTBId19wOVFhXzFxVGlFd0lWTHRtUy05ZldSeDlScFNfMTMxc2k4M2ZQeUNzSEtNUm9OTzg1NDB4WjhIY2JWV2dlcjRpWUpYZWJLNkt5X3VkOVVCZVhtT1RFYnZQZklZS2k5Y2JtSThvRmFhaFlyTlJoRkFYSERLbWNRSk85NzVyVnA0TjhSTEV3WXBtVmJ2VGFpdzJxZC1pTVZwYk5ZZTB2QWdOektFdk1YZmFwTzVnNmdSS05oanU2VXRQU2RReDlSVENQeXM2ejIyZkd6dWJ5Ti1fUmg1X0ZqWHN1TUFUSWVvZ3pDd0d3?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3JpSVR2N1JidlhTLVk2QkxscjRHTWRuZUlRUFEzeEJRNDQ3NnRrQ00wcFo2VWZKQXZJMW1VdmdIcUVQOWNTdDc4YzgwajJVX255b3h1WlFYMDBPS3l0bTZwS29TYTFEWUFDMFZ4UnhyZkF2dlRwdEgxSmFEUGJZOTJoSWsybzNYRkkzM2RUZ3RISHRvdWtPNWM3cE81Y0h3RXVoV2NCdFZWRmFYZ3pGM01ReWZvOU45TUp0V3JTVWt0NEtOWXfSAdQBQVVfeXFMUFRkZ2tGWGtCUHJlVEdCaXM2Z0pxRVRtaS1mSnN3WVdoWDZhOVpOelBCenFYdkQ2NkRHc29md2RTN19idnVLRGc2Ti14SXJrUHpqMFBkeUVjckVEVVJmai00QlE3NVY4LW5DUXZYZWJxNG41S0dMSWNaQi1SdEJJSHUySkNTbVVrSmdPYUJXQkRzdVFIdHNXMFNDRXlRUkZoV1Q4UE1zQWd3MVRYS29hQlF5ZU1PYldyVGUwZnFUc1JubEFFODdTQWJ1SHFjYmRTTk5MTFc?oc=5",
-  "https://www.onsv.org.br/comunicacao/artigos/alem-da-velocidade-e-do-capacete-os-fatores-cruciais-na-severidade-dos-sinistros-viarios-envolvendo-motocicletas",
   "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmdvekNKSVB6dm5EblA4cDdBeHpmMXZBbWJISWxDN1hzZW9WcERPa1BKbW5SRjduZ2k5YVVZN3M2cHRKU1pkSHZpc3UxU1VjUmtwS3VvS0RNaXFLNUVSOHlBZGxzWk43bXB0SDhFV0pxZ3BZRUxuYzY1elZqX2VNdnNOVnF6ZjNaRHY0M3dQSjB1cVhuVmpySm5BdTVvdlRfc1hrMzNWM25XdkdXWG1sZ3JtbXZpa05lTUZGai1uT3llZmk0VHVyMGdsWjd1ZG1KZGhLM0ZVbmo3TG1DU1EtWGlJd3pyNzQ2ZFl3aEhYeHVQYzkzRU8wUUN0Z2phME5t?oc=5",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tN3Jqa0VGU2pYSzdqbHM2c0xqWnlkZl84LUNxbUdDeVNnVUk0RjhtRXFsYnk5a01JX2lQZHdCemUyN2J5eVBjUjF2dm00T1UzWm9mQUtkM3diZ3VTdy1Nb3p3NHNjVTZMU1RSOGlPYw?oc=5",
   "https://www.onsv.org.br/comunicacao/materias/observadores-certificados-levam-conhecimento-sobre-seguranca-viaria-a-empresas-e-instituicoes-por-meio-de-palestras-do-onsv",
@@ -124,16 +121,19 @@
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDJIN0lieDRLS1o4WGkyMEFsYWRiLVQwalhYTVFqeDZYdHRRTGowdlEzX21GcHBrYmtOd01QZGRhZHJiWFhBUlBPcnNmUF90ZVNyOFVyYzUxemlLaTZGNkgwMTJBVTFsZW9hUmZ6WkNHOFQyZWtPSVZSdE5NanJ4VDdmV29FV3JiOVVvQkUxOXQ2XzdtRDE3a1BIN0R6SDBHOHhqSWNUMUxfdGVmcjkxRjlTZnlsT1p2TDFxQVdhdkJPdEhCOWs2TzB6SGZ0RnNUXzMw?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ2w2QjMzZTJDaEd1cW5NTE9fZmp1UnZ0RUxIQ1luakpEZTFNU2R5ZDg0TFBLVHlHcFBUOHA0VmU5R1JYR3o1ZW9RV3dYbmpaRkc2dGZGYVE5MnVmVEpXdmJyRHlJRFlSdUd2cUNHR3pYRlFnOVFUVGE1VDRPNVJZQmx3dnJzb3JTUlVzSFJybEo4MWJNVjNyTGFMcGREVGs4ZTJWV2lVMGZGSVdKeFF1RXFpVXhBZTZBNi05eVhMUzhWeDF4WGd6RWQtRXpNQ0RyeU14V2VLczY2MnpsQ3NXUUV0T3hSOC1nSVV6eHBmQjNyc2s?oc=5",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTM3UE9wU3hDRmlMNUY1ZE12MVFiOTJoeFdMOV9GMGg4aWMzUGxVWW1ucm14UlF0OTFnb0tKN1JtaFVwREZXM3JSd1EzbGJOU0paNWtubjRQZkFodDAwa2FxdW54eDYwbE9zcTB3b1F5M2d5THJPX19mVTJ4QVJpcjN1RzZtejZhZVp3ZGFwQktQR1hxSzA4WHNzcWxUa0hDdUx3cXd0THE3c1I2bk1YMlpfRHdBcWlkV3JrLWZ5aXFEd2k5cGpNNVlB?oc=5",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSU5DbWlsV000S2Q4T2stX2JwTjl5dk5TRUdyaF9iTG41bDdsQUtiSzBacG5tOVRya1hIeTFpTU9QeDRqZVB3YVVLcnhXVWJHNEVXY3RXcTAxWDFJU3RVQUQySVFtWUVSYVdaRkJpVnU1dWpqa1RyYktpY3FabzJPdmd3X0NRb1hkLUJoVm9TZnhKM3B1UHpvN2lkY0taUDA4eWdxa09COGQtV1pjWnJ5cF9oVjhLYWlId1VzbHZqbWNDUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSU5DbWlsV000S2Q4T2stX2JwTjl5dk5TRUdyaF9iTG41bDdsQUtiSzBacG5tOVRya1hIeTFpTU9QeDRqZVB3YVVLcnhXVWJHNEVXY3RXcTAxWDFJU3RVQUQySVFtWUVSYVdaRkJpVnU1dWpqa1RyYktpY3FabzJPdmd3X0NRb1hkLUJoVm9TZnhKM3B1UHpvN2lkY0taUDA4eWdxa09COGQtV1pjWnJ5cF9oVjhLYWlId1VzbHZqbWNDUQ?oc=5",
+  "https://protecao.com.br/noticias/geral/audiencia-na-camara-debate-condicoes-de-trabalho-dos-motoristas-de-cargas/",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTctMmlEdDFwSHRXYmhqMjJiV2xvMmgydjhwQkhaTzN2UHBUa1lRVjBDOVJtZ1hrTE5zbFRXbzhmem5kV1VvM1pjUC13MG8yZllQVkRmX2RMN3l1eklMQXRCLVp4VVd0UDBMWmNjb0ExenJwNnpMaTE0QkFzQThLWmxFeXppN1N2MHA1V1ZYQnl6SzRTQUduVFgyOTJrNnJnczFyMHJQWklZbDEzVUxkazFRemw1dw?oc=5",
+  "https://protecao.com.br/multimidia/protecao-tendencias-osny-ferreira-de-camargo-conta-os-bastidores-do-ppr/"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
-  "Revista Proteção: erro 403",
-  "ANAMT: erro fetch failed",
+  "Revista Proteção: 10",
+  "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 17",
+  "Fundacentro: 20",
   "Ministério do Trabalho: 25",
   "Notícias: 6"
  ],
- "atualizado": "2026-12-17T16:03:27.567Z"
+ "atualizado": "2026-12-18T15:57:04.757Z"
 }
