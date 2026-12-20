@@ -1,5 +1,5 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "horas": [
   7,
   11,
@@ -7,22 +7,22 @@
  ],
  "dicas": [
   {
-   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
-   "titulo": "Elas na Proteção — com Mary Anderson Oliveira",
+   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
+   "titulo": "NR 20: MTE aprova revisão para operações com caminhões-tanque",
    "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/multimidia/elas-na-protecao-com-mary-anderson-oliveira/"
-  },
-  {
-   "dica": "Participe do DDS: 5 minutos de conversa evitam o acidente do dia.",
-   "titulo": "VI Premiação SESMT/CIPA Destaque 2026 celebra cultura prevencionista no Maranhão",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/geral/vi-premiacao-sesmt-cipa-destaque-2026-celebra-cultura-prevencionista-no-maranhao/"
+   "url": "https://protecao.com.br/destaque/nr-20-mte-aprova-revisao-para-operacoes-com-caminhoes-tanque/"
   },
   {
    "dica": "Sentiu sono, pare. Pausa respeitada é vida preservada.",
-   "titulo": "BYD: denúncias envolvendo trabalhadores chineses destacam direitos à saúde e segurança no trabalho",
+   "titulo": "MTE debate impactos da inteligência artificial e da redução da jornada na saúde dos trabalhadores",
+   "fonte": "Ministério do Trabalho",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkN6Z1RFcGd6YzZvY1pSSXdGTG1td1hNNExKb3g2bHJ5Y3ZFWHI4aUMwT1QyZklGNGJvUS1NeUFKYkNEd2ZjdXJfdzNSR1pUcEFZMnNQMTNYbjJQM2tHQjJNck80RU00M09nZzNlTFN4ZkFibGpORjVyaDl5WlJkWVVvSEZuRFZ3WV9YT2tXSXhFTS1KZm40ZnEwZmEzR2t5OUUyRGpENTFXN1NadnJVbVN2M3pla1RlVHBUM0R0Um5UbEpmdXR6alo5V1pVMVRHZmt6ZUxWYzlXV3ROdFRTTGotbDhua3hJS2FmRWVmZjctbEV4WXNIQU8yNFY2bWpuc3paVmVB?oc=5"
+  },
+  {
+   "dica": "EPI completo na operação: capacete, óculos, luva e bota.",
+   "titulo": "TST mantém condenação da Vale por insalubridade e propõe revisão da Súmula 80",
    "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/noticias/geral/byd-denuncias-envolvendo-trabalhadores-chineses-destacam-direitos-a-saude-e-seguranca-no-trabalho/"
+   "url": "https://protecao.com.br/noticias/geral/tst-mantem-condenacao-da-vale-por-insalubridade-e-propoe-revisao-da-sumula-80/"
   }
  ],
  "fontes": [
@@ -35,9 +35,6 @@
   "Notícias"
  ],
  "usados": [
-  "https://protecao.com.br/noticias/geral/estudo-identifica-riscos-psicossociais-no-ambiente-de-trabalho/",
-  "https://news.google.com/rss/articles/CBMiigJBVV95cUxNekJOaVJLdXgyRmNWRTZ4UWVOUHpmVExWQXg2REVzMGxmM3dQNWZMelVTS1hkNEtQSFZ4TXRHU01vVUZTdHZoRW5OUm9HWFJVaHBuN2p2b29PMkJfdjBsQjFDUHZoenhOeEpGSTNJTVFuZ0hZdGRNaGhKNnV4QmJoNUdzaEhQeXpYOFVva1ZGRjllX09IRWZVcmtSQTJValUxbFBkLUJULUlnRldDQm5IbzlFTXVtcTd6QlVFX3d1dGtXU0pseXpBeXJna2ZBTkFwMm9aSUI0Y0tlTkF5Y3hKQUd2NzNiS19ySjRYTk90MWowWi16WjFiYzhlVkJnS1R4QVZmM1BsQndLUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2hxSnhaRURjUURfTEFVdmVlcWhGLUlvQWRtWUk5V2VtSDJTV0M0ejZMeUVZclNRQ2N4S3BCZDBPd0VEdXJ1dGVJVkZBakllOF9Ua1JHVTRNR2U4TGtMWWt1a2RSbG5PTElRd25yc25nYUJjNlBZallleXpNNW8ySWxUZGExNUt1OHl4aFIyMkdRTGNGeEluc3cxeWY1SGdjdm9JbDBvV2lXakFXNlc2NG5UQmRHRGJ5LTNXVGdVMUl0UQ?oc=5",
   "https://www.onsv.org.br/comunicacao/materias/eroc-nordeste-mobiliza-observadores-certificados-e-representantes-de-instituicoes-pela-seguranca-viaria",
   "https://protecao.com.br/noticias/eventos/encontro-paraense-reune-profissionais-de-engenharia-de-seguranca-do-trabalho/",
   "https://www.onsv.org.br/comunicacao/materias/serie-excessos-revisita-tragedia-de-teofilo-otoni",
@@ -124,16 +121,19 @@
   "https://protecao.com.br/multimidia/protecao-tendencias-osny-ferreira-de-camargo-conta-os-bastidores-do-ppr/",
   "https://protecao.com.br/multimidia/elas-na-protecao-com-mary-anderson-oliveira/",
   "https://protecao.com.br/noticias/geral/vi-premiacao-sesmt-cipa-destaque-2026-celebra-cultura-prevencionista-no-maranhao/",
-  "https://protecao.com.br/noticias/geral/byd-denuncias-envolvendo-trabalhadores-chineses-destacam-direitos-a-saude-e-seguranca-no-trabalho/"
+  "https://protecao.com.br/noticias/geral/byd-denuncias-envolvendo-trabalhadores-chineses-destacam-direitos-a-saude-e-seguranca-no-trabalho/",
+  "https://protecao.com.br/destaque/nr-20-mte-aprova-revisao-para-operacoes-com-caminhoes-tanque/",
+  "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkN6Z1RFcGd6YzZvY1pSSXdGTG1td1hNNExKb3g2bHJ5Y3ZFWHI4aUMwT1QyZklGNGJvUS1NeUFKYkNEd2ZjdXJfdzNSR1pUcEFZMnNQMTNYbjJQM2tHQjJNck80RU00M09nZzNlTFN4ZkFibGpORjVyaDl5WlJkWVVvSEZuRFZ3WV9YT2tXSXhFTS1KZm40ZnEwZmEzR2t5OUUyRGpENTFXN1NadnJVbVN2M3pla1RlVHBUM0R0Um5UbEpmdXR6alo5V1pVMVRHZmt6ZUxWYzlXV3ROdFRTTGotbDhua3hJS2FmRWVmZjctbEV4WXNIQU8yNFY2bWpuc3paVmVB?oc=5",
+  "https://protecao.com.br/noticias/geral/tst-mantem-condenacao-da-vale-por-insalubridade-e-propoe-revisao-da-sumula-80/"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
   "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 20",
+  "Fundacentro: 19",
   "Ministério do Trabalho: 25",
-  "Notícias: 4"
+  "Notícias: 5"
  ],
- "atualizado": "2026-12-19T15:11:11.721Z"
+ "atualizado": "2026-12-20T15:26:42.235Z"
 }
