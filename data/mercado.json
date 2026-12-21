@@ -1,13 +1,13 @@
 {
- "atualizado": "18/12/2026",
+ "atualizado": "21/12/2026",
  "itens": [
   {
    "id": "usd",
    "nome": "Dólar · PTAX venda",
-   "valor": "R$ 5,6807",
-   "var": "−0,78%",
+   "valor": "R$ 5,6759",
+   "var": "−0,08%",
    "dir": -1,
-   "ref": "18/12 · Banco Central",
+   "ref": "21/12 · Banco Central",
    "fonte": "Banco Central do Brasil (PTAX)",
    "nota": "Taxa oficial de câmbio calculada pelo Banco Central a partir das cotações do mercado à vista. O app busca a PTAX mais recente direto do Banco Central sempre que abre.",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
@@ -232,7 +232,7 @@
    "of": false
   }
  ],
- "buscaAuto": "2026-12-19T00:44:27.986Z",
+ "buscaAuto": "2026-12-21T19:48:33.513Z",
  "snicDet": [
   {
    "t": "Outubro: −6,1% sobre out/25",
