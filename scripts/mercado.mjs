@@ -42,7 +42,7 @@ try { const h = await sgs(433, 12), u = it("ipca"), a = h[h.length - 1], b = h[h
   const ano = (h.filter(x => x.d.endsWith("/" + aa)).reduce((p, x) => p * (1 + x.v / 100), 1) - 1) * 100;
   if (u.notaRef !== a.d) { if (u.notaRef) { u.nota = `${a.d.slice(3)}: ${nf(a.v, 2)}% (mês anterior ${nf(b.v, 2)}%). No ano: ${nf(ano, 2)}%. Em 12 meses: ${nf(a12, 2)}%${a12 > 4.5 ? ", acima do teto de 4,5% da meta" : ""}.`; u.link = "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"; } u.notaRef = a.d; }
   u.dir = a.v >= b.v ? 1 : -1; u.validade = new Date(Date.UTC(aa, mm + 1, 13)).toISOString().slice(0, 10); log.push(`ipca detalhe ok (ano ${nf(ano, 2)}%)`);
-} catch (e) { log.push("ipca detalhe erro"); }
+} catch (e) { log.push("ipca detalhe erro " + (e.message || "")); }
 // Copom: data e decisão da última reunião
 try { const c = (await get("https://www.bcb.gov.br/api/servico/sitebcb/historicotaxasjuros")).conteudo.filter(x => x.MetaSelic != null && String(x.DataReuniaoCopom).slice(0, 10) <= hoje.toISOString().slice(0, 10)).sort((a, b) => String(b.DataReuniaoCopom).localeCompare(String(a.DataReuniaoCopom)));
   const u = it("selic"), a = c[0], b = c[1], d = String(a.DataReuniaoCopom).slice(0, 10).split("-").reverse().join("/"), dif = a.MetaSelic - b.MetaSelic, v = `${dif > 0 ? "alta" : dif < 0 ? "corte" : "mantida"} (Copom ${d.slice(0, 5)})`;
