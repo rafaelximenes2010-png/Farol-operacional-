@@ -44,9 +44,9 @@
    "valor": "R$ 7,05/L",
    "var": "−0,84% na semana",
    "dir": -1,
-   "ref": "semana 13–19/12",
+   "ref": "semana 13/12–19/12",
    "fonte": "ANP · Levantamento de Preços (oficial)",
-   "nota": "Média nacional de revenda, de R$ 7,11 para R$ 7,05 por litro. No início de novembro estava em R$ 7,30.",
+   "nota": "Média nacional de revenda da ANP: R$ 7,05 por litro (semana anterior R$ 7,11). 2.950 postos. Mínimo R$ 5,79 e máximo R$ 9,19.",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos",
    "of": 1,
    "semFim": "2026-12-19",
@@ -246,7 +246,7 @@
    "validade": "2026-10-31"
   }
  ],
- "buscaAuto": "2026-12-24T01:36:37.318Z",
+ "buscaAuto": "2026-12-24T12:37:22.625Z",
  "snicDet": [
   {
    "aba": "Novembro",
