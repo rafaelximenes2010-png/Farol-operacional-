@@ -4,6 +4,9 @@ on:
     - cron: "17 10 * * 1-5"   # 07h17 (Brasília)
     - cron: "47 15 * * 1-5"   # 12h47 (Brasília), após a PTAX do dia
     - cron: "23 21 * * 1-5"   # 18h23 (Brasília), fechamento
+  workflow_run:                # logo depois do D-1 da manhã (o horário agendado do GitHub atrasa)
+    workflows: ["Publicar entrada do Power BI"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write

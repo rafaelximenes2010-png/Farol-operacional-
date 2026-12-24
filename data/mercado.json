@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026",
+ "atualizado": "24/12/2026",
  "itens": [
   {
    "id": "usd",
@@ -17,65 +17,70 @@
    "id": "selic",
    "nome": "Selic · meta",
    "valor": "13,75% a.a.",
-   "var": "mantida (Copom 04/11)",
+   "var": "mantida (Copom 09/12)",
    "dir": 0,
    "ref": "meta vigente · Copom/Banco Central",
    "fonte": "Banco Central do Brasil (SGS 432)",
    "of": 1,
-   "nota": "Taxa básica de juros definida pelo Copom. Na reunião de 04/11/2026 foi mantida em 13,75% a.a., por unanimidade, interrompendo uma sequência de cortes. O app busca o valor vigente direto do Banco Central.",
+   "nota": "Taxa básica de juros definida pelo Copom. Na reunião de 09/12/2026, a última do ano, foi mantida em 13,75% a.a., por unanimidade, pela segunda vez seguida. O app busca o valor vigente direto do Banco Central.",
    "link": "https://www.bcb.gov.br/controleinflacao/taxaselic"
   },
   {
    "id": "ouro",
    "nome": "Ouro · onça troy",
-   "valor": "US$ 3.880",
-   "var": "−2,68% no dia",
-   "dir": -1,
-   "ref": "12/11 · 14h01 (NY)",
-   "fonte": "Referência internacional (Kitco) — a série oficial do ouro B3 no Banco Central é usada quando estiver atualizada",
-   "nota": "O app busca no Banco Central a cotação oficial do ouro na B3 (R$ por grama, série SGS 4). Enquanto ela não carrega, mostra a referência internacional da onça troy (US$ 3.880 em 12/11, −2,68%).",
-   "link": "https://www3.bcb.gov.br/sgspub/",
-   "of": 1
+   "valor": "US$ 3.618,60",
+   "var": "+0,31% no dia",
+   "dir": 1,
+   "ref": "23/12 · Comex (fev/27)",
+   "fonte": "Comex/Nymex, contrato fevereiro — a série oficial do ouro B3 no Banco Central é usada quando estiver atualizada",
+   "nota": "Fechamento de 23/12/2026 na Comex, em dólares por onça-troy. Quando o Banco Central atualiza a cotação do ouro na B3 (R$ por grama, série SGS 4), o app passa a mostrar a oficial.",
+   "link": "https://www.dgabc.com.br/Noticia/4376077/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar",
+   "of": 0,
+   "validade": "2026-12-29"
   },
   {
    "id": "diesel",
    "nome": "Diesel S10 · média Brasil",
-   "valor": "R$ 7,30/L",
-   "var": "−0,14% na semana",
+   "valor": "R$ 7,05/L",
+   "var": "−0,84% na semana",
    "dir": -1,
-   "ref": "semana 01–07/11",
+   "ref": "semana 13–19/12",
    "fonte": "ANP · Levantamento de Preços (oficial)",
-   "nota": "Média de 3.174 postos. Mínimo R$ 5,89 e máximo R$ 9,19. Terceira semana seguida de queda após o pico de R$ 7,38 em outubro.",
+   "nota": "Média nacional de revenda, de R$ 7,11 para R$ 7,05 por litro. No início de novembro estava em R$ 7,30.",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos",
-   "of": 1
+   "of": 1,
+   "semFim": "2026-12-19",
+   "validade": "2026-12-30"
   },
   {
    "id": "cimento",
    "nome": "Cimento · vendas Brasil",
-   "valor": "5,9 Mt",
-   "var": "−6,1% a/a",
+   "valor": "5,3 Mt",
+   "var": "−4,4% a/a",
    "dir": -1,
-   "ref": "outubro/26 · SNIC",
+   "ref": "novembro/26 · SNIC",
    "fonte": "SNIC (entidade do setor)",
-   "nota": "Jan–out: 56,7 Mt (+0,1%). Por dia útil: 251,1 mil t (−0,1% a/a; +0,5% vs set). 12 meses: 67 Mt (+0,7%). Chuvas e menos dias úteis pesaram.",
-   "link": "https://snic.org.br/numeros-do-setor.php"
+   "nota": "Jan–nov: 62 Mt (−0,2%). Por dia útil: 251,4 mil t (−4,3% a/a). 12 meses: 66,8 Mt (+0,1%). Chuvas prolongadas nos últimos dois meses enfraqueceram a demanda, principalmente no Sudeste e no Sul.",
+   "link": "https://snic.org.br/numeros-do-setor.php",
+   "validade": "2027-01-15"
   },
   {
    "id": "celulose",
    "nome": "Celulose fibra curta · China",
-   "valor": "US$ 600/t",
-   "var": "futuro dez/26 US$ 605",
+   "valor": "US$ 609/t",
+   "var": "lista Suzano: +US$ 20 em dez",
    "dir": 1,
-   "ref": "BHKP líquido · semana",
-   "fonte": "Mercado (XP Investimentos) — não há fonte oficial diária",
-   "nota": "Fibra longa (NBSK) na China: US$ 604/t. Suzano subiu a lista da fibra curta na Europa para US$ 1.410/t em nov/26 (+US$ 50); sem anúncio para a Ásia.",
-   "link": "https://conteudos.xpi.com.br/acoes/relatorios/"
+   "ref": "índice FOEX · 01/12",
+   "fonte": "Índice FOEX citado pelo Bradesco BBI — não há fonte oficial diária",
+   "nota": "A Suzano anunciou em 01/12 alta de US$ 20/t na China, US$ 30/t nos demais mercados da Ásia e US$ 50/t na Europa e nas Américas. O Bradesco BBI estima preço de lista de US$ 640/t na China.",
+   "link": "https://www.infomoney.com.br/mercados/suzano-anuncia-novos-reajustes-da-celulose-e-reforca-cenario-positivo-para-precos/",
+   "validade": "2027-01-08"
   }
  ],
  "snic": [
-  "Vendas de outubro caíram 6,1% sobre out/25: chuvas e menos dias úteis.",
-  "No ano (jan–out), estabilidade: 56,7 Mt, +0,1%.",
-  "Nordeste +6,5% e Norte +5,9% no ano; Sudeste −3,2%; Sul e Centro-Oeste estáveis.",
+  "Vendas de novembro caíram 4,4% sobre nov/25: terceira queda mensal seguida.",
+  "No ano (jan–nov), leve queda: 62 Mt, −0,2%.",
+  "Em novembro, só o Norte cresceu (+0,7%); Nordeste −1,7%, Centro-Oeste −1,9%, Sudeste e Sul −6,2%.",
   "Demanda apoiada em Minha Casa, Minha Vida e obras de infraestrutura (pavimento de concreto)."
  ],
  "macro": [
@@ -84,24 +89,26 @@
    "nome": "IPCA · inflação oficial",
    "valor": "0,36%",
    "var": "12 meses: 4,82%",
-   "dir": -1,
+   "dir": 1,
    "ref": "11/2026 · IBGE/BCB",
    "fonte": "IBGE (IPCA) · Banco Central (SGS 433 e 13522)",
-   "nota": "Outubro: 0,14% (setembro 0,82%). No ano: 4,10%. Em 12 meses: 4,63%, acima do teto de 4,5% da meta. Alimentação e bebidas +1,04%; energia elétrica −1,92% (bandeira verde); transportes −0,59%.",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro",
-   "of": 1
+   "nota": "Novembro: 0,36% (outubro 0,14%). No ano: 4,47%. Em 12 meses: 4,82%, acima do teto de 4,5% da meta. Alimentação e bebidas: +1,70%. Próxima divulgação (dezembro): 12/01/2027.",
+   "link": "https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf",
+   "of": 1,
+   "validade": "2027-01-13"
   },
   {
    "id": "pib",
    "nome": "PIB · Brasil",
-   "valor": "+0,5% no tri",
-   "var": "+2,0% a/a",
-   "dir": 1,
-   "ref": "2º tri/26 · IBGE",
+   "valor": "−0,4% no tri",
+   "var": "+1,1% a/a",
+   "dir": -1,
+   "ref": "3º tri/26 · IBGE",
    "fonte": "IBGE · Contas Nacionais Trimestrais",
-   "nota": "2º trimestre de 2026: +0,5% sobre o 1º (com ajuste sazonal), +2,0% sobre o 2º tri de 2025; 1,9% em 4 trimestres; R$ 3,4 trilhões. Agropecuária +2,8%; transporte, armazenagem e correio +1,1%. Próxima divulgação (3º tri): início de dezembro.",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pib-do-brasil-cresce-05-no-segundo-trimestre-mostra-ibge",
-   "of": 1
+   "nota": "3º trimestre de 2026: −0,4% sobre o 2º (com ajuste sazonal), primeira queda desde o 2º tri de 2021; +1,1% sobre o 3º tri de 2025; +1,9% no ano e +2,0% em 4 trimestres; R$ 3,5 trilhões. O IBGE revisou o 2º tri de +0,5% para +0,3%.",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+   "of": 1,
+   "validade": "2027-03-10"
   }
  ],
  "setores": [
@@ -109,55 +116,58 @@
    "id": "agro",
    "ic": "🌾",
    "nome": "Agro · safra de grãos",
-   "valor": "367,1 Mt",
-   "var": "+1,4% (2026/27)",
+   "valor": "365,3 Mt",
+   "var": "+1,2% (2026/27)",
    "dir": 1,
-   "ref": "Conab · 1º levantamento (out/26)",
+   "ref": "Conab · 3º levantamento (dez/26)",
    "itens": [
-    "Produção de grãos 2026/27 estimada em 367,1 milhões de t (+1,4%)",
-    "Soja pode chegar a 181,6 milhões de t (+0,7%)",
-    "Área plantada: 85,4 milhões de hectares (+2,3%)",
-    "Trigo 2026: 5,7 milhões de t (−27,2%)"
+    "Produção de grãos 2026/27 estimada em 365,3 milhões de t (+1,2%; −0,2% vs novembro)",
+    "Soja: 181,6 milhões de t, estimativa mantida",
+    "Área plantada: 85,3 milhões de hectares (+1,9%)",
+    "Trigo 2026: cerca de 5 milhões de t (−36,7%)"
    ],
    "fonte": "Conab (oficial)",
-   "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/primeiro-levantamento-da-safra-de-graos-2026-27-estima-producao-acima-de-367-milhoes-de-toneladas",
-   "of": true
+   "link": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/e-book_boletim-de-safras-3o-levantamento_2026.pdf",
+   "of": true,
+   "validade": "2027-01-20"
   },
   {
    "id": "aco",
    "ic": "🏭",
    "nome": "Aço · produção Brasil",
-   "valor": "2,79 Mt",
-   "var": "jan–set −1,7%",
+   "valor": "2,75 Mt",
+   "var": "jan–nov −2,3%",
    "dir": -1,
-   "ref": "setembro/26 · Aço Brasil",
+   "ref": "novembro/26 · Aço Brasil",
    "itens": [
-    "Aço bruto em setembro: 2,791 milhões de t",
-    "Jan–set: 24,6 milhões de t (−1,7% a/a)",
-    "Vendas internas em setembro: 1,8 milhão de t (−0,7%)",
-    "Importações de aço: +51,7% em setembro vs agosto (~600 mil t)"
+    "Aço bruto em novembro: 2,750 milhões de t (−2,6% a/a)",
+    "Jan–nov: 30,1 milhões de t (−2,3% a/a)",
+    "Vendas internas em novembro: 1,8 milhão de t",
+    "Importações de aço em novembro: 317 mil t (−38,1% vs outubro)"
    ],
    "fonte": "Instituto Aço Brasil",
    "link": "https://www.acobrasil.org.br/site/estatistica-mensal/",
-   "of": false
+   "of": false,
+   "validade": "2027-01-25"
   },
   {
    "id": "minerio",
    "ic": "⛏️",
    "nome": "Minério de ferro",
-   "valor": "US$ 92,65/t",
-   "var": "−0,42% (Cingapura)",
-   "dir": -1,
-   "ref": "11/11 · contrato dez",
+   "valor": "US$ 85,20/t",
+   "var": "+0,61% (Cingapura)",
+   "dir": 1,
+   "ref": "23/12 · contrato jan",
    "itens": [
-    "Cingapura (dez): US$ 92,65/t",
-    "Dalian (jan): 687,5 iuanes/t (−0,29%)",
-    "Pressão: restrições ambientais e menor produção de aço na China",
-    "Mínima de 2 anos em outubro (US$ 89,85/t)"
+    "Cingapura (jan): US$ 85,20/t",
+    "Dalian: 621,5 iuanes/t (+0,40%)",
+    "Dalian tocou 614 iuanes na segunda (21/12), menor nível desde nov/2022",
+    "Pressão: oferta abundante e demanda fraca na China"
    ],
    "fonte": "Bolsas de Cingapura e Dalian (mercado) · exportações oficiais: Secex/MDIC",
-   "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-oscila-diante-da-queda-de-embarques-e-chegadas-aos-portos/",
-   "of": false
+   "link": "https://brasilemfolhas.com.br/2026/12/minerio-de-ferro-reduz-ganhos-apos-atingir-minimas-de-quatro-anos/",
+   "of": false,
+   "validade": "2026-12-29"
   },
   {
    "id": "biodiesel",
@@ -175,7 +185,8 @@
    ],
    "fonte": "ANP · CNPE (oficial)",
    "link": "https://www.biodieselbr.com/",
-   "of": true
+   "of": true,
+   "validade": "2027-01-15"
   },
   {
    "id": "portos",
@@ -193,25 +204,27 @@
    ],
    "fonte": "ANTAQ (oficial) · Portos do Paraná",
    "link": "https://www.gov.br/antaq/pt-br",
-   "of": true
+   "of": true,
+   "validade": "2027-02-28"
   },
   {
    "id": "auto",
    "ic": "🚚",
    "nome": "Automóveis e caminhões",
-   "valor": "265,5 mil",
-   "var": "+1,8% a/a (out)",
+   "valor": "272,7 mil",
+   "var": "+14,3% a/a (nov)",
    "dir": 1,
-   "ref": "Anfavea · outubro/26",
+   "ref": "Anfavea · novembro/26",
    "itens": [
-    "Emplacamentos em outubro: 265,5 mil (+1,8% a/a; −5,6% vs set)",
-    "Jan–out: 2,52 milhões (+16,1%)",
-    "Caminhões em outubro: 9.915 (−7,0% a/a); no ano 90,8 mil (−4,1%)",
-    "Exportações em outubro: 29,1 mil (−28,3%); importações jan–out +29,5%"
+    "Emplacamentos em novembro: 272,7 mil (+14,3% a/a; +2,7% vs out)",
+    "Jan–nov: 2,79 milhões (+15,9%)",
+    "Produção de caminhões jan–nov: 114,8 mil (−3,0%)",
+    "Exportações em novembro: 31,1 mil (−13,1% a/a); no ano 394,1 mil (−22,7%)"
    ],
    "fonte": "Anfavea",
    "link": "https://anfavea.com.br/site/edicoes-em-excel/",
-   "of": false
+   "of": false,
+   "validade": "2027-01-15"
   },
   {
    "id": "ouro_min",
@@ -229,106 +242,98 @@
    ],
    "fonte": "IBRAM",
    "link": "https://ibram.org.br/",
-   "of": false
+   "of": false,
+   "validade": "2026-10-31"
   }
  ],
  "buscaAuto": "2026-12-24T01:36:37.318Z",
  "snicDet": [
   {
-   "t": "Outubro: −6,1% sobre out/25",
+   "aba": "Novembro",
+   "t": "Novembro: −4,4% sobre nov/25",
    "kpis": [
     [
-     "Vendas out/26",
-     "5,9 Mt",
-     "−6,1% a/a",
+     "Vendas nov/26",
+     "5,3 Mt",
+     "−4,4% a/a",
      -1
     ],
     [
      "Por dia útil",
-     "251,1 mil t",
-     "−0,1% a/a",
+     "251,4 mil t",
+     "−4,3% a/a",
      -1
     ],
     [
      "Única região em alta",
      "Norte",
-     "+2,2%",
+     "+0,7%",
      1
     ]
    ],
    "grafs": [
     {
-     "tipo": "hbar",
-     "t": "Outubro por região · volume e variação a/a",
+     "tipo": "div",
+     "t": "Novembro por região · variação a/a",
      "it": [
       [
-       "Sudeste",
-       2.55,
-       "2,55 Mt",
-       "−9,8%",
-       -1
+       "Norte",
+       0.7,
+       "+0,7%"
       ],
       [
        "Nordeste",
-       1.38,
-       "1,38 Mt",
-       "−1,2%",
-       -1
-      ],
-      [
-       "Sul",
-       0.938,
-       "938 mil t",
-       "−4,9%",
-       -1
+       -1.7,
+       "−1,7%"
       ],
       [
        "Centro-Oeste",
-       0.708,
-       "708 mil t",
-       "−6,5%",
-       -1
+       -1.9,
+       "−1,9%"
       ],
       [
-       "Norte",
-       0.325,
-       "325 mil t",
-       "+2,2%",
-       1
+       "Sudeste",
+       -6.2,
+       "−6,2%"
+      ],
+      [
+       "Sul",
+       -6.2,
+       "−6,2%"
       ]
      ]
     }
    ],
    "pontos": [
-    "Por dia útil a venda ficou praticamente igual a out/25 (−0,1%): a queda do mês vem do calendário e do clima, não de perda de demanda.",
-    "Menos dias úteis — efeito que o setor já esperava.",
-    "Chuvas constantes atrasaram o andamento das obras.",
-    "Sudeste respondeu por 2,55 das 5,9 Mt e teve a maior queda (−9,8%)."
+    "Terceira queda mensal seguida; sobre outubro, o recuo foi de 10%.",
+    "Períodos prolongados de chuva nos últimos dois meses enfraqueceram a demanda, principalmente no Sudeste e no Sul.",
+    "Diferente de outubro, a venda por dia útil também caiu (−4,3%)."
    ],
+   "obs": "Volumes por região em novembro não constam no texto divulgado pelo SNIC.",
    "fontes": [
     [
-     "SNIC · resultado de outubro",
-     "https://snic.org.br/numeros-resultados-preliminares-ver.php?id=126"
+     "SNIC · resultado de novembro",
+     "https://snic.org.br/numeros-resultados-preliminares-ver.php?id=127"
     ],
     [
-     "CNN Brasil · dados regionais de outubro",
-     "https://www.cnnbrasil.com.br/economia/money/macroeconomia/venda-de-cimento-cai-61-em-outubro-e-zera-crescimento-no-ano-diz-snic/"
+     "Giro News · regiões e dia útil em novembro",
+     "https://gironews.com/construcao/venda-de-cimento-recua-44-em-novembro-e-registra-terceira-queda-seguida-no-pais/"
     ]
    ]
   },
   {
-   "t": "Ano (jan–out): 56,7 Mt, +0,1%",
+   "t": "Ano (jan–nov): 62 Mt, −0,2%",
    "kpis": [
+    [
+     "Jan–nov",
+     "62 Mt",
+     "−0,2%",
+     -1
+    ],
     [
      "Jan–out",
      "56,7 Mt",
      "+0,1%",
-     1
-    ],
-    [
-     "Jan–set",
-     "50,8 Mt",
-     "+0,9%",
      1
     ],
     [
@@ -412,6 +417,13 @@
        "5,9",
        "−6,1%",
        -1
+      ],
+      [
+       "nov",
+       5.3,
+       "5,3",
+       "−4,4%",
+       -1
       ]
      ]
     },
@@ -463,16 +475,25 @@
        "jan–out",
        0.1,
        "+0,1%"
+      ],
+      [
+       "jan–nov",
+       -0.2,
+       "−0,2%"
       ]
      ]
     }
    ],
    "pontos": [
-    "O crescimento acumulado caiu de +2,3% (jan–jul) para +0,1% em três meses, puxado por setembro (−5,7%) e outubro (−6,1%).",
-    "Por dia útil o ritmo segue firme: 249,3 mil t em julho, 261 mil t em agosto e 251,1 mil t em outubro.",
+    "O acumulado saiu de +2,3% (jan–jul) para −0,2% em quatro meses, puxado por setembro (−5,7%), outubro (−6,1%) e novembro (−4,4%).",
+    "Por dia útil: 249,3 mil t em julho, 261 mil t em agosto, 251,1 mil t em outubro e 251,4 mil t em novembro.",
     "Março foi recorde para o mês (5,8 Mt, +9,1%)."
    ],
    "fontes": [
+    [
+     "SNIC · resultado de novembro",
+     "https://snic.org.br/numeros-resultados-preliminares-ver.php?id=127"
+    ],
     [
      "SNIC · resultados preliminares (abr a out)",
      "https://snic.org.br/numeros-resultados-preliminares.php"
@@ -554,10 +575,15 @@
     "1º trimestre: Nordeste 3,66 Mt (+10%), melhor desempenho do país; Sudeste 7 Mt (−2,8%), única região em queda.",
     "Março: Nordeste 1,28 Mt (+16,4%), puxado por lançamentos do Minha Casa, Minha Vida.",
     "Julho: Norte e Nordeste com crescimento expressivo; Sul em queda pelas chuvas.",
-    "Outubro: Norte foi a única região em alta (+2,2%); Nordeste −1,2%, Sudeste −9,8%."
+    "Outubro: Norte foi a única região em alta (+2,2%); Nordeste −1,2%, Sudeste −9,8%.",
+    "Novembro: Norte +0,7%, Nordeste −1,7%, Centro-Oeste −1,9%, Sudeste e Sul −6,2%."
    ],
-   "obs": "O SNIC divulgou só as variações do acumulado jan–out por região, sem os volumes. Sul e Centro-Oeste foram informados como estáveis, sem percentual.",
+   "obs": "O acumulado por região vai até outubro, último divulgado pelo SNIC. O SNIC divulgou só as variações do acumulado jan–out por região, sem os volumes. Sul e Centro-Oeste foram informados como estáveis, sem percentual.",
    "fontes": [
+    [
+     "Giro News · regiões e dia útil em novembro",
+     "https://gironews.com/construcao/venda-de-cimento-recua-44-em-novembro-e-registra-terceira-queda-seguida-no-pais/"
+    ],
     [
      "CNN Brasil · acumulado e outubro por região",
      "https://www.cnnbrasil.com.br/economia/money/macroeconomia/venda-de-cimento-cai-61-em-outubro-e-zera-crescimento-no-ano-diz-snic/"
@@ -603,7 +629,7 @@
       "Meta de 3 milhões de moradias até o fim de 2026 pode gerar incremento de cerca de 5 Mt no consumo de cimento (SNIC).",
       "Infraestrutura: na confiança da construção, o segmento está mais otimista, com expectativa de mais demanda e contratações.",
       "Pavimento de concreto (whitetopping) citado pelo SNIC como vetor das obras rodoviárias — sem volume divulgado.",
-      "Mercado de trabalho: desemprego de 5,2% em setembro, menor para o mês desde 2012; 103,6 milhões de ocupados (recorde)."
+      "Mercado de trabalho: desemprego de 5,1% no trimestre até outubro; 103,7 milhões de ocupados."
      ]
     ],
     [
@@ -611,14 +637,18 @@
      -1,
      [
       "Selic em 13,75% a.a. encarece o financiamento habitacional.",
-      "Comprometimento da renda das famílias com dívidas em 50,11% (agosto), recorde da série.",
-      "84,2 milhões de inadimplentes em setembro, com R$ 597,4 bilhões em dívidas.",
+      "Comprometimento da renda das famílias com dívidas em 50,02% (setembro).",
+      "84,6 milhões de inadimplentes em outubro.",
       "Edificações residenciais mais pessimistas no indicador de confiança.",
       "Pressão de custos: diesel, coque de petróleo, commodities e frete marítimo."
      ]
     ]
    ],
    "fontes": [
+    [
+     "SNIC · resultado de novembro",
+     "https://snic.org.br/numeros-resultados-preliminares-ver.php?id=127"
+    ],
     [
      "SNIC · resultado de outubro",
      "https://snic.org.br/numeros-resultados-preliminares-ver.php?id=126"
