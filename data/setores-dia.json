@@ -1,5 +1,5 @@
 {
- "atualizado": "26/11/2026",
+ "atualizado": "24/12/2026",
  "rodizio": {
   "1": "cimento",
   "2": "aco",
@@ -13,49 +13,49 @@
   "aco": {
    "nome": "Aço",
    "ic": "🏭",
-   "ref": "Aço Brasil · setembro/26",
+   "ref": "Aço Brasil · novembro/26",
    "abas": [
-    "Setembro",
+    "Novembro",
     "Mercado"
    ],
    "linhas": [
     [
-     "Aço bruto em setembro: 2,79 Mt (−0,8% a/a)",
+     "Aço bruto em novembro: 2,75 Mt (−2,6% a/a)",
      0
     ],
     [
-     "Jan–set: 24,6 Mt (−1,7% a/a), queda menor que no 1º tri (−4,2%)",
+     "Jan–nov: 30,1 Mt (−2,3% a/a)",
      0
     ],
     [
-     "Vendas internas em setembro: 1,8 Mt (−2,3% a/a)",
+     "Vendas internas em novembro: 1,8 Mt",
      0
     ],
     [
-     "Importações jan–jul: −20,3%; consumo aparente −5%",
-     1
+     "Importações em novembro: 317 mil t (−32,3% a/a; −38,1% vs out)",
+     0
     ]
    ],
    "det": [
     {
-     "t": "Setembro/26",
+     "t": "Novembro/26",
      "kpis": [
       [
-       "Aço bruto set/26",
-       "2,79 Mt",
-       "−0,8% a/a",
+       "Aço bruto nov/26",
+       "2,75 Mt",
+       "−2,6% a/a",
        -1
       ],
       [
-       "Vendas internas set",
-       "1,8 Mt",
+       "Importações nov",
+       "317 mil t",
+       "−32,3% a/a",
+       -1
+      ],
+      [
+       "Jan–nov",
+       "30,1 Mt",
        "−2,3% a/a",
-       -1
-      ],
-      [
-       "Jan–set",
-       "24,6 Mt",
-       "−1,7% a/a",
        -1
       ]
      ],
@@ -88,17 +88,34 @@
          "Jan–set",
          -1.7,
          "−1,7%"
+        ],
+        [
+         "Jan–nov",
+         -2.3,
+         "−2,3%"
         ]
        ]
       }
      ],
      "pontos": [
-      "A queda acumulada encolheu de −4,2% no 1º trimestre para −1,7% até setembro.",
-      "Setembro: 2,791 Mt contra 2,814 Mt em set/25.",
-      "Minas Gerais produziu 880 mil t em setembro (+1,3% a/a), 31,5% do aço bruto do país.",
-      "No fim de setembro o Aço Brasil revisou a estimativa de 2026 para leve queda de 0,1% na produção."
+      "A queda acumulada, que era de −1,7% até setembro, aumentou para −2,3% até novembro.",
+      "Outubro: 2,839 Mt contra 3,002 Mt em out/25.",
+      "Minas Gerais lidera a produção, com 9,075 Mt de jan a nov.",
+      "Aço importado no consumo nacional: 13,4% em novembro, contra 18,6% um ano antes."
      ],
      "fontes": [
+      [
+       "SteelOrbis · Aço Brasil nov/26",
+       "https://www.steelorbis.com/steel-news/latest-news/brazils-november-crude-steel-output-falls-26-percent-year-on-year-1499835.htm"
+      ],
+      [
+       "Diário do Comércio · jan–nov/26",
+       "https://diariodocomercio.com.br/economia/minas-gerais-lidera-producao-aco/"
+      ],
+      [
+       "Times Brasil · importações nov/26",
+       "https://timesbrasil.com.br/empresas-e-negocios/importacoes-brasileiras-de-aco-caem-381-em-novembro-e-acumulam-retracao-no-ano"
+      ],
       [
        "SteelOrbis · Aço Brasil set/26",
        "https://www.steelorbis.com/steel-news/latest-news/brazils-september-crude-steel-output-falls-08-percent-year-on-year-1485057.htm"
@@ -202,7 +219,7 @@
      0
     ],
     [
-     "Fibra curta (BHKP) na China: US$ 600/t; lista Europa US$ 1.410/t",
+     "Fibra curta na China: US$ 609/t (FOEX, 01/12); Suzano sobe lista em US$ 20/t",
      1
     ]
    ],
@@ -333,29 +350,38 @@
      "kpis": [
       [
        "Fibra curta · China",
-       "US$ 600/t",
-       "futuro dez US$ 605",
+       "US$ 609/t",
+       "FOEX · 01/12",
        1
       ],
       [
-       "Fibra longa · China",
-       "US$ 604/t",
-       "NBSK",
-       0
+       "Lista Suzano · China",
+       "US$ 640/t",
+       "estimativa Bradesco BBI",
+       1
       ],
       [
-       "Lista Europa · Suzano",
-       "US$ 1.410/t",
-       "+US$ 50 em nov",
+       "Reajuste Europa e Américas",
+       "+US$ 50/t",
+       "dezembro",
        1
       ]
      ],
      "pontos": [
-      "Fibra curta (BHKP) líquida na China em US$ 600/t, com o contrato futuro de dezembro a US$ 605.",
-      "A Suzano elevou a lista da fibra curta na Europa para US$ 1.410/t em novembro (+US$ 50); sem anúncio para a Ásia.",
+      "Em 01/12 a Suzano anunciou +US$ 20/t na China, +US$ 30/t nos demais mercados da Ásia e +US$ 50/t na Europa e nas Américas.",
+      "A diferença entre fibra curta e fibra longa caiu para cerca de US$ 17/t, a menor de 2026 (Safra, dezembro).",
+      "Referências de novembro: fibra longa (NBSK) na China a US$ 604/t e lista Suzano na Europa a US$ 1.410/t, antes do reajuste de dezembro.",
       "Preço de celulose não tem fonte oficial diária: dados de mercado."
      ],
      "fontes": [
+      [
+       "InfoMoney · reajuste Suzano",
+       "https://www.infomoney.com.br/mercados/suzano-anuncia-novos-reajustes-da-celulose-e-reforca-cenario-positivo-para-precos/"
+      ],
+      [
+       "Safra · fibra curta x longa",
+       "https://oespecialista.safra.com.br/analise/spread-fibra-curta-suzano/"
+      ],
       [
        "XP Investimentos · relatórios",
        "https://conteudos.xpi.com.br/acoes/relatorios/"
@@ -367,26 +393,26 @@
   "agro": {
    "nome": "Agro",
    "ic": "🌾",
-   "ref": "Conab · 2º levantamento (nov/26)",
+   "ref": "Conab · 3º levantamento (dez/26)",
    "abas": [
     "Safra",
     "Exportações"
    ],
    "linhas": [
     [
-     "Safra 2026/27: 366,1 Mt (+1,3% a/a)",
+     "Safra 2026/27: 365,3 Mt (+1,2% a/a)",
      0
     ],
     [
-     "Revisão de −0,3% (−1,01 Mt) frente ao 1º levantamento",
+     "Revisão de −0,2% frente ao 2º levantamento",
      0
     ],
     [
-     "Milho: área de 23,7 Mha (+4,9%)",
+     "Soja: 181,6 Mt; milho: 147,6 Mt",
      0
     ],
     [
-     "Exportações do agro em outubro: US$ 16,0 bi (+4,1%)",
+     "Exportações do agro em novembro: US$ 15,4 bi (+16,3%), recorde para o mês",
      1
     ]
    ],
@@ -396,20 +422,20 @@
      "kpis": [
       [
        "Produção de grãos",
-       "366,1 Mt",
-       "+1,3% a/a",
+       "365,3 Mt",
+       "+1,2% a/a",
        1
       ],
       [
-       "vs 1º levantamento",
-       "−1,01 Mt",
-       "−0,3%",
+       "vs 2º levantamento",
+       "−0,2%",
+       "segunda redução seguida",
        -1
       ],
       [
        "Área cultivada",
        "85,3 Mha",
-       "milho, soja, sorgo e algodão em alta",
+       "+1,9% a/a",
        1
       ]
      ],
@@ -431,29 +457,31 @@
          "366,1",
          "−0,3%",
          -1
+        ],
+        [
+         "3º lev (dez)",
+         365.3,
+         "365,3",
+         "−0,2%",
+         -1
         ]
        ]
       }
      ],
      "pontos": [
-      "Plantio da safra 2026/27 em 66,8% da área até a 1ª semana de novembro.",
-      "Milho: área projetada em 23,7 Mha, 4,9% acima de 2025/26.",
-      "Culturas de inverno: área −10,7%, de 3,35 Mha para cerca de 3 Mha.",
-      "Arroz: área −0,8% (1,5 Mha), com o irrigado −2,4%.",
-      "Exportação de milho prevista em cerca de 43 Mt em 2026/27."
+      "Produção 4,3 Mt acima da safra anterior.",
+      "Soja: 181,6 Mt, estimativa mantida, com área de 49,3 Mha (+1,4%).",
+      "Milho: 147,6 Mt somando as três safras.",
+      "Trigo 2026: cerca de 5 Mt (−36,7%)."
      ],
      "fontes": [
       [
-       "Conab · 2º levantamento",
-       "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/apresentacao-2o-lev-safra-graos-nov.pdf"
+       "Conab · 3º levantamento",
+       "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/apresentacao-3o-lev-safra-graos-dez-26.pdf"
       ],
       [
-       "Folha PE · Conab",
-       "https://www.folhape.com.br/economia/conab-reduz-estimativa-e-preve-safra-202627-de-36613-milhoes-de-t/524067/"
-      ],
-      [
-       "World Grain · Conab",
-       "https://www.world-grain.com/articles/23455-brazil-soybean-crop-begins-with-positive-outlook"
+       "Cultivar · Conab",
+       "https://revistacultivar.com.br/noticias/conab-estima-producao-de-365-3-milhoes-de-toneladas-de-graos-em-2026-27"
       ]
      ]
     },
@@ -461,60 +489,60 @@
      "t": "Exportações do agro",
      "kpis": [
       [
-       "Outubro/26",
-       "US$ 16,0 bi",
-       "+4,1% a/a",
+       "Novembro/26",
+       "US$ 15,4 bi",
+       "+16,3% a/a",
        1
       ],
       [
-       "Jan–out/26",
-       "US$ 149,4 bi",
-       "+5,2% a/a",
+       "Jan–nov/26",
+       "US$ 164,6 bi",
+       "+6% a/a",
        1
       ],
       [
-       "Celulose out",
-       "US$ 1,0 bi",
-       "+25,8%",
+       "Milho nov",
+       "US$ 1,6 bi",
+       "+53,3%",
        1
       ]
      ],
      "grafs": [
       {
        "tipo": "div",
-       "t": "Outubro/26 · variação a/a do valor",
+       "t": "Novembro/26 · variação a/a do valor",
        "it": [
         [
-         "Celulose",
-         25.8,
-         "+25,8%"
+         "Milho",
+         53.3,
+         "+53,3%"
         ],
         [
          "Total do agro",
-         4.1,
-         "+4,1%"
-        ],
-        [
-         "Milho",
-         -1.4,
-         "−1,4%"
+         16.3,
+         "+16,3%"
         ]
        ]
       }
      ],
      "pontos": [
-      "No ano o agro exportou US$ 7,4 bi a mais que em jan–out/25.",
-      "Para os Estados Unidos, exportações +35,7% em outubro (carne bovina, café verde e celulose).",
-      "Milho: US$ 1,3 bi em outubro, 3º produto da pauta."
+      "Maior valor já registrado para um mês de novembro.",
+      "Complexo soja liderou, com US$ 3,3 bi; carnes somaram US$ 3,0 bi.",
+      "A China comprou US$ 3,5 bi, 22,9% do total.",
+      "O agro respondeu por 44,1% das exportações do país no mês."
      ],
      "fontes": [
       [
-       "MAPA · balança do agro out/26",
-       "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-somam-us-16-bilhoes-em-outubro-e-crescem-4-1/notaimprensa10_20261.pdf"
+       "MAPA · balança do agro nov/26",
+       "https://www.gov.br/agricultura/pt-br/assuntos/relacoes-internacionais/Notaimprensa11_2026.pdf"
       ],
       [
-       "Agência Gov · out/26",
-       "https://agenciagov.ebc.com.br/noticias/202611/com-alta-de-4-1-exportacoes-do-agronegocio-alcancam-us-16-bilhoes-em-outubro"
+       "Agência Gov · nov/26",
+       "https://agenciagov.ebc.com.br/noticias/202612/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano"
+      ],
+      [
+       "Forbes Agro · milho",
+       "https://forbes.com.br/forbes-agro/2026/12/exportacoes-do-agro-brasileiro-batem-recorde-de-us-154-bilhoes-em-novembro/"
       ]
      ]
     }
@@ -523,48 +551,48 @@
   "alimentos": {
    "nome": "Alimentos",
    "ic": "🍞",
-   "ref": "IBGE · IPCA outubro/26",
+   "ref": "IBGE · IPCA novembro/26",
    "abas": [
     "Preços",
     "IPCA por grupo"
    ],
    "linhas": [
     [
-     "Alimentação e bebidas: +1,04% em outubro, maior impacto do IPCA",
+     "Alimentação e bebidas: +1,70% em novembro, maior impacto do IPCA",
      0
     ],
     [
-     "Alimentação no domicílio acelerou: +1,31% (set +0,96%)",
+     "Alimentação no domicílio acelerou: +2,01% (out +1,31%)",
      0
     ],
     [
-     "Tomate +19,57%, cebola +11,29%, arroz +4,81%, carnes +2,27%",
+     "Tomate +43,36%, cebola +18,40%, carnes +3,54%, arroz +0,83%",
      0
     ],
     [
-     "IPCA de outubro 0,14%; 12 meses 4,63%, acima do teto",
+     "IPCA de novembro 0,36%; 12 meses 4,82%, acima do teto",
      1
     ]
    ],
    "det": [
     {
-     "t": "Alimentos · outubro/26",
+     "t": "Alimentos · novembro/26",
      "kpis": [
       [
        "Alimentação e bebidas",
-       "+1,04%",
-       "set +0,83%",
+       "+1,70%",
+       "out +1,04%",
        -1
       ],
       [
        "No domicílio",
-       "+1,31%",
-       "set +0,96%",
+       "+2,01%",
+       "out +1,31%",
        -1
       ],
       [
        "Impacto no IPCA",
-       "0,22 p.p.",
+       "0,36 p.p.",
        "maior do mês",
        -1
       ]
@@ -572,33 +600,33 @@
      "grafs": [
       {
        "tipo": "hbar",
-       "t": "Maiores altas em outubro",
+       "t": "Altas em novembro",
        "it": [
         [
          "Tomate",
-         19.57,
-         "+19,57%",
+         43.36,
+         "+43,36%",
          "",
          -1
         ],
         [
          "Cebola",
-         11.29,
-         "+11,29%",
-         "",
-         -1
-        ],
-        [
-         "Arroz",
-         4.81,
-         "+4,81%",
+         18.4,
+         "+18,40%",
          "",
          -1
         ],
         [
          "Carnes",
-         2.27,
-         "+2,27%",
+         3.54,
+         "+3,54%",
+         "",
+         -1
+        ],
+        [
+         "Arroz",
+         0.83,
+         "+0,83%",
          "",
          -1
         ]
@@ -606,39 +634,39 @@
       }
      ],
      "pontos": [
-      "Alimentos foram a principal pressão do mês, enquanto energia, transportes e habitação aliviaram o índice.",
-      "Alimentação no domicílio acelerou pelo segundo mês: 0,96% em setembro e 1,31% em outubro.",
+      "O tomate foi o item que mais puxou a inflação do mês (0,16 p.p.) e acumula +172,04% em 2026.",
+      "Alimentação no domicílio acelerou pelo terceiro mês: 0,96% em setembro, 1,31% em outubro e 2,01% em novembro.",
       "Altas de alimentos encarecem a cesta e pressionam reajustes de custos operacionais."
      ],
      "fontes": [
       [
-       "Agência Gov · IPCA out/26",
-       "https://agenciagov.ebc.com.br/noticias/202611/inflacao-desacelera-e-fica-em-0-14-em-outubro"
+       "ICL/Agência Brasil · IPCA nov/26",
+       "https://iclnoticias.com.br/economia/inflacao-oficial-fica-em-0-36-em"
       ],
       [
-       "Metrópoles · grupos do IPCA",
-       "https://www.metropoles.com/brasil/ipca-inflacao-de-outubro-sobe-014-mas-desacelera"
+       "Jornal do Comércio · IPCA nov/26",
+       "https://www.jornaldocomercio.com/economia/2026/12/1273720-ipca-de-novembro-sobe-036-ante-alta-de-014-em-outubro-revela-ibge.html"
       ]
      ]
     },
     {
-     "t": "IPCA por grupo · outubro/26",
+     "t": "IPCA por grupo · novembro/26",
      "kpis": [
       [
-       "IPCA outubro",
-       "0,14%",
-       "set 0,82%",
+       "IPCA novembro",
+       "0,36%",
+       "out 0,14%",
        0
       ],
       [
        "No ano",
-       "4,10%",
-       "jan–out",
+       "4,47%",
+       "jan–nov",
        0
       ],
       [
        "12 meses",
-       "4,63%",
+       "4,82%",
        "acima do teto 4,5%",
        -1
       ]
@@ -646,68 +674,68 @@
      "grafs": [
       {
        "tipo": "div",
-       "t": "Variação por grupo em outubro (%)",
+       "t": "Variação por grupo em novembro (%)",
        "it": [
         [
          "Alimentação e bebidas",
-         1.04,
-         "+1,04%"
-        ],
-        [
-         "Comunicação",
-         0.71,
-         "+0,71%"
-        ],
-        [
-         "Artigos de residência",
-         0.44,
-         "+0,44%"
-        ],
-        [
-         "Vestuário",
-         0.38,
-         "+0,38%"
+         1.7,
+         "+1,70%"
         ],
         [
          "Despesas pessoais",
-         0.36,
-         "+0,36%"
+         0.63,
+         "+0,63%"
         ],
         [
-         "Saúde e cuidados",
-         0.09,
-         "+0,09%"
-        ],
-        [
-         "Educação",
-         0.07,
-         "+0,07%"
+         "Comunicação",
+         0.53,
+         "+0,53%"
         ],
         [
          "Habitação",
-         -0.51,
-         "−0,51%"
+         0.31,
+         "+0,31%"
+        ],
+        [
+         "Educação",
+         0,
+         "0,00%"
+        ],
+        [
+         "Vestuário",
+         -0.09,
+         "−0,09%"
+        ],
+        [
+         "Saúde e cuidados",
+         -0.31,
+         "−0,31%"
         ],
         [
          "Transportes",
-         -0.59,
-         "−0,59%"
+         -0.37,
+         "−0,37%"
+        ],
+        [
+         "Artigos de residência",
+         -0.61,
+         "−0,61%"
         ]
        ]
       }
      ],
      "pontos": [
-      "Transportes (−0,59%) e habitação (−0,51%) seguraram o índice, com energia elétrica e passagens aéreas em queda.",
-      "Gasolina caiu 0,56% no mês."
+      "Só alimentos responderam por 0,36 p.p., o equivalente a toda a inflação do mês.",
+      "Transportes (−0,37%) e artigos de residência (−0,61%) seguraram o índice."
      ],
      "fontes": [
       [
-       "Metrópoles · IPCA out/26",
-       "https://www.metropoles.com/brasil/ipca-inflacao-de-outubro-sobe-014-mas-desacelera"
+       "ICL/Agência Brasil · IPCA nov/26",
+       "https://iclnoticias.com.br/economia/inflacao-oficial-fica-em-0-36-em"
       ],
       [
-       "BP Money · IPCA out/26",
-       "https://bpmoney.com.br/?p=435965"
+       "Jornal do Comércio · IPCA nov/26",
+       "https://www.jornaldocomercio.com/economia/2026/12/1273720-ipca-de-novembro-sobe-036-ante-alta-de-014-em-outubro-revela-ibge.html"
       ]
      ]
     }
@@ -734,7 +762,7 @@
      0
     ],
     [
-     "Saúde e cuidados pessoais no IPCA de outubro: +0,09%",
+     "Saúde e cuidados pessoais no IPCA de novembro: −0,31%",
      0
     ]
    ],
@@ -755,8 +783,8 @@
        1
       ],
       [
-       "IPCA saúde out/26",
-       "+0,09%",
+       "IPCA saúde nov/26",
+       "−0,31%",
        "no mês",
        0
       ]
@@ -786,7 +814,7 @@
      "pontos": [
       "Sete em cada dez beneficiários estão em planos coletivos empresariais, o tipo de plano oferecido pelas empresas aos colaboradores.",
       "Odontológicos crescem bem acima dos médicos: +7,01% contra +0,83% em 12 meses.",
-      "No IPCA de outubro, saúde e cuidados pessoais subiram só 0,09%."
+      "No IPCA de novembro, saúde e cuidados pessoais caíram 0,31%."
      ],
      "fontes": [
       [
@@ -798,8 +826,8 @@
        "https://cqcs.com.br/noticia/sete-em-cada-10-planos-de-saude-sao-coletivos-empresariais/"
       ],
       [
-       "Metrópoles · IPCA out/26",
-       "https://www.metropoles.com/brasil/ipca-inflacao-de-outubro-sobe-014-mas-desacelera"
+       "ICL/Agência Brasil · IPCA nov/26",
+       "https://iclnoticias.com.br/economia/inflacao-oficial-fica-em-0-36-em"
       ]
      ]
     }
@@ -808,42 +836,42 @@
   "combustiveis": {
    "nome": "Combustíveis",
    "ic": "⛽",
-   "ref": "ANP · semana 01–07/11/26",
+   "ref": "ANP · semana 13/12–19/12",
    "abas": [
     "Diesel"
    ],
    "linhas": [
     [
-     "Diesel S10: R$ 7,30/L (−0,14% na semana)",
+     "Diesel S10: R$ 7,05/L (−0,84% na semana)",
      0
     ],
     [
-     "Em 12 meses: cerca de +21% (R$ 7,32 em 24/10, +20,99%)",
+     "Em 12 meses: +18,45% (semana até 05/12)",
      0
     ],
     [
-     "Diesel A na refinaria (realização): R$ 3,50/L (+2,37%)",
+     "Preço vem caindo desde o pico de R$ 7,38 em outubro",
      0
     ],
     [
-     "Terceira semana seguida de queda após o pico de R$ 7,38 em outubro",
+     "Diesel A na refinaria (realização): R$ 3,50/L (+2,37%), última referência 01/11",
      0
     ]
    ],
    "det": [
     {
-     "t": "Diesel · revenda e refinaria",
+     "t": "Diesel · revenda",
      "kpis": [
       [
        "Diesel S10 revenda",
-       "R$ 7,30/L",
-       "−0,14% semana",
+       "R$ 7,05/L",
+       "−0,84% semana",
        -1
       ],
       [
        "Variação em 12 meses",
-       "+20,99%",
-       "semana até 24/10",
+       "+18,45%",
+       "semana até 05/12",
        1
       ],
       [
@@ -858,27 +886,6 @@
        "tipo": "col",
        "t": "Diesel S10 · preço médio de revenda (R$/L, semana terminada em)",
        "it": [
-        [
-         "12/09",
-         6.24,
-         "6,24",
-         "",
-         0
-        ],
-        [
-         "19/09",
-         6.4,
-         "6,40",
-         "",
-         1
-        ],
-        [
-         "26/09",
-         6.49,
-         "6,49",
-         "",
-         1
-        ],
         [
          "17/10",
          7.34,
@@ -899,23 +906,66 @@
          "7,30",
          "",
          -1
+        ],
+        [
+         "14/11",
+         7.29,
+         "7,29",
+         "",
+         -1
+        ],
+        [
+         "28/11",
+         7.25,
+         "7,25",
+         "",
+         -1
+        ],
+        [
+         "05/12",
+         7.19,
+         "7,19",
+         "",
+         -1
+        ],
+        [
+         "12/12",
+         7.11,
+         "7,11",
+         "",
+         -1
+        ],
+        [
+         "19/12",
+         7.05,
+         "7,05",
+         "",
+         -1
         ]
        ]
       }
      ],
      "pontos": [
-      "O diesel subiu de R$ 6,24 em meados de setembro para R$ 7,34 em outubro e passou a recuar devagar.",
-      "Média da semana em 3.174 postos: mínimo de R$ 5,89 e máximo de R$ 9,19.",
+      "O diesel recuou de R$ 7,34 em meados de outubro para R$ 7,05 na semana até 19/12.",
+      "Média da semana em 2.950 postos: mínimo de R$ 5,79 e máximo de R$ 9,19.",
       "Para a frota, cada R$ 0,10/L pesa diretamente no custo por km rodado."
      ],
      "fontes": [
       [
-       "ANP · síntese semanal 45/2026",
-       "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/sintese-precos-45.pdf"
-      ],
-      [
        "ANP · preços",
        "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos"
+      ],
+      [
+       "O Povo · semana até 12/12",
+       "https://www.opovo.com.br/noticias/economia/2026/12/11/precos-de-gasolina-e-diesel-s-10-caem-na-2-semana-de-dezembro-diz-anp-glp-sobe.html"
+      ],
+      [
+       "Carnow · semanas até 05/12",
+       "https://www.carnow.com.br/2026/12/12/diesel-s10-cai-pela-quarta-semana-seguida-e-chega-a-r-719-por-litro-na-media-nacional/"
+      ],
+      [
+       "ANP · síntese semanal 45/2026",
+       "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/sintese-precos-45.pdf"
       ]
      ]
     }

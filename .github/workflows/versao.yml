@@ -36,7 +36,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for t in 1 2 3; do
             git pull --rebase -q origin main
-            N=$(grep -o 'const CACHE="farol-v[0-9]*"' sw.js | grep -o '[0-9]*$')
+            N=$(grep -o 'const CACHE="farol-v[0-9]*"' sw.js | grep -oE '[0-9]+')
             sed -i "s/const CACHE=\"farol-v$N\"/const CACHE=\"farol-v$((N+1))\"/" sw.js
             git add sw.js
             git commit -q -m "Versão do app: farol-v$((N+1)) (automático)"
