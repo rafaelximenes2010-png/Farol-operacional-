@@ -38,7 +38,7 @@ try { const g = await sgs(4, 2); const _d = g.length ? g[g.length - 1].d.split("
   if (Math.abs(p) >= 2) alerta("ouro-" + a.d, "info", `Ouro ${p > 0 ? "sobe" : "cai"} ${nf(Math.abs(p), 2)}%`, `Ouro na B3: R$ ${nf(a.v, 2)} por grama em ${a.d} (série oficial do Banco Central).`);
   log.push("ouro ok"); } } catch (e) { log.push("ouro erro"); }
 // IPCA: texto do detalhe sempre do mesmo mês do número
-try { const h = await sgs(433, 12), u = it("ipca"), a = h[h.length - 1], b = h[h.length - 2], [, mm, aa] = a.d.split("/").map(Number), a12 = (await sgs(13522, 1))[0].v;
+try { const h = (await get(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/12/${hoje.getUTCFullYear() - 2}&dataFinal=${dBR}`)).map(x => ({ d: x.data, v: parseFloat(String(x.valor).replace(",", ".")) })), u = it("ipca"), a = h[h.length - 1], b = h[h.length - 2], [, mm, aa] = a.d.split("/").map(Number), a12 = (await sgs(13522, 1))[0].v;
   const ano = (h.filter(x => x.d.endsWith("/" + aa)).reduce((p, x) => p * (1 + x.v / 100), 1) - 1) * 100;
   if (u.notaRef !== a.d) { if (u.notaRef) { u.nota = `${a.d.slice(3)}: ${nf(a.v, 2)}% (mês anterior ${nf(b.v, 2)}%). No ano: ${nf(ano, 2)}%. Em 12 meses: ${nf(a12, 2)}%${a12 > 4.5 ? ", acima do teto de 4,5% da meta" : ""}.`; u.link = "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"; } u.notaRef = a.d; }
   u.dir = a.v >= b.v ? 1 : -1; u.validade = new Date(Date.UTC(aa, mm + 1, 13)).toISOString().slice(0, 10); log.push(`ipca detalhe ok (ano ${nf(ano, 2)}%)`);
