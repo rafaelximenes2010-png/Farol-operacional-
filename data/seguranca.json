@@ -1,30 +1,11 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-24",
  "horas": [
   7,
   11,
   15
  ],
- "dicas": [
-  {
-   "dica": "Carga dentro do limite e lona conferida antes de sair.",
-   "titulo": "PRF alerta sobre restrições de tráfego para veículos de carga e superdimensionados durante as festividades de…",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdFF2alZ5VnItdGpTc2xuaTI0Z0hkYkdudVFsSlBycnNIMjMyTjNJRzJ2aG5FdHlMTW9nOGJjcndmbTJHRzFmU2FSR0hnall2WVE4Q3lZTW1wYVl0UWpueXhyNHRoQkRndXZjSGF4TzZoV19jaVZlQzAwOVhja3huMFBHT1pNSXM2TldYdGxGamxPNS1LcWY1N2otSEpIYXZXZ3N6bUptVE1lU0VUTmdYUUxjZC03OC1kN2hOVjVZc0pXa09KVEVLbEpkS0pVdkZpRFJZV3c2WVFqMkw0c3JSN25CTDhTbkNvNVlEOThsT3dnd0ZsN2lYU1V2VDZSREJoWjVvYlc5ejRZOGxXYnR4UEg5cll2RXV3WDVCUlRiYlJVLUtyRmcydmFzcFRmU0Jt?oc=5"
-  },
-  {
-   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "Um caminhão e uma motocicleta são recuperados pela PRF em Imperatriz (MA)",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYWlKWVdsTXNfRXBxdEtyUDY4dVZxVWtweWFxa0hPZzZzSVlEVl8tNFZSWVlqOGNaNU9HX2MwYjJFR21xNVJhUUN0QTk5cERNVWhGMVJrWlYtdHY1OU14blFrSzJ6X1NicnBabUFEb1hzQ2oyeElsd3R2dUYxNHhmVng3SHJNX3RnbGRRQ3pra2FHdGdCSjlQa1pkeS01VDZJVi15SHhpYVVhbFFvbllabWdkMVIwemFLbGJocFBqYXMwN3BDQXFZ?oc=5"
-  },
-  {
-   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "PRF prende motorista foragido da Justiça por violência doméstica",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObUc2NW9vd0h4dVFpNVVaeW5YUE8wYmUxSjRNajhXLTBTYlZjRnpMRDg4VGdEbGNuUlpXU1I2SUpEem9EQVRtTDBuLTdxN0NyMTRGXzVFV3FZM0ZkbXBYWjRWdFFxbTRWMUpYSUMzTmRmN2JTdE9UU1pwZ0g5eDctbV96YUp6SFduUTNCTDdLaU5oUFhTcGRsMk1JaWR5eDVXS0F5cXZuaVY5bkNnc0tOZy1PS3FvUWM5OFR5SDZEMA?oc=5"
-  }
- ],
+ "dicas": [],
  "fontes": [
   "Observatório Nacional de Segurança Viária",
   "Revista Proteção",
@@ -130,10 +111,10 @@
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
   "ANAMT: erro fetch failed",
-  "PRF: 25",
-  "Fundacentro: 21",
+  "PRF: erro 429",
+  "Fundacentro: 20",
   "Ministério do Trabalho: 25",
-  "Notícias: 2"
+  "Notícias: erro 429"
  ],
- "atualizado": "2026-12-23T16:52:08.511Z"
+ "atualizado": "2026-12-24T16:51:06.136Z"
 }
