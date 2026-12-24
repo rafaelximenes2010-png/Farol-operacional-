@@ -1,13 +1,13 @@
 {
  "atualizado": "24/12/2026",
  "rodizio": {
+  "0": "combustiveis",
   "1": "cimento",
   "2": "aco",
   "3": "celulose",
   "4": "agro",
   "5": "alimentos",
-  "6": "saude",
-  "0": "combustiveis"
+  "6": "saude"
  },
  "setores": {
   "aco": {
@@ -308,7 +308,7 @@
         ],
         [
          "Out",
-         2.0,
+         2,
          "2,0 Mt",
          "+7,5%",
          1
