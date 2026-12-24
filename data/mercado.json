@@ -95,7 +95,8 @@
    "nota": "Novembro: 0,36% (outubro 0,14%). No ano: 4,47%. Em 12 meses: 4,82%, acima do teto de 4,5% da meta. Alimentação e bebidas: +1,70%. Próxima divulgação (dezembro): 12/01/2027.",
    "link": "https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf",
    "of": 1,
-   "validade": "2027-01-13"
+   "validade": "2027-01-13",
+   "notaRef": "01/11/2026"
   },
   {
    "id": "pib",
@@ -246,7 +247,7 @@
    "validade": "2026-10-31"
   }
  ],
- "buscaAuto": "2026-12-24T12:38:29.415Z",
+ "buscaAuto": "2026-12-24T12:39:31.390Z",
  "snicDet": [
   {
    "aba": "Novembro",
