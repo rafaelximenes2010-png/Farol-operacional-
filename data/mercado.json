@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026",
+ "atualizado": "25/12/2026",
  "itens": [
   {
    "id": "usd",
@@ -28,15 +28,15 @@
   {
    "id": "ouro",
    "nome": "Ouro · onça troy",
-   "valor": "US$ 3.618,60",
-   "var": "+0,31% no dia",
+   "valor": "US$ 3.646,70",
+   "var": "+0,78% no dia",
    "dir": 1,
-   "ref": "23/12 · Comex (fev/27)",
+   "ref": "24/12 · Comex (fev/27)",
    "fonte": "Comex/Nymex, contrato fevereiro — a série oficial do ouro B3 no Banco Central é usada quando estiver atualizada",
-   "nota": "Fechamento de 23/12/2026 na Comex, em dólares por onça-troy. Quando o Banco Central atualiza a cotação do ouro na B3 (R$ por grama, série SGS 4), o app passa a mostrar a oficial.",
-   "link": "https://www.dgabc.com.br/Noticia/4376077/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar",
+   "nota": "Fechamento de 24/12/2026 na Comex, em dólares por onça-troy. Quando o Banco Central atualiza a cotação do ouro na B3 (R$ por grama, série SGS 4), o app passa a mostrar a oficial.",
+   "link": "https://timesbrasil.com.br/investimentos/ouro/ouro-sobe-e-amplia-ganhos-em-sessao-de-baixa-liquidez-antes-do-natal/",
    "of": 0,
-   "validade": "2026-12-29"
+   "validade": "2026-12-30"
   },
   {
    "id": "diesel",
@@ -155,20 +155,20 @@
    "id": "minerio",
    "ic": "⛏️",
    "nome": "Minério de ferro",
-   "valor": "US$ 85,20/t",
-   "var": "+0,61% (Cingapura)",
+   "valor": "US$ 85,50/t",
+   "var": "+0,11% (Cingapura)",
    "dir": 1,
-   "ref": "23/12 · contrato jan",
+   "ref": "24/12 · contrato jan · parcial do dia",
    "itens": [
-    "Cingapura (jan): US$ 85,20/t",
-    "Dalian: 621,5 iuanes/t (+0,40%)",
-    "Dalian tocou 614 iuanes na segunda (21/12), menor nível desde nov/2022",
-    "Pressão: oferta abundante e demanda fraca na China"
+    "Cingapura (jan): US$ 85,50/t, cotação parcial de 24/12 (sem negociação em 25/12, Natal)",
+    "Dalian: 620 iuanes/t (−0,40%), cotação parcial de 24/12",
+    "Dalian tocou 612 iuanes na quinta (24/12), menor nível desde 01/11/2022",
+    "Pressão: demanda fraca, estoques altos nos portos e mais oferta esperada na China"
    ],
-   "fonte": "Bolsas de Cingapura e Dalian (mercado) · exportações oficiais: Secex/MDIC",
-   "link": "https://brasilemfolhas.com.br/2026/12/minerio-de-ferro-reduz-ganhos-apos-atingir-minimas-de-quatro-anos/",
+   "fonte": "Bolsas de Cingapura e Dalian (mercado), via Business Recorder · exportações oficiais: Secex/MDIC",
+   "link": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china",
    "of": false,
-   "validade": "2026-12-29"
+   "validade": "2026-12-30"
   },
   {
    "id": "biodiesel",
