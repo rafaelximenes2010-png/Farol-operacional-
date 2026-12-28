@@ -7,8 +7,9 @@
 //
 // Uso:
 //   node scripts/entrada-bi.mjs chave                          (Actions, com FAROL_SENHA) imprime a chave pública
-//   node scripts/entrada-bi.mjs cifrar painel.json fechamento.json [farol.json]   (tarefa diária) grava data/entrada/<iso>.enc
+//   node scripts/entrada-bi.mjs cifrar painel.json fechamento.json [farol.json] [textos.json]   (tarefa diária) grava data/entrada/<iso>.enc
 //     farol.json (opcional): farol D-1 lançado à mão, [["CEARA/NORTE",78], ...]; substitui o % calculado dessas regionais
+//     textos.json (opcional): mensagens do dia {dds:{titulo,texto,autor}, editorial:{texto,autor}, frase:{texto,autor}}; vão para o app sem precisar do PDF da revista
 //   node scripts/entrada-bi.mjs cifrar-revista revista.pdf AAAA-MM-DD   revista do dia em PDF (publicada com publicar-revista.mjs)
 //   node scripts/entrada-bi.mjs abrir data/entrada/<iso>.enc pasta    (Actions, com FAROL_SENHA) grava dia.txt, reg.txt, proj.txt
 //   node scripts/entrada-bi.mjs textos painel.json fechamento.json pasta  (teste local, sem cifrar)
@@ -90,7 +91,7 @@ function textos(P, F) {
   return { dia, reg, proj, iso: `${ano}-${M}-${String(dd).padStart(2, "0")}` };
 }
 
-const [cmd, a, b, d] = process.argv.slice(2);
+const [cmd, a, b, d, e] = process.argv.slice(2);
 if (cmd === "chave") console.log(b64(cruaPub(privada(process.env.FAROL_SENHA))));
 else if (cmd === "cifrar" || cmd === "textos") {
   const P = lerJson(a), F = lerJson(b), t = textos(P, F);   // confere antes de gravar
@@ -98,7 +99,9 @@ else if (cmd === "cifrar" || cmd === "textos") {
   else { const dir = path.join(RAIZ, "data/entrada"); fs.mkdirSync(dir, { recursive: true }); const f = path.join(dir, t.iso + ".enc");
     const farol = d ? lerJson(d) : null;   // opcional: farol D-1 por regional lançado à mão [[regional, %], ...]
     if (farol && !(Array.isArray(farol) && farol.every(x => Array.isArray(x) && typeof x[0] === "string" && Number.isFinite(+x[1])))) throw new Error("farol.json precisa ser [[regional, %], ...]");
-    fs.writeFileSync(f, cifrar({ painel: P, fechamento: F, farol, lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f)); }
+    const msgs = e ? lerJson(e) : null;   // opcional: mensagens do dia
+    if (msgs) for (const k of Object.keys(msgs)) if (!["dds", "editorial", "frase"].includes(k) || !msgs[k] || !msgs[k].texto || (k === "dds" && !msgs[k].titulo)) throw new Error("textos.json: campo inválido ou vazio: " + k);
+    fs.writeFileSync(f, cifrar({ painel: P, fechamento: F, farol, textos: msgs, lidoEm: new Date().toISOString() })); console.log("GRAVADO", path.relative(RAIZ, f)); }
 }
 else if (cmd === "cifrar-revista") {
   // revista do dia (Morning Operational News) em PDF: data/entrada/<iso>.enc; o Actions publica com publicar-revista.mjs
@@ -113,6 +116,7 @@ else if (cmd === "abrir") {
   const t = textos(o.painel, o.fechamento);
   fs.mkdirSync(b, { recursive: true }); for (const k of ["dia", "reg", "proj"]) fs.writeFileSync(path.join(b, k + ".txt"), t[k]);
   if (o.farol && o.farol.length) fs.writeFileSync(path.join(b, "farol.json"), JSON.stringify(o.farol));
+  if (o.textos) fs.writeFileSync(path.join(b, "textos.json"), JSON.stringify(o.textos));   // lido por publicar-bi.mjs na mesma pasta de dia.txt
   console.log(t.iso);
 }
 else { console.error("Uso: chave | cifrar painel.json fechamento.json | abrir arquivo.enc pasta | textos painel.json fechamento.json pasta"); process.exit(1); }

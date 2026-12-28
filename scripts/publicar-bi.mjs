@@ -31,12 +31,16 @@ const url = `http://127.0.0.1:${srv.address().port}/index.html`;
 const dirEd = path.join(RAIZ, "data/edicoes");
 const edicoes = Object.fromEntries(fs.readdirSync(dirEd).filter(f => f.endsWith(".enc")).map(f => [f.slice(0, 10), fs.readFileSync(path.join(dirEd, f), "utf8")]));
 
+// mensagens do dia escritas à mão (textos.json na mesma pasta de dia.txt, gravado por entrada-bi.mjs abrir)
+const arqTx = path.join(path.dirname(path.resolve(dia)), "textos.json");
+const TEXTOS = dia.endsWith(".txt") && fs.existsSync(arqTx) ? JSON.parse(fs.readFileSync(arqTx, "utf8")) : null;
+
 const nav = await chromium.launch(); const pg = await nav.newPage();
 await pg.goto(url); await pg.waitForFunction(() => window.FarolPDF && FarolPDF.parseBI && typeof textoPDF === "function" && typeof mergeFarol === "function");
 const bytes = f => Array.from(fs.readFileSync(f));
 const entrada = f => f.endsWith(".txt") ? { texto: fs.readFileSync(f, "utf8") } : { bytes: bytes(f) };
 
-const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX, FAROLX }) => {
+const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX, FAROLX, TEXTOS }) => {
   const toU = arr => Uint8Array.from(arr);
   const txtDe = async (arr, nome) => (await textoPDF(new File([toU(arr)], nome, { type: "application/pdf" }))).join("\n");
   const txtDia = dia.texto != null ? dia.texto : await txtDe(dia.bytes, "dia.pdf"), txtReg = reg.texto != null ? reg.texto : await txtDe(reg.bytes, "regionais.pdf");
@@ -55,6 +59,7 @@ const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX
     R = FarolPDF.parse(pages); Dx.dds = R.dds || Dx.dds; Dx.editorial = R.editorial || Dx.editorial; Dx.frase = R.frase || Dx.frase; if (DDSX) Dx.dds = { titulo: "Pare, pense e aja", texto: DDSX, autor: "" }; if (Dx.frase && Dx.frase.autor) Dx.frase.autor = String(Dx.frase.autor).replace(/[.\s]+$/, "");
     if (R.d1 && R.d1.data === Dx.d1.data) { normRegs(Dx); normRegs(R); Dx.farol = R.farol.map(f => [f[0], f[1]]); } }
   if (FAROLX) { mergeFarol(Dx, { farol: JSON.parse(FAROLX) }); Dx.meta = Object.assign(Dx.meta || {}, { farolTipo: "dia" }); }  // farol D-1 lançado à mão
+  if (TEXTOS) for (const k of ["dds", "editorial", "frase"]) if (TEXTOS[k]) Dx[k] = Object.assign({ autor: "" }, TEXTOS[k], { manual: true });  // manual: o app não troca pelo banco
   Dx.meta = Object.assign(Dx.meta || {}, { modo: "pdf" });
   const resumo = { chaves: Dx.reg && Dx.reg[0] ? Object.keys(Dx.reg[0]) : null, amostra: Dx.reg && Dx.reg[0], prevFarol: prev && prev.farol ? prev.farol.map(f => f[0]) : null, prevRegNomes: prev && prev.reg ? prev.reg.map(r => r[0]) : null, data: Dx.d1.data, fat: Dx.d1.fat, meta: Dx.d1.meta, acum: Dx.mes && Dx.mes.acum, regionais: (Dx.reg || []).map(r => [r[0], r[1], r[3]]), dds: Dx.dds, frase: Dx.frase, farol: Dx.farol, revista: !!R };
   if (seco) return { resumo };
@@ -63,7 +68,7 @@ const res = await pg.evaluate(async ({ dia, reg, rev, senha, seco, edicoes, DDSX
   const volta = await decifrar(ed, senha); if (volta.d1.data !== Dx.d1.data) throw new Error("Falha na conferência da criptografia.");
   const rv = rev ? await cifrarBytes(toU(rev.bytes), senha) : null;
   return { resumo, iso: isoOf(Dx.d1.data), ed, rv };
-}, { dia: entrada(dia), reg: entrada(reg), rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes, DDSX: process.env.DDSX || "", FAROLX: process.env.FAROLX || "" });
+}, { dia: entrada(dia), reg: entrada(reg), rev: rev ? { bytes: bytes(rev) } : null, senha, seco, edicoes, DDSX: process.env.DDSX || "", FAROLX: process.env.FAROLX || "", TEXTOS });
 await nav.close(); srv.close();
 
 console.log(JSON.stringify(res.resumo, null, 1));
