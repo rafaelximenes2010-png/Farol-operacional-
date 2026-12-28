@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "itens": [
   {
    "id": "usd",
@@ -158,14 +158,14 @@
    "valor": "US$ 85,50/t",
    "var": "+0,11% (Cingapura)",
    "dir": 1,
-   "ref": "24/12 · contrato jan · parcial do dia",
+   "ref": "Cingapura 24/12 (jan, parcial) · Dalian 25/12",
    "itens": [
     "Cingapura (jan): US$ 85,50/t, cotação parcial de 24/12 (sem negociação em 25/12, Natal)",
-    "Dalian: 620 iuanes/t (−0,40%), cotação parcial de 24/12",
+    "Dalian: 625,5 iuanes/t (+0,48%), fechamento da sessão diurna de 25/12; +0,2% na semana, primeira alta semanal em três",
     "Dalian tocou 612 iuanes na quinta (24/12), menor nível desde 01/11/2022",
     "Pressão: demanda fraca, estoques altos nos portos e mais oferta esperada na China"
    ],
-   "fonte": "Bolsas de Cingapura e Dalian (mercado), via Business Recorder · exportações oficiais: Secex/MDIC",
+   "fonte": "Bolsas de Cingapura e Dalian (mercado), via Business Recorder/Reuters (24/12 e 27/12) · exportações oficiais: Secex/MDIC",
    "link": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china",
    "of": false,
    "validade": "2026-12-30"
