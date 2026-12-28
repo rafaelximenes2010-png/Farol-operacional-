@@ -69,7 +69,10 @@ jobs:
           git rm -q data/entrada/*.enc
           BR=$(date -d "$ISO" +%d/%m/%Y)
           ATE=$(TZ=America/Sao_Paulo date -d "tomorrow 23:59" +%Y-%m-%dT%H:%M:00-03:00)
-          printf '{\n "id": "%s",\n "titulo": "Flash Atualizado!",\n "texto": "Os números de %s já estão no Farol. Abra o app para ver o resultado do dia.",\n "ate": "%s"\n}\n' "edicao-$ISO" "$BR" "$ATE" > data/aviso.json
+          # correção da mesma edição: atualiza os dados sem repetir a notificação
+          if git cat-file -e "HEAD:data/edicoes/$ISO.enc" 2>/dev/null; then echo "Edição $BR já publicada: sem novo aviso."; else
+            printf '{\n "id": "%s",\n "titulo": "Flash Atualizado!",\n "texto": "Os números de %s já estão no Farol. Abra o app para ver o resultado do dia.",\n "ate": "%s"\n}\n' "edicao-$ISO" "$BR" "$ATE" > data/aviso.json
+          fi
           git add data/edicoes data/revistas data/ultimo.enc data/projreg.enc data/aviso.json
           git commit -q -m "Edição de $BR publicada automaticamente (Power BI)"
           for t in 1 2 3; do
