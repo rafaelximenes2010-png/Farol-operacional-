@@ -836,13 +836,13 @@
   "combustiveis": {
    "nome": "Combustíveis",
    "ic": "⛽",
-   "ref": "ANP · semana 13/12–19/12",
+   "ref": "ANP · semana 20/12–26/12",
    "abas": [
     "Diesel"
    ],
    "linhas": [
     [
-     "Diesel S10: R$ 7,05/L (−0,84% na semana)",
+     "Diesel S10: R$ 6,98/L (−0,99% na semana)",
      0
     ],
     [
@@ -864,8 +864,8 @@
      "kpis": [
       [
        "Diesel S10 revenda",
-       "R$ 7,05/L",
-       "−0,84% semana",
+       "R$ 6,98/L",
+       "−0,99% semana",
        -1
       ],
       [
@@ -886,13 +886,6 @@
        "tipo": "col",
        "t": "Diesel S10 · preço médio de revenda (R$/L, semana terminada em)",
        "it": [
-        [
-         "17/10",
-         7.34,
-         "7,34",
-         "",
-         1
-        ],
         [
          "24/10",
          7.32,
@@ -941,13 +934,19 @@
          "7,05",
          "",
          -1
+        ],
+        [
+         "26/12",
+         6.98,
+         "6,98",
+         "",
+         -1
         ]
        ]
       }
      ],
      "pontos": [
-      "O diesel recuou de R$ 7,34 em meados de outubro para R$ 7,05 na semana até 19/12.",
-      "Média da semana em 2.950 postos: mínimo de R$ 5,79 e máximo de R$ 9,19.",
+      "Média nacional de R$ 6,98 na semana até 26/12, contra R$ 7,05 na anterior.",
       "Para a frota, cada R$ 0,10/L pesa diretamente no custo por km rodado."
      ],
      "fontes": [

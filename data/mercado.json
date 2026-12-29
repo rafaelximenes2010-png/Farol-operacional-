@@ -4,10 +4,10 @@
   {
    "id": "usd",
    "nome": "Dólar · PTAX venda",
-   "valor": "R$ 5,6691",
-   "var": "−0,15%",
-   "dir": -1,
-   "ref": "28/12 · Banco Central",
+   "valor": "R$ 5,6797",
+   "var": "+0,19%",
+   "dir": 1,
+   "ref": "29/12 · Banco Central",
    "fonte": "Banco Central do Brasil (PTAX)",
    "nota": "Taxa oficial de câmbio calculada pelo Banco Central a partir das cotações do mercado à vista. O app busca a PTAX mais recente direto do Banco Central sempre que abre.",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
@@ -41,16 +41,16 @@
   {
    "id": "diesel",
    "nome": "Diesel S10 · média Brasil",
-   "valor": "R$ 7,05/L",
-   "var": "−0,84% na semana",
+   "valor": "R$ 6,98/L",
+   "var": "−0,99% na semana",
    "dir": -1,
-   "ref": "semana 13/12–19/12",
+   "ref": "semana 20/12–26/12",
    "fonte": "ANP · Levantamento de Preços (oficial)",
-   "nota": "Média nacional de revenda da ANP: R$ 7,05 por litro (semana anterior R$ 7,11). 2.950 postos. Mínimo R$ 5,79 e máximo R$ 9,19.",
+   "nota": "Média nacional de revenda da ANP: R$ 6,98 por litro (semana anterior R$ 7,05). 2.876 postos. Mínimo R$ 5,69 e máximo R$ 9,19.",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos",
    "of": 1,
-   "semFim": "2026-12-19",
-   "validade": "2026-12-30"
+   "semFim": "2026-12-26",
+   "validade": "2027-01-06"
   },
   {
    "id": "cimento",
@@ -247,7 +247,7 @@
    "validade": "2026-10-31"
   }
  ],
- "buscaAuto": "2026-12-29T12:04:24.500Z",
+ "buscaAuto": "2026-12-29T17:57:25.153Z",
  "snicDet": [
   {
    "aba": "Novembro",
