@@ -1,18 +1,11 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-30",
  "horas": [
   7,
   11,
   15
  ],
- "dicas": [
-  {
-   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
-   "titulo": "PRF recupera caminhonete furtada e prende o motorista durante fiscalização na BR-251, em Salinas (MG)",
-   "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNzE4b3ZYOFdHUWtxR19pNERGOXFGREpEa3FTT3p3eFdueGxhWGZreDhOczFuTzNyaVY1d3EtVXNMUy0wdlh5WTlWR1NYTlJYbld3MldBZFQtQUJ3dy11RHZDa1JLNnFaQ3B0MjU3TktnTjJCemliNGtVZFVFVDR1bjZaaGxZc1Q0R0o1bVJHQVlzVnc1SlR0Z0trdGEtRGxKT2YwUFlpRld3RWJmdC05RUJyX0NtSko4emJxV2NTWFVndWNVX2xaem5IamFwMkF5bzZMb0NVZjNhMWM1RE9mbVpsUWZuMF9fOFRyb21kLWZTbHN1WVMteDAtSkJuaFU5WDJF?oc=5"
-  }
- ],
+ "dicas": [],
  "fontes": [
   "Observatório Nacional de Segurança Viária",
   "Revista Proteção",
@@ -117,11 +110,11 @@
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: 10",
+  "ANAMT: erro fetch failed",
   "PRF: 25",
-  "Fundacentro: 20",
+  "Fundacentro: 17",
   "Ministério do Trabalho: 25",
-  "Notícias: 2"
+  "Notícias: 3"
  ],
- "atualizado": "2026-12-29T17:32:33.766Z"
+ "atualizado": "2026-12-30T17:17:21.322Z"
 }
