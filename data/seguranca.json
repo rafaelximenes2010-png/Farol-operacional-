@@ -1,11 +1,30 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "horas": [
   7,
   11,
   15
  ],
- "dicas": [],
+ "dicas": [
+  {
+   "dica": "Carga dentro do limite e lona conferida antes de sair.",
+   "titulo": "Polícia Militar Rodoviária intensifica fiscalização de veículos de carga na BR-265",
+   "fonte": "RCWTV",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEdrVVpuQ1ZaRWlyclBjM1V0N25yanRaSGhFbmRPWDRiS1pIZko3RXUxTG1mc3YwelpYMnl1UVhXczFMVTRPcHpENjFZQWZjaDNRMzB3eDY3VWp0WjdDa2pwMmNrWTJGbnd5bXdKUlFhSm5zZzU1MTlPckJteEFsTnZyandFLU41b21OQ3lURm9pVlpkaU9ydnpXLVFBSlh2UjNUd2JFNTdBYklrSHNCalRBUFFhQQ?oc=5"
+  },
+  {
+   "dica": "Distância segura do veículo da frente: no mínimo 3 segundos.",
+   "titulo": "Rodovias federais do RS terão restrições para veículos de carga durante as festas de fim de ano",
+   "fonte": "Leouve",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEttOC0wYUItR2VjZ0U5WGNkZE5FVDZ3dS1jbjZMZFRmTU0zaEpXNUVNVE44d0twa1YyUlk2Rnozajk5ZWdvdVlJTlNDcWpsNFNNZHZXSFcwbm10aXhFazFCenZSTElhTDFaQWhGSEJmdzFBd01YVzJ3T1BsUXllV3B3ZXR5UFU5TldmMy1fUF9ScVdlczRQeUdZQkdwM1l0SjNyS3FsYTY1b0JtMWkwY2FEbTFzbnd4NmlYMmZHdWZzaGZ2eDJn?oc=5"
+  },
+  {
+   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
+   "titulo": "OPERAÇÃO RODOVIDA: PRF prende motorista bêbado e com a carteira cassada que deixou três vítimas em estado…",
+   "fonte": "PRF",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOeHJhTlJtUEZwekdjODNReUQtZUxldDF5U3BhTGEzdmZqd3RjeVViZEIxdnhjc21kTTBybUZMM2VDOFhuLWJBMWpOZW5aQU9QNHpjb1R0anc4VzRJSVViRTdnWWdDaEZTQWlleEJmNmQ1MkNnNlFTRkJncWNzZ2g4WlhBNnk4azgxeHpwUkZfQ01QY1hYTFVYaFBKWWVJVk8ybEFndENoNjBiczFndFF2MFB0UUliU1Q4N25TNWpOX2dHOC1TbndCV2w3bzZjYTVhc1hEQlNyakxpUVRvUnJNaGxYVkFjaW5hSlh1S2pwVV8wUHJ2ZFExQWpTRmpEdWNmMUlaMG5aTmZnc05jVEh2aC1GYWVjZG5WSTFpV0ZLMzZMRnNCVVF6NGJBWQ?oc=5"
+  }
+ ],
  "fontes": [
   "Observatório Nacional de Segurança Viária",
   "Revista Proteção",
@@ -16,9 +35,6 @@
   "Notícias"
  ],
  "usados": [
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzdfRVdvaFpHTjR1RW11d2pRcVc1bVBtWnhabnMtMEV1bEQybUNBd2hZVTdHWU9vd1Nfd3ZpT2h5Z25abWExZ0o0SFNtRThMWHd1V3dNY28zdWlJSkRzMnRBRFNhUnNvVGZCdE55VURiTG10bThTUlVaVkFEUk1VWXZJdGlJX3prS3U2cjd4SGVDaXdqZzFrckVqamxPbm1CcTlYc3BSOGt4MXh0ektPR2ZwOTAzdFUtb2xVM29fOEowOVVO?oc=5",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJjU1poem42VVU4cEJNZ1F4ZXZvVDNpeUs0MmZ5QzVBX1pzOHNwUDQxNkx0UzRmVlRXdndEMGQ4QktiZ0lneVQzTi12NlNick5MS1ZTaTJYRnZCTG9pOU1pY2huQXZicHlhVm1KNGVFODBaVVQ5dGJlOFh0QTVZS2dsSlVEMW9PNUoteHZWQ2lEbko1T19EM2VyVG55YlNwZFhzZVg2elIwM0xld3pVLWRBS2lSWDE2UWI4aHVGN0lDSVZFQmVnMGxqOGQ5QQ?oc=5",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPLW9RSm5GMmM5SkdXV1JzTnNmZzdRcjc1SnVtSUFuM0RxSzdETmhoazFLNmVpVGx4ZUxhZHFpTUZBS0ZJdHlVSFpELWRoVXYteWxqOTNjS25HbGRmRHZwa2tYb0daS0tUb3BqbFhTWV9CNE5BMFBDOWVGYUp4aGdmNXZaaTBXNlNtZGtVM0NybGtuLUh2bWd1eTFmcFlYQQ?oc=5",
   "https://www.onsv.org.br/comunicacao/materias/webinar-debate-os-impactos-do-excesso-de-peso-no-transporte-de-cargas-a-partir-da-serie-documental-excessos",
   "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkN6Z1RFcGd6YzZvY1pSSXdGTG1td1hNNExKb3g2bHJ5Y3ZFWHI4aUMwT1QyZklGNGJvUS1NeUFKYkNEd2ZjdXJfdzNSR1pUcEFZMnNQMTNYbjJQM2tHQjJNck80RU00M09nZzNlTFN4ZkFibGpORjVyaDl5WlJkWVVvSEZuRFZ3WV9YT2tXSXhFTS1KZm40ZnEwZmEzR2t5OUUyRGpENTFXN1NadnJVbVN2M3pla1RlVHBUM0R0Um5UbEpmdXR6alo5V1pVMVRHZmt6ZUxWYzlXV3ROdFRTTGotbDhua3hJS2FmRWVmZjctbEV4WXNIQU8yNFY2bWpuc3paVmVB?oc=5",
   "https://protecao.com.br/multimidia/protecao-tendencias-seguranca-e-meio-ambiente-na-concepcao-de-projetos-2/",
@@ -105,16 +121,19 @@
   "https://www.onsv.org.br/comunicacao/materias/observador-certificado-discorre-o-aumento-de-sinistros-em-rodovias-e-estradas-no-interior-de-sao-paulo",
   "https://www.onsv.org.br/blog-do-observatorio/como-planejar-viagens-seguras-nas-festas-de-fim-de-ano",
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWU1WWNiaTRBRERxZkJaR3B2azNJd1QzTDZEM3RmRFg3QzFDYmJteVJESzg3UTdCaGt6UmlYU0YtSy1CTnRrRko0Y25oT1djUjdqMF9qek1yeEY1M0hzblFSMzJVeDgyLWtZZTM3blBvOXNQY1dVakZDRUw2YWFTVGdhOTdyMGh0WGxlM3VoR2JzZHhDZ2VobGZaUGh3RlVFNGJrY2x2SHhxYVpZSmJmcEZWT1ZTWE1sOWQxM2xsd3NTeDg0MHZ5WE14MV9UNFFi?oc=5",
-  "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNzE4b3ZYOFdHUWtxR19pNERGOXFGREpEa3FTT3p3eFdueGxhWGZreDhOczFuTzNyaVY1d3EtVXNMUy0wdlh5WTlWR1NYTlJYbld3MldBZFQtQUJ3dy11RHZDa1JLNnFaQ3B0MjU3TktnTjJCemliNGtVZFVFVDR1bjZaaGxZc1Q0R0o1bVJHQVlzVnc1SlR0Z0trdGEtRGxKT2YwUFlpRld3RWJmdC05RUJyX0NtSko4emJxV2NTWFVndWNVX2xaem5IamFwMkF5bzZMb0NVZjNhMWM1RE9mbVpsUWZuMF9fOFRyb21kLWZTbHN1WVMteDAtSkJuaFU5WDJF?oc=5"
+  "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNzE4b3ZYOFdHUWtxR19pNERGOXFGREpEa3FTT3p3eFdueGxhWGZreDhOczFuTzNyaVY1d3EtVXNMUy0wdlh5WTlWR1NYTlJYbld3MldBZFQtQUJ3dy11RHZDa1JLNnFaQ3B0MjU3TktnTjJCemliNGtVZFVFVDR1bjZaaGxZc1Q0R0o1bVJHQVlzVnc1SlR0Z0trdGEtRGxKT2YwUFlpRld3RWJmdC05RUJyX0NtSko4emJxV2NTWFVndWNVX2xaem5IamFwMkF5bzZMb0NVZjNhMWM1RE9mbVpsUWZuMF9fOFRyb21kLWZTbHN1WVMteDAtSkJuaFU5WDJF?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEdrVVpuQ1ZaRWlyclBjM1V0N25yanRaSGhFbmRPWDRiS1pIZko3RXUxTG1mc3YwelpYMnl1UVhXczFMVTRPcHpENjFZQWZjaDNRMzB3eDY3VWp0WjdDa2pwMmNrWTJGbnd5bXdKUlFhSm5zZzU1MTlPckJteEFsTnZyandFLU41b21OQ3lURm9pVlpkaU9ydnpXLVFBSlh2UjNUd2JFNTdBYklrSHNCalRBUFFhQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEttOC0wYUItR2VjZ0U5WGNkZE5FVDZ3dS1jbjZMZFRmTU0zaEpXNUVNVE44d0twa1YyUlk2Rnozajk5ZWdvdVlJTlNDcWpsNFNNZHZXSFcwbm10aXhFazFCenZSTElhTDFaQWhGSEJmdzFBd01YVzJ3T1BsUXllV3B3ZXR5UFU5TldmMy1fUF9ScVdlczRQeUdZQkdwM1l0SjNyS3FsYTY1b0JtMWkwY2FEbTFzbnd4NmlYMmZHdWZzaGZ2eDJn?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOeHJhTlJtUEZwekdjODNReUQtZUxldDF5U3BhTGEzdmZqd3RjeVViZEIxdnhjc21kTTBybUZMM2VDOFhuLWJBMWpOZW5aQU9QNHpjb1R0anc4VzRJSVViRTdnWWdDaEZTQWlleEJmNmQ1MkNnNlFTRkJncWNzZ2g4WlhBNnk4azgxeHpwUkZfQ01QY1hYTFVYaFBKWWVJVk8ybEFndENoNjBiczFndFF2MFB0UUliU1Q4N25TNWpOX2dHOC1TbndCV2w3bzZjYTVhc1hEQlNyakxpUVRvUnJNaGxYVkFjaW5hSlh1S2pwVV8wUHJ2ZFExQWpTRmpEdWNmMUlaMG5aTmZnc05jVEh2aC1GYWVjZG5WSTFpV0ZLMzZMRnNCVVF6NGJBWQ?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
   "Revista Proteção: 10",
-  "ANAMT: erro fetch failed",
+  "ANAMT: 10",
   "PRF: 25",
-  "Fundacentro: 17",
+  "Fundacentro: 18",
   "Ministério do Trabalho: 25",
-  "Notícias: 3"
+  "Notícias: 4"
  ],
- "atualizado": "2026-12-30T17:17:21.322Z"
+ "atualizado": "2026-12-31T17:30:22.202Z"
 }
