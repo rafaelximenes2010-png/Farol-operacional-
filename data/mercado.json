@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12/2026",
+ "atualizado": "01/01/2027",
  "itens": [
   {
    "id": "usd",
@@ -28,15 +28,15 @@
   {
    "id": "ouro",
    "nome": "Ouro · onça troy",
-   "valor": "US$ 3.533,60",
-   "var": "−0,86% no dia",
-   "dir": -1,
-   "ref": "30/12 · Comex (mar/27)",
-   "fonte": "Comex/Nymex, contrato março — a série oficial do ouro B3 no Banco Central é usada quando estiver atualizada",
-   "nota": "Fechamento de 30/12/2026 na Comex, em dólares por onça-troy, no contrato de março (o dado anterior era do contrato de fevereiro). Foi a última sessão de 2026: queda de 18% no ano. Quando o Banco Central atualiza a cotação do ouro na B3 (R$ por grama, série SGS 4), o app passa a mostrar a oficial.",
-   "link": "https://bpmoney.com.br/mercado/commodities/ouro-cai-086-fecha-2026-perda-18-dolar-forte-treasuries/",
+   "valor": "US$ 3.596,70",
+   "var": "+1,78% no dia",
+   "dir": 1,
+   "ref": "31/12 · Comex (fev/27)",
+   "fonte": "Comex/Nymex, contrato fevereiro — a série oficial do ouro B3 no Banco Central é usada quando estiver atualizada",
+   "nota": "Fechamento de 31/12/2026 na Comex, em dólares por onça-troy, no contrato de fevereiro. Foi a última sessão de 2026: queda de 17,14% no ano, o pior resultado anual desde 2013. Quando o Banco Central atualiza a cotação do ouro na B3 (R$ por grama, série SGS 4), o app passa a mostrar a oficial.",
+   "link": "https://vitorianews.com.br/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013",
    "of": 0,
-   "validade": "2027-01-05"
+   "validade": "2027-01-06"
   },
   {
    "id": "diesel",
@@ -158,14 +158,14 @@
    "valor": "US$ 85,50/t",
    "var": "+0,11% (Cingapura)",
    "dir": 1,
-   "ref": "Cingapura 24/12 (jan, parcial) · Dalian 25/12",
+   "ref": "Cingapura 24/12 (jan, parcial) · Dalian 31/12",
    "itens": [
     "Cingapura (jan): US$ 85,50/t, cotação parcial de 24/12 (sem negociação em 25/12, Natal)",
-    "Dalian: 625,5 iuanes/t (+0,48%), fechamento da sessão diurna de 25/12; +0,2% na semana, primeira alta semanal em três",
-    "Dalian tocou 612 iuanes na quinta (24/12), menor nível desde 01/11/2022",
+    "Dalian (mai): 606,5 iuanes/t (−0,08%), fechamento de 31/12",
+    "Dalian tocou 600,5 iuanes em 31/12, menor nível desde 01/11/2022",
     "Pressão: demanda fraca, estoques altos nos portos e mais oferta esperada na China"
    ],
-   "fonte": "Bolsas de Cingapura e Dalian (mercado), via Business Recorder/Reuters (24/12 e 27/12) · exportações oficiais: Secex/MDIC",
+   "fonte": "Bolsas de Cingapura e Dalian (mercado), via Business Recorder/Reuters (Cingapura, 24/12), O Povo/Agência Estado e Portal Canaã (Dalian, 31/12) · exportações oficiais: Secex/MDIC",
    "link": "https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china",
    "of": false,
    "validade": "2026-12-30"
