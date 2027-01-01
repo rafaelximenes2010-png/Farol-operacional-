@@ -71,8 +71,10 @@ function conferir(P, F) {
 // ---------- textos no mesmo formato que o leitor de PDF do app (parser.js) entende
 function textos(P, F) {
   const c = conferir(P, F); if (c.erros.length) throw new Error(c.erros.join("\n"));
-  const ult = c.dias[c.dias.length - 1][0], [dd, mm] = ult.split("/").map(Number), ano = +c.atualizado.slice(6);
-  const gerado = `${c.atualizado}, 05:00`;
+  const ult = c.dias[c.dias.length - 1][0], [dd, mm] = ult.split("/").map(Number), anoAt = +c.atualizado.slice(6);
+  // virada do ano: relatório atualizado em janeiro com D-1 em dezembro pertence ao ano anterior (o app tira o ano da data "gerado em")
+  const virada = mm > +c.atualizado.slice(3, 5), ano = virada ? anoAt - 1 : anoAt;
+  const gerado = virada ? `${String(dd).padStart(2, "0")}/${String(mm).padStart(2, "0")}/${ano}, 23:59` : `${c.atualizado}, 05:00`;
   const rs = P.cards.filter(t => /^R\$/.test(t)), pc = P.cards.filter(t => /^\d+%$/.test(t)), base = P.cards.find(t => /^\d{1,3}(\.\d{3}){2,}$/.test(t));
   if (rs.length < 3 || pc.length < 2 || !base) throw new Error("Painel: cartões do topo incompletos: " + JSON.stringify(P.cards));
   const dia = [`indicadores_flash · Painel de Resultados · gerado em ${gerado}`,
