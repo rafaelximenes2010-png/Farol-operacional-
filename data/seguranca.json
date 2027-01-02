@@ -1,5 +1,5 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "horas": [
   7,
   11,
@@ -8,15 +8,9 @@
  "dicas": [
   {
    "dica": "Álcool e direção: tolerância zero. Nem um gole antes de dirigir.",
-   "titulo": "PRF flagra motorista com sinais de embriaguez na BR-230, em Campina Grande",
+   "titulo": "PRF prende motorista de caminhão por embriaguez ao volante após acompanhamento tático na Grande Natal",
    "fonte": "PRF",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaHhLQXdmWDIyLWJPVEtZb0FGLXZ0NlR6R2NpaUFoOFZiSy00d1M5NTBac0Y3UkpvbklFWFZkQmxXamduTmNVTzNzSFRUM0lOdUgyMXY2NF9XVlBWajA1QVFoQ1gyLU0xX1BpdDBJZngxU0Q1eHpYV1FmVE9FcEtwUVJrT25OZzRlbjY4WXFvQ3ZYOEhUQ2g4ckFpUTN3WFZHeEVtbUs2T1o4MWZ1SGFha2ZjUzBheTJpRVpPdzBVOEhybzBLVlNMTGVpZ1RRMDBnY0VXU0xuUE1HRk0?oc=5"
-  },
-  {
-   "dica": "Viu uma condição insegura? Pare, avise o líder e só siga quando resolver.",
-   "titulo": "Coluna – Controvérsias em SST: Os ausentes não respondem",
-   "fonte": "Revista Proteção",
-   "url": "https://protecao.com.br/destaques-da-revista-protecao/coluna-controversias-em-sst-os-ausentes-nao-respondem/"
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPallWZjRwRm1OdkJYR0xrdWFMbF9kRE1OZkYzd1FLbXJ1eDRMd0RYUERqRGY0OHUwWk5ma1JBMXBNZWoybFVENWxBNWZLV1EtUjJtS29GMEEwWFlLdG9pWXlELXBSdXRsODh3ZzBNQTNuQ1FVSkNFNjZ1RC1acDV1UDlLZjRrVnRLZGxEN0hpLV9FWmUycHY3c0lmSEdIOFBhR3p2NVFjeFo5RmRDQ2dXaVdjdUFQY0E1LWl1WUM0cU5vVmlVZ1lHUUtvNURVUmExSG81WXBUelNhdnBlT2tIdTA5R0Jnd3hqQUJFUFBxNWl3Skw3c003YTN1TG4tdE9FVEZLUnJUeHRLM19lMWM4Zw?oc=5"
   }
  ],
  "fontes": [
@@ -29,7 +23,6 @@
   "Notícias"
  ],
  "usados": [
-  "https://protecao.com.br/multimidia/protecao-tendencias-seguranca-e-meio-ambiente-na-concepcao-de-projetos-2/",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWHEzLTd0T1VTX2tnTVRSUlJ2YTZIOThpanFKUm92TkRSaFBBbVZhcWl1ZFhMSUVDNmphT3NGX2s3TGFVVS1EbmIwZ0RzTVg3Nkg1dldZTGNuQlp6V3EzWUEzWFZtTGIwSzJac0FmdkdwcFFNTGJnNV9VZm1DYjZseTd5RTNtZWxYX01yUUl0NGs3RXdYXzdubkZhb1JBdGFZUHFxM256YUtFTkdsT1JBYjZsVUc1bGoyaURpVTl5TDYxT21KOWdFcUlaTkNoM2hnTV9BSnhpZW1qZlVvdUszLUdWdFFNbFltbGIxOFBGY1lrYnc?oc=5",
   "https://protecao.com.br/noticias/geral/premio-alvaro-zocchio-reconhece-destaques-da-seguranca-do-trabalho/",
   "https://www.onsv.org.br/comunicacao/materias/programa-p-a-r-t-y-brasil-ganha-pagina-dedicada-no-portal-do-observatorio",
@@ -118,7 +111,8 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEttOC0wYUItR2VjZ0U5WGNkZE5FVDZ3dS1jbjZMZFRmTU0zaEpXNUVNVE44d0twa1YyUlk2Rnozajk5ZWdvdVlJTlNDcWpsNFNNZHZXSFcwbm10aXhFazFCenZSTElhTDFaQWhGSEJmdzFBd01YVzJ3T1BsUXllV3B3ZXR5UFU5TldmMy1fUF9ScVdlczRQeUdZQkdwM1l0SjNyS3FsYTY1b0JtMWkwY2FEbTFzbnd4NmlYMmZHdWZzaGZ2eDJn?oc=5",
   "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOeHJhTlJtUEZwekdjODNReUQtZUxldDF5U3BhTGEzdmZqd3RjeVViZEIxdnhjc21kTTBybUZMM2VDOFhuLWJBMWpOZW5aQU9QNHpjb1R0anc4VzRJSVViRTdnWWdDaEZTQWlleEJmNmQ1MkNnNlFTRkJncWNzZ2g4WlhBNnk4azgxeHpwUkZfQ01QY1hYTFVYaFBKWWVJVk8ybEFndENoNjBiczFndFF2MFB0UUliU1Q4N25TNWpOX2dHOC1TbndCV2w3bzZjYTVhc1hEQlNyakxpUVRvUnJNaGxYVkFjaW5hSlh1S2pwVV8wUHJ2ZFExQWpTRmpEdWNmMUlaMG5aTmZnc05jVEh2aC1GYWVjZG5WSTFpV0ZLMzZMRnNCVVF6NGJBWQ?oc=5",
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaHhLQXdmWDIyLWJPVEtZb0FGLXZ0NlR6R2NpaUFoOFZiSy00d1M5NTBac0Y3UkpvbklFWFZkQmxXamduTmNVTzNzSFRUM0lOdUgyMXY2NF9XVlBWajA1QVFoQ1gyLU0xX1BpdDBJZngxU0Q1eHpYV1FmVE9FcEtwUVJrT25OZzRlbjY4WXFvQ3ZYOEhUQ2g4ckFpUTN3WFZHeEVtbUs2T1o4MWZ1SGFha2ZjUzBheTJpRVpPdzBVOEhybzBLVlNMTGVpZ1RRMDBnY0VXU0xuUE1HRk0?oc=5",
-  "https://protecao.com.br/destaques-da-revista-protecao/coluna-controversias-em-sst-os-ausentes-nao-respondem/"
+  "https://protecao.com.br/destaques-da-revista-protecao/coluna-controversias-em-sst-os-ausentes-nao-respondem/",
+  "https://news.google.com/rss/articles/CBMikAJBVV95cUxPallWZjRwRm1OdkJYR0xrdWFMbF9kRE1OZkYzd1FLbXJ1eDRMd0RYUERqRGY0OHUwWk5ma1JBMXBNZWoybFVENWxBNWZLV1EtUjJtS29GMEEwWFlLdG9pWXlELXBSdXRsODh3ZzBNQTNuQ1FVSkNFNjZ1RC1acDV1UDlLZjRrVnRLZGxEN0hpLV9FWmUycHY3c0lmSEdIOFBhR3p2NVFjeFo5RmRDQ2dXaVdjdUFQY0E1LWl1WUM0cU5vVmlVZ1lHUUtvNURVUmExSG81WXBUelNhdnBlT2tIdTA5R0Jnd3hqQUJFUFBxNWl3Skw3c003YTN1TG4tdE9FVEZLUnJUeHRLM19lMWM4Zw?oc=5"
  ],
  "log": [
   "Observatório Nacional de Segurança Viária: 25",
@@ -127,7 +121,7 @@
   "PRF: 25",
   "Fundacentro: 18",
   "Ministério do Trabalho: 25",
-  "Notícias: 3"
+  "Notícias: 2"
  ],
- "atualizado": "2027-01-01T17:43:27.493Z"
+ "atualizado": "2027-01-02T16:35:57.982Z"
 }
